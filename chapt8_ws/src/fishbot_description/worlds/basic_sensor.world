@@ -1,0 +1,83 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="basic">
+    <!-- 使用 ign physics 而不是 dart -->
+    <physics type="ignored">
+      <max_step_size>0.001</max_step_size>
+    </physics>
+    
+    <!-- 必须的系统插件 -->
+    <plugin filename="libgz-sim8-sensors-system" name="gz::sim::systems::Sensors"/>
+    <plugin filename="libgz-sim8-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    
+    <!-- 地面 -->
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+            </plane>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+            </plane>
+          </geometry>
+        </visual>
+      </link>
+    </model>
+    
+    <!-- 简单的静态传感器 -->
+    <model name="laser_sensor">
+      <static>true</static>
+      <pose>0 0 0.5 0 0 0</pose>
+      <link name="link">
+        <sensor name="lidar" type="gpu_ray">
+          <always_on>true</always_on>
+          <visualize>true</visualize>
+          <update_rate>5</update_rate>
+          <topic>scan</topic>
+          <ray>
+            <scan>
+              <horizontal>
+                <samples>36</samples>
+                <min_angle>-1.57</min_angle>
+                <max_angle>1.57</max_angle>
+              </horizontal>
+            </scan>
+            <range>
+              <min>0.1</min>
+              <max>5.0</max>
+            </range>
+          </ray>
+        </sensor>
+      </link>
+    </model>
+
+    <!-- 目标物体 -->
+    <model name="test_box">
+      <static>true</static>
+      <pose>1 0 0.5 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.3 0.3 0.3</size>
+            </box>
+          </geometry>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.3 0.3 0.3</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+  </world>
+</sdf>

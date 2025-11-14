@@ -1,0 +1,3 @@
+/home/gao/d2lros2/chapt3/chapt3_ws/build/example_ros2_interface/rosidl_adapter/example_ros2_interface:msg/RobotPose.idl
+/home/gao/d2lros2/chapt3/chapt3_ws/build/example_ros2_interface/rosidl_adapter/example_ros2_interface:msg/RobotStatus.idl
+/home/gao/d2lros2/chapt3/chapt3_ws/build/example_ros2_interface/rosidl_adapter/example_ros2_interface:srv/MoveRobot.idl

@@ -1,0 +1,71 @@
+[0.026s] Invoking command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/gao/d2lros2/chapt4/chapt4_ws/src/example_action_rclcpp -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp
+[0.129s] -- The C compiler identification is GNU 13.3.0
+[0.226s] -- The CXX compiler identification is GNU 13.3.0
+[0.260s] -- Detecting C compiler ABI info
+[0.401s] -- Detecting C compiler ABI info - done
+[0.417s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.417s] -- Detecting C compile features
+[0.418s] -- Detecting C compile features - done
+[0.434s] -- Detecting CXX compiler ABI info
+[0.622s] -- Detecting CXX compiler ABI info - done
+[0.648s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.649s] -- Detecting CXX compile features
+[0.650s] -- Detecting CXX compile features - done
+[0.658s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.932s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.160s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.237s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.279s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.309s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.344s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.524s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.530s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.686s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.726s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.764s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.923s] -- Found rclcpp_action: 28.1.9 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[2.006s] -- Found robot_control_interfaces: 0.0.0 (/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake)
+[2.052s] -- Found example_interfaces: 0.12.0 (/opt/ros/jazzy/share/example_interfaces/cmake)
+[2.100s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.303s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.304s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/gao/d2lros2/chapt4/chapt4_ws/src/example_action_rclcpp/include>
+[2.304s] -- Configured cppcheck exclude dirs and/or files: 
+[2.307s] -- Added test 'lint_cmake' to check CMake code style
+[2.309s] -- Added test 'uncrustify' to check C / C++ code style
+[2.310s] -- Configured uncrustify additional arguments: 
+[2.311s] -- Added test 'xmllint' to check XML markup files
+[2.313s] -- Configuring done (2.3s)
+[2.350s] -- Generating done (0.0s)
+[2.361s] -- Build files have been written to: /home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp
+[2.381s] Invoked command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/gao/d2lros2/chapt4/chapt4_ws/src/example_action_rclcpp -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp
+[2.383s] Invoking command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp -- -j4 -l4
+[2.470s] [ 20%] [32mBuilding CXX object CMakeFiles/action_robot_01.dir/src/robot.cpp.o[0m
+[2.471s] [ 40%] [32mBuilding CXX object CMakeFiles/action_control_01.dir/src/action_control_01.cpp.o[0m
+[2.473s] [ 60%] [32mBuilding CXX object CMakeFiles/action_robot_01.dir/src/action_robot_01.cpp.o[0m
+[13.053s] [ 80%] [32m[1mLinking CXX executable action_robot_01[0m
+[13.404s] [ 80%] Built target action_robot_01
+[13.643s] [100%] [32m[1mLinking CXX executable action_control_01[0m
+[13.914s] [100%] Built target action_control_01
+[13.935s] Invoked command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp -- -j4 -l4
+[13.939s] Invoking command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp
+[13.951s] -- Install configuration: ""
+[13.952s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/lib/example_action_rclcpp/action_robot_01
+[13.953s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/lib/example_action_rclcpp/action_robot_01" to ""
+[13.954s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/lib/example_action_rclcpp/action_control_01
+[13.956s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/lib/example_action_rclcpp/action_control_01" to ""
+[13.956s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/ament_index/resource_index/package_run_dependencies/example_action_rclcpp
+[13.956s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/ament_index/resource_index/parent_prefix_path/example_action_rclcpp
+[13.957s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/environment/ament_prefix_path.sh
+[13.957s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/environment/ament_prefix_path.dsv
+[13.957s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/environment/path.sh
+[13.957s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/environment/path.dsv
+[13.958s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/local_setup.bash
+[13.958s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/local_setup.sh
+[13.958s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/local_setup.zsh
+[13.958s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/local_setup.dsv
+[13.959s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/package.dsv
+[13.959s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/ament_index/resource_index/packages/example_action_rclcpp
+[13.959s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/cmake/example_action_rclcppConfig.cmake
+[13.959s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/cmake/example_action_rclcppConfig-version.cmake
+[13.960s] -- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/package.xml
+[13.965s] Invoked command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp

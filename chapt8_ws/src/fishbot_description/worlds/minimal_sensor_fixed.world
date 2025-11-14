@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="minimal">
+    <physics name="dart" type="dart">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    
+    <plugin filename="libgz-sim8-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="libgz-sim8-sensors-system" name="gz::sim::systems::Sensors"/>
+    <plugin filename="libgz-sim8-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    
+    <!-- 使用 <static>true</static> 标签而不是属性 -->
+    <model name="simple_laser">
+      <static>true</static>
+      <pose>0 0 1 0 0 0</pose>
+      <link name="link">
+        <sensor name="laser" type="gpu_ray">
+          <always_on>true</always_on>
+          <visualize>true</visualize>
+          <update_rate>2</update_rate>
+          <topic>laser_scan</topic>
+          <ray>
+            <scan>
+              <horizontal>
+                <samples>36</samples>
+                <min_angle>-1.0</min_angle>
+                <max_angle>1.0</max_angle>
+              </horizontal>
+            </scan>
+            <range>
+              <min>0.1</min>
+              <max>2.0</max>
+            </range>
+          </ray>
+        </sensor>
+      </link>
+    </model>
+
+    <model name="target">
+      <static>true</static>
+      <pose>1 0 1 0 0 0</pose>
+      <link name="link">
+        <visual name="vis">
+          <geometry><box><size>0.5 0.5 0.5</size></box></geometry>
+        </visual>
+        <collision name="coll">
+          <geometry><box><size>0.5 0.5 0.5</size></box></geometry>
+        </collision>
+      </link>
+    </model>
+  </world>
+</sdf>

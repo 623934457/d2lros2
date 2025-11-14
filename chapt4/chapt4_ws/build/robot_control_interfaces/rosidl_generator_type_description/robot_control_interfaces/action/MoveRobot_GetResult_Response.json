@@ -1,0 +1,56 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "robot_control_interfaces/action/MoveRobot_GetResult_Response",
+      "fields": [
+        {
+          "name": "status",
+          "type": {
+            "type_id": 2,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "result",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "robot_control_interfaces/action/MoveRobot_Result"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "robot_control_interfaces/action/MoveRobot_Result",
+        "fields": [
+          {
+            "name": "pose",
+            "type": {
+              "type_id": 10,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "robot_control_interfaces/action/MoveRobot_GetResult_Response",
+      "hash_string": "RIHS01_dfb37634201fac39cf2b25d9f8b534e60f88a9b9241735a8446d7ae2918a3d01"
+    },
+    {
+      "type_name": "robot_control_interfaces/action/MoveRobot_Result",
+      "hash_string": "RIHS01_9c69e205b39351e3187b9c529c3511400772c2ca19b5d6342539ef9ba9a31b88"
+    }
+  ]
+}

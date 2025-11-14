@@ -1,0 +1,32 @@
+[0.020s] Invoking command in '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_ros2_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gao/d2lros2/chapt3/chapt3_ws/example_ros2_interfaces -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt3/chapt3_ws/install/example_ros2_interfaces
+[0.319s] -- The C compiler identification is GNU 13.3.0
+[0.561s] -- The CXX compiler identification is GNU 13.3.0
+[0.603s] -- Detecting C compiler ABI info
+[0.768s] -- Detecting C compiler ABI info - done
+[0.792s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.793s] -- Detecting C compile features
+[0.795s] -- Detecting C compile features - done
+[0.820s] -- Detecting CXX compiler ABI info
+[0.973s] -- Detecting CXX compiler ABI info - done
+[0.989s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.989s] -- Detecting CXX compile features
+[0.990s] -- Detecting CXX compile features - done
+[1.004s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.235s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.423s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.435s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.538s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.617s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.624s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[2.313s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:53 (message):
+[2.313s]   ament_package_xml() package name 'example_ros2_interfaces' in
+[2.313s]   '/package.xml' does not match current PROJECT_NAME
+[2.314s]   'example_ros2_interface'.  You must call project() with the same package
+[2.314s]   name before.
+[2.314s] Call Stack (most recent call first):
+[2.314s]   /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:220 (ament_package_xml)
+[2.314s]   CMakeLists.txt:13 (rosidl_generate_interfaces)
+[2.314s] 
+[2.314s] [0m
+[2.315s] -- Configuring incomplete, errors occurred!
+[2.329s] Invoked command in '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_ros2_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gao/d2lros2/chapt3/chapt3_ws/example_ros2_interfaces -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt3/chapt3_ws/install/example_ros2_interfaces

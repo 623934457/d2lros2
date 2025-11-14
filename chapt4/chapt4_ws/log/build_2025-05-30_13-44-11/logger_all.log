@@ -1,0 +1,275 @@
+[0.269s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.269s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x77772b8177d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x77772b7beed0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x77772b7beed0>>)
+[0.357s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.357s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.357s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.357s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.358s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.358s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.358s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/gao/d2lros2/chapt4/chapt4_ws'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.358s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclcpp) by extensions ['ignore', 'ignore_ament_install']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclcpp) by extension 'ignore'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclcpp) by extension 'ignore_ament_install'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclcpp) by extensions ['colcon_pkg']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclcpp) by extension 'colcon_pkg'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclcpp) by extensions ['colcon_meta']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclcpp) by extension 'colcon_meta'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclcpp) by extensions ['ros']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclcpp) by extension 'ros'
+[0.417s] DEBUG:colcon.colcon_core.package_identification:Package 'src/example_action_rclcpp' with type 'ros.ament_cmake' and name 'example_action_rclcpp'
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclpy) by extensions ['ignore', 'ignore_ament_install']
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclpy) by extension 'ignore'
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclpy) by extension 'ignore_ament_install'
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclpy) by extensions ['colcon_pkg']
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclpy) by extension 'colcon_pkg'
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclpy) by extensions ['colcon_meta']
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclpy) by extension 'colcon_meta'
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclpy) by extensions ['ros']
+[0.418s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_action_rclpy) by extension 'ros'
+[0.420s] DEBUG:colcon.colcon_core.package_identification:Package 'src/example_action_rclpy' with type 'ros.ament_python' and name 'example_action_rclpy'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_interfaces) by extension 'ignore'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_interfaces) by extension 'ignore_ament_install'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_interfaces) by extensions ['colcon_pkg']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_interfaces) by extension 'colcon_pkg'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_interfaces) by extensions ['colcon_meta']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_interfaces) by extension 'colcon_meta'
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_interfaces) by extensions ['ros']
+[0.420s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_control_interfaces) by extension 'ros'
+[0.421s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_control_interfaces' with type 'ros.ament_cmake' and name 'robot_control_interfaces'
+[0.421s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.421s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.421s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.422s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.422s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.461s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.461s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.464s] WARNING:colcon.colcon_core.prefix_path.colcon:The path '/home/gao/fastdds_ws/install' in the environment variable COLCON_PREFIX_PATH doesn't exist
+[0.465s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/gao/fastdds_ws/install/fastdds' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.465s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/gao/fastdds_ws/install/foonathan_memory_vendor' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.465s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/gao/fastdds_ws/install/fastcdr' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.469s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/gao/d2lros2/chapt4/chapt4_ws/install
+[0.473s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 286 installed packages in /opt/ros/jazzy
+[0.474s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'robot_control_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'robot_control_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'robot_control_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'robot_control_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'robot_control_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'robot_control_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'robot_control_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'robot_control_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.551s] Level 5:colcon.colcon_core.verb:set package 'robot_control_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.551s] DEBUG:colcon.colcon_core.verb:Building package 'robot_control_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces', 'merge_install': False, 'path': '/home/gao/d2lros2/chapt4/chapt4_ws/src/robot_control_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclcpp' build argument 'cmake_args' from command line to 'None'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclcpp' build argument 'cmake_target' from command line to 'None'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclcpp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclcpp' build argument 'cmake_clean_cache' from command line to 'False'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclcpp' build argument 'cmake_clean_first' from command line to 'False'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclcpp' build argument 'cmake_force_configure' from command line to 'False'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclcpp' build argument 'ament_cmake_args' from command line to 'None'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclcpp' build argument 'catkin_cmake_args' from command line to 'None'
+[0.552s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclcpp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.552s] DEBUG:colcon.colcon_core.verb:Building package 'example_action_rclcpp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp', 'merge_install': False, 'path': '/home/gao/d2lros2/chapt4/chapt4_ws/src/example_action_rclcpp', 'symlink_install': False, 'test_result_base': None}
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclpy' build argument 'cmake_args' from command line to 'None'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclpy' build argument 'cmake_target' from command line to 'None'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclpy' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclpy' build argument 'cmake_clean_cache' from command line to 'False'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclpy' build argument 'cmake_clean_first' from command line to 'False'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclpy' build argument 'cmake_force_configure' from command line to 'False'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclpy' build argument 'ament_cmake_args' from command line to 'None'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclpy' build argument 'catkin_cmake_args' from command line to 'None'
+[0.553s] Level 5:colcon.colcon_core.verb:set package 'example_action_rclpy' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.553s] DEBUG:colcon.colcon_core.verb:Building package 'example_action_rclpy' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclpy', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy', 'merge_install': False, 'path': '/home/gao/d2lros2/chapt4/chapt4_ws/src/example_action_rclpy', 'symlink_install': False, 'test_result_base': None}
+[0.553s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.555s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.555s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/gao/d2lros2/chapt4/chapt4_ws/src/robot_control_interfaces' with build type 'ament_cmake'
+[0.555s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/gao/d2lros2/chapt4/chapt4_ws/src/robot_control_interfaces'
+[0.565s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.565s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.565s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.578s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces -- -j4 -l4
+[1.302s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces -- -j4 -l4
+[1.319s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces
+[1.429s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_control_interfaces)
+[1.431s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces
+[1.437s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces' for CMake module files
+[1.438s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces' for CMake config files
+[1.439s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_control_interfaces', 'cmake_prefix_path')
+[1.440s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/cmake_prefix_path.ps1'
+[1.441s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/cmake_prefix_path.dsv'
+[1.441s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/cmake_prefix_path.sh'
+[1.442s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib'
+[1.443s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_control_interfaces', 'ld_library_path_lib')
+[1.443s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/ld_library_path_lib.ps1'
+[1.443s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/ld_library_path_lib.dsv'
+[1.444s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/ld_library_path_lib.sh'
+[1.444s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/bin'
+[1.444s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/pkgconfig/robot_control_interfaces.pc'
+[1.445s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages'
+[1.445s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_control_interfaces', 'pythonpath')
+[1.445s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/pythonpath.ps1'
+[1.446s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/pythonpath.dsv'
+[1.446s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/pythonpath.sh'
+[1.447s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/bin'
+[1.447s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/package.ps1'
+[1.448s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/package.dsv'
+[1.449s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/package.sh'
+[1.450s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/package.bash'
+[1.451s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/package.zsh'
+[1.452s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/colcon-core/packages/robot_control_interfaces)
+[1.452s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_control_interfaces)
+[1.453s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces' for CMake module files
+[1.454s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces' for CMake config files
+[1.454s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_control_interfaces', 'cmake_prefix_path')
+[1.454s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/cmake_prefix_path.ps1'
+[1.455s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/cmake_prefix_path.dsv'
+[1.456s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/cmake_prefix_path.sh'
+[1.458s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib'
+[1.459s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_control_interfaces', 'ld_library_path_lib')
+[1.459s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/ld_library_path_lib.ps1'
+[1.461s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/ld_library_path_lib.dsv'
+[1.462s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/ld_library_path_lib.sh'
+[1.464s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/bin'
+[1.464s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/pkgconfig/robot_control_interfaces.pc'
+[1.464s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages'
+[1.465s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_control_interfaces', 'pythonpath')
+[1.465s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/pythonpath.ps1'
+[1.466s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/pythonpath.dsv'
+[1.467s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/hook/pythonpath.sh'
+[1.468s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/bin'
+[1.468s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/package.ps1'
+[1.470s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/package.dsv'
+[1.471s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/package.sh'
+[1.472s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/package.bash'
+[1.473s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/package.zsh'
+[1.473s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/colcon-core/packages/robot_control_interfaces)
+[1.474s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/gao/d2lros2/chapt4/chapt4_ws/src/example_action_rclcpp' with build type 'ament_cmake'
+[1.474s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/gao/d2lros2/chapt4/chapt4_ws/src/example_action_rclcpp'
+[1.475s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.476s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.488s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/gao/d2lros2/chapt4/chapt4_ws/src/example_action_rclpy' with build type 'ament_python'
+[1.489s] Level 1:colcon.colcon_core.shell:create_environment_hook('example_action_rclpy', 'ament_prefix_path')
+[1.489s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/share/example_action_rclpy/hook/ament_prefix_path.ps1'
+[1.491s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/share/example_action_rclpy/hook/ament_prefix_path.dsv'
+[1.492s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/share/example_action_rclpy/hook/ament_prefix_path.sh'
+[1.493s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.493s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.509s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp': CMAKE_PREFIX_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp:/home/gao/fastdds_ws/install/fastdds:/home/gao/fastdds_ws/install/foonathan_memory_vendor:/home/gao/fastdds_ws/install/fastcdr:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/home/gao/fastdds_ws/install/fastdds/lib:/home/gao/fastdds_ws/install/fastcdr/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib /usr/bin/cmake --build /home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp -- -j4 -l4
+[1.880s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/gao/d2lros2/chapt4/chapt4_ws/src/example_action_rclpy'
+[1.881s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.881s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.891s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp' returned '0': CMAKE_PREFIX_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp:/home/gao/fastdds_ws/install/fastdds:/home/gao/fastdds_ws/install/foonathan_memory_vendor:/home/gao/fastdds_ws/install/fastcdr:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/home/gao/fastdds_ws/install/fastdds/lib:/home/gao/fastdds_ws/install/fastcdr/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib /usr/bin/cmake --build /home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp -- -j4 -l4
+[1.894s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp': CMAKE_PREFIX_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp:/home/gao/fastdds_ws/install/fastdds:/home/gao/fastdds_ws/install/foonathan_memory_vendor:/home/gao/fastdds_ws/install/fastcdr:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/home/gao/fastdds_ws/install/fastdds/lib:/home/gao/fastdds_ws/install/fastcdr/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib /usr/bin/cmake --install /home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp
+[1.915s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(example_action_rclcpp)
+[1.915s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp' for CMake module files
+[1.916s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp' returned '0': CMAKE_PREFIX_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp:/home/gao/fastdds_ws/install/fastdds:/home/gao/fastdds_ws/install/foonathan_memory_vendor:/home/gao/fastdds_ws/install/fastcdr:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/home/gao/fastdds_ws/install/fastdds/lib:/home/gao/fastdds_ws/install/fastcdr/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib /usr/bin/cmake --install /home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp
+[1.917s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp' for CMake config files
+[1.917s] Level 1:colcon.colcon_core.shell:create_environment_hook('example_action_rclcpp', 'cmake_prefix_path')
+[1.918s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/hook/cmake_prefix_path.ps1'
+[1.918s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/hook/cmake_prefix_path.dsv'
+[1.919s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/hook/cmake_prefix_path.sh'
+[1.920s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/lib'
+[1.920s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/bin'
+[1.920s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/lib/pkgconfig/example_action_rclcpp.pc'
+[1.920s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/lib/python3.12/site-packages'
+[1.921s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/bin'
+[1.921s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/package.ps1'
+[1.922s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/package.dsv'
+[1.922s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/package.sh'
+[1.923s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/package.bash'
+[1.923s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/package.zsh'
+[1.924s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/colcon-core/packages/example_action_rclcpp)
+[1.925s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(example_action_rclcpp)
+[1.925s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp' for CMake module files
+[1.926s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp' for CMake config files
+[1.926s] Level 1:colcon.colcon_core.shell:create_environment_hook('example_action_rclcpp', 'cmake_prefix_path')
+[1.926s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/hook/cmake_prefix_path.ps1'
+[1.927s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/hook/cmake_prefix_path.dsv'
+[1.927s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/hook/cmake_prefix_path.sh'
+[1.928s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/lib'
+[1.928s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/bin'
+[1.928s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/lib/pkgconfig/example_action_rclcpp.pc'
+[1.929s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/lib/python3.12/site-packages'
+[1.929s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/bin'
+[1.929s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/package.ps1'
+[1.930s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/package.dsv'
+[1.931s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/package.sh'
+[1.931s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/package.bash'
+[1.932s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/example_action_rclcpp/package.zsh'
+[1.933s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp/share/colcon-core/packages/example_action_rclcpp)
+[2.986s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/gao/d2lros2/chapt4/chapt4_ws/src/example_action_rclpy': CMAKE_PREFIX_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp:/home/gao/fastdds_ws/install/fastdds:/home/gao/fastdds_ws/install/foonathan_memory_vendor:/home/gao/fastdds_ws/install/fastcdr DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/home/gao/fastdds_ws/install/fastdds/lib:/home/gao/fastdds_ws/install/fastcdr/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib PYTHONPATH=/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/example_action_rclpy build --build-base /home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclpy/build install --record /home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclpy/install.log --single-version-externally-managed install_data
+[3.814s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy' for CMake module files
+[3.817s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/gao/d2lros2/chapt4/chapt4_ws/src/example_action_rclpy' returned '0': CMAKE_PREFIX_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclcpp:/home/gao/fastdds_ws/install/fastdds:/home/gao/fastdds_ws/install/foonathan_memory_vendor:/home/gao/fastdds_ws/install/fastcdr DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/home/gao/fastdds_ws/install/fastdds/lib:/home/gao/fastdds_ws/install/fastcdr/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib PYTHONPATH=/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/example_action_rclpy build --build-base /home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclpy/build install --record /home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclpy/install.log --single-version-externally-managed install_data
+[3.818s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy' for CMake config files
+[3.820s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/lib'
+[3.821s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/bin'
+[3.821s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/lib/pkgconfig/example_action_rclpy.pc'
+[3.822s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/lib/python3.12/site-packages'
+[3.822s] Level 1:colcon.colcon_core.shell:create_environment_hook('example_action_rclpy', 'pythonpath')
+[3.823s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/share/example_action_rclpy/hook/pythonpath.ps1'
+[3.824s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/share/example_action_rclpy/hook/pythonpath.dsv'
+[3.825s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/share/example_action_rclpy/hook/pythonpath.sh'
+[3.827s] Level 1:colcon.colcon_core.environment:checking '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/bin'
+[3.827s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(example_action_rclpy)
+[3.828s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/share/example_action_rclpy/package.ps1'
+[3.830s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/share/example_action_rclpy/package.dsv'
+[3.831s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/share/example_action_rclpy/package.sh'
+[3.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/share/example_action_rclpy/package.bash'
+[3.834s] INFO:colcon.colcon_core.shell:Creating package script '/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/share/example_action_rclpy/package.zsh'
+[3.835s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/gao/d2lros2/chapt4/chapt4_ws/install/example_action_rclpy/share/colcon-core/packages/example_action_rclpy)
+[3.836s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[3.837s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[3.837s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[3.838s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[3.861s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.862s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.862s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.908s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.908s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/gao/d2lros2/chapt4/chapt4_ws/install/local_setup.ps1'
+[3.912s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/gao/d2lros2/chapt4/chapt4_ws/install/_local_setup_util_ps1.py'
+[3.917s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/gao/d2lros2/chapt4/chapt4_ws/install/setup.ps1'
+[3.922s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/gao/d2lros2/chapt4/chapt4_ws/install/local_setup.sh'
+[3.924s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/gao/d2lros2/chapt4/chapt4_ws/install/_local_setup_util_sh.py'
+[3.926s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/gao/d2lros2/chapt4/chapt4_ws/install/setup.sh'
+[3.930s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/gao/d2lros2/chapt4/chapt4_ws/install/local_setup.bash'
+[3.932s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/gao/d2lros2/chapt4/chapt4_ws/install/setup.bash'
+[3.935s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/gao/d2lros2/chapt4/chapt4_ws/install/local_setup.zsh'
+[3.936s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/gao/d2lros2/chapt4/chapt4_ws/install/setup.zsh'

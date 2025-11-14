@@ -1,0 +1,2 @@
+Invoking command in '/home/gao/d2lros2/build/example_parameters_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/build/example_parameters_rclcpp -- -j4 -l4
+Invoked command in '/home/gao/d2lros2/build/example_parameters_rclcpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/build/example_parameters_rclcpp -- -j4 -l4

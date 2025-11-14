@@ -1,0 +1,19 @@
+- topic: /cmd_vel
+  msg_type: geometry_msgs/msg/Twist
+  type: gz.msgs.Twist
+  direction: from_ros
+
+- topic: /odom
+  msg_type: nav_msgs/msg/Odometry
+  type: gz.msgs.Odometry
+  direction: to_ros
+
+- topic: /joint_states
+  msg_type: sensor_msgs/msg/JointState
+  type: gz.msgs.JointPosition  # 注意：通常建议由ROS2侧发布joint_states，此桥接可能不完美
+  direction: to_ros
+
+- topic: /clock
+  msg_type: rosgraph_msgs/msg/Clock
+  type: gz.msgs.Clock
+  direction: to_ros

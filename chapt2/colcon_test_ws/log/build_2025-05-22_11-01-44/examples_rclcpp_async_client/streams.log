@@ -1,0 +1,66 @@
+[0.040s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/services/async_client -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client
+[0.343s] -- The C compiler identification is GNU 13.3.0
+[0.576s] -- The CXX compiler identification is GNU 13.3.0
+[0.619s] -- Detecting C compiler ABI info
+[0.832s] -- Detecting C compiler ABI info - done
+[0.866s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.866s] -- Detecting C compile features
+[0.866s] -- Detecting C compile features - done
+[0.890s] -- Detecting CXX compiler ABI info
+[1.124s] -- Detecting CXX compiler ABI info - done
+[1.157s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.157s] -- Detecting CXX compile features
+[1.157s] -- Detecting CXX compile features - done
+[1.169s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.563s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.828s] -- Found example_interfaces: 0.12.0 (/opt/ros/jazzy/share/example_interfaces/cmake)
+[1.928s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.968s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.016s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.073s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.342s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.477s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.485s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.674s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.725s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.786s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.986s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.307s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.310s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.311s] -- Configured cppcheck include dirs: 
+[3.311s] -- Configured cppcheck exclude dirs and/or files: 
+[3.313s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.313s] -- Configured cpplint exclude dirs and/or files: 
+[3.316s] -- Added test 'lint_cmake' to check CMake code style
+[3.319s] -- Added test 'uncrustify' to check C / C++ code style
+[3.322s] -- Configured uncrustify additional arguments: 
+[3.323s] -- Added test 'xmllint' to check XML markup files
+[3.329s] -- Configuring done (3.2s)
+[3.367s] -- Generating done (0.0s)
+[3.379s] -- Build files have been written to: /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client
+[3.407s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/services/async_client -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client
+[3.411s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client -- -j4 -l4
+[3.539s] [ 50%] [32mBuilding CXX object CMakeFiles/client_main.dir/main.cpp.o[0m
+[40.005s] [100%] [32m[1mLinking CXX executable client_main[0m
+[41.172s] [100%] Built target client_main
+[41.375s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client -- -j4 -l4
+[41.544s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client
+[41.570s] -- Install configuration: ""
+[41.575s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/lib/examples_rclcpp_async_client/client_main
+[41.583s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/lib/examples_rclcpp_async_client/client_main" to ""
+[41.591s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/ament_index/resource_index/package_run_dependencies/examples_rclcpp_async_client
+[41.595s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/ament_index/resource_index/parent_prefix_path/examples_rclcpp_async_client
+[41.597s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/environment/ament_prefix_path.sh
+[41.597s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/environment/ament_prefix_path.dsv
+[41.599s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/environment/path.sh
+[41.602s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/environment/path.dsv
+[41.604s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/local_setup.bash
+[41.605s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/local_setup.sh
+[41.606s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/local_setup.zsh
+[41.607s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/local_setup.dsv
+[41.607s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/package.dsv
+[41.608s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/ament_index/resource_index/packages/examples_rclcpp_async_client
+[41.612s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/cmake/examples_rclcpp_async_clientConfig.cmake
+[41.612s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/cmake/examples_rclcpp_async_clientConfig-version.cmake
+[41.613s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client/share/examples_rclcpp_async_client/package.xml
+[41.635s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_async_client

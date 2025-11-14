@@ -1,0 +1,45 @@
+[2.900s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclpy/topics/minimal_subscriber': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/examples_rclpy_minimal_subscriber build --build-base /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/build install --record /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/install.log --single-version-externally-managed install_data
+[3.699s] running egg_info
+[3.701s] creating ../../../../../build/examples_rclpy_minimal_subscriber/examples_rclpy_minimal_subscriber.egg-info
+[3.762s] writing ../../../../../build/examples_rclpy_minimal_subscriber/examples_rclpy_minimal_subscriber.egg-info/PKG-INFO
+[3.763s] writing dependency_links to ../../../../../build/examples_rclpy_minimal_subscriber/examples_rclpy_minimal_subscriber.egg-info/dependency_links.txt
+[3.764s] writing entry points to ../../../../../build/examples_rclpy_minimal_subscriber/examples_rclpy_minimal_subscriber.egg-info/entry_points.txt
+[3.764s] writing requirements to ../../../../../build/examples_rclpy_minimal_subscriber/examples_rclpy_minimal_subscriber.egg-info/requires.txt
+[3.764s] writing top-level names to ../../../../../build/examples_rclpy_minimal_subscriber/examples_rclpy_minimal_subscriber.egg-info/top_level.txt
+[3.764s] writing manifest file '../../../../../build/examples_rclpy_minimal_subscriber/examples_rclpy_minimal_subscriber.egg-info/SOURCES.txt'
+[3.904s] reading manifest file '../../../../../build/examples_rclpy_minimal_subscriber/examples_rclpy_minimal_subscriber.egg-info/SOURCES.txt'
+[3.906s] writing manifest file '../../../../../build/examples_rclpy_minimal_subscriber/examples_rclpy_minimal_subscriber.egg-info/SOURCES.txt'
+[3.907s] running build
+[3.908s] running build_py
+[3.909s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/build
+[3.909s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/build/lib
+[3.909s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/build/lib/examples_rclpy_minimal_subscriber
+[3.910s] copying examples_rclpy_minimal_subscriber/subscriber_member_function.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/build/lib/examples_rclpy_minimal_subscriber
+[3.910s] copying examples_rclpy_minimal_subscriber/__init__.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/build/lib/examples_rclpy_minimal_subscriber
+[3.910s] copying examples_rclpy_minimal_subscriber/subscriber_old_school.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/build/lib/examples_rclpy_minimal_subscriber
+[3.911s] copying examples_rclpy_minimal_subscriber/subscriber_lambda.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/build/lib/examples_rclpy_minimal_subscriber
+[3.915s] running install
+[3.935s] running install_lib
+[4.005s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/python3.12/site-packages/examples_rclpy_minimal_subscriber
+[4.006s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/build/lib/examples_rclpy_minimal_subscriber/subscriber_member_function.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/python3.12/site-packages/examples_rclpy_minimal_subscriber
+[4.007s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/build/lib/examples_rclpy_minimal_subscriber/__init__.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/python3.12/site-packages/examples_rclpy_minimal_subscriber
+[4.008s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/build/lib/examples_rclpy_minimal_subscriber/subscriber_old_school.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/python3.12/site-packages/examples_rclpy_minimal_subscriber
+[4.009s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/build/lib/examples_rclpy_minimal_subscriber/subscriber_lambda.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/python3.12/site-packages/examples_rclpy_minimal_subscriber
+[4.011s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/python3.12/site-packages/examples_rclpy_minimal_subscriber/subscriber_member_function.py to subscriber_member_function.cpython-312.pyc
+[4.013s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/python3.12/site-packages/examples_rclpy_minimal_subscriber/__init__.py to __init__.cpython-312.pyc
+[4.014s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/python3.12/site-packages/examples_rclpy_minimal_subscriber/subscriber_old_school.py to subscriber_old_school.cpython-312.pyc
+[4.017s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/python3.12/site-packages/examples_rclpy_minimal_subscriber/subscriber_lambda.py to subscriber_lambda.cpython-312.pyc
+[4.017s] running install_data
+[4.018s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/share/ament_index
+[4.018s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/share/ament_index/resource_index
+[4.019s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/share/ament_index/resource_index/packages
+[4.020s] copying resource/examples_rclpy_minimal_subscriber -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/share/ament_index/resource_index/packages
+[4.021s] copying package.xml -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/share/examples_rclpy_minimal_subscriber
+[4.024s] running install_egg_info
+[4.097s] Copying ../../../../../build/examples_rclpy_minimal_subscriber/examples_rclpy_minimal_subscriber.egg-info to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/python3.12/site-packages/examples_rclpy_minimal_subscriber-0.15.3-py3.12.egg-info
+[4.100s] running install_scripts
+[4.559s] Installing subscriber_lambda script to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/examples_rclpy_minimal_subscriber
+[4.559s] Installing subscriber_member_function script to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/examples_rclpy_minimal_subscriber
+[4.560s] Installing subscriber_old_school script to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/examples_rclpy_minimal_subscriber
+[4.562s] writing list of installed files to '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/install.log'
+[4.653s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclpy/topics/minimal_subscriber' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/examples_rclpy_minimal_subscriber build --build-base /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/build install --record /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_subscriber/install.log --single-version-externally-managed install_data

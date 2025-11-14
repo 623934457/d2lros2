@@ -1,0 +1,476 @@
+[0.000000] (-) TimerEvent: {}
+[0.001143] (example_ros2_interface) JobQueued: {'identifier': 'example_ros2_interface', 'dependencies': OrderedDict()}
+[0.001532] (example_ros2_interface) JobStarted: {'identifier': 'example_ros2_interface'}
+[0.016047] (example_ros2_interface) JobProgress: {'identifier': 'example_ros2_interface', 'progress': 'cmake'}
+[0.016858] (example_ros2_interface) Command: {'cmd': ['/usr/bin/cmake', '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface', '-DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface'], 'cwd': '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:en', 'USER': 'gao', 'LC_TIME': 'zh_CN.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/gao', 'OLDPWD': '/home/gao', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'SYSTEMD_EXEC_PID': '3702', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'gao', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'gao', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/home/gao/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/gao/.local/bin:/home/gao/.local/bin', 'SESSION_MANAGER': 'local/gao-ThinkPad-L430:@/tmp/.ICE-unix/3497,unix/gao-ThinkPad-L430:/tmp/.ICE-unix/3497', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/4728f0da_2948_4ab9_ae5a_00e1b030823d', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.R5O362', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.111', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '101', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.040447] (example_ros2_interface) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099491] (-) TimerEvent: {}
+[0.199881] (-) TimerEvent: {}
+[0.300233] (-) TimerEvent: {}
+[0.391335] (example_ros2_interface) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.400262] (example_ros2_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.400723] (-) TimerEvent: {}
+[0.482962] (example_ros2_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.500868] (-) TimerEvent: {}
+[0.534136] (example_ros2_interface) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.536696] (example_ros2_interface) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[0.600996] (-) TimerEvent: {}
+[0.701343] (-) TimerEvent: {}
+[0.801636] (-) TimerEvent: {}
+[0.901989] (-) TimerEvent: {}
+[1.002424] (-) TimerEvent: {}
+[1.103088] (-) TimerEvent: {}
+[1.203401] (-) TimerEvent: {}
+[1.303820] (-) TimerEvent: {}
+[1.404394] (-) TimerEvent: {}
+[1.504924] (-) TimerEvent: {}
+[1.605393] (-) TimerEvent: {}
+[1.705731] (-) TimerEvent: {}
+[1.806169] (-) TimerEvent: {}
+[1.826751] (example_ros2_interface) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[1.906291] (-) TimerEvent: {}
+[2.006671] (-) TimerEvent: {}
+[2.107046] (-) TimerEvent: {}
+[2.207414] (-) TimerEvent: {}
+[2.307869] (-) TimerEvent: {}
+[2.408241] (-) TimerEvent: {}
+[2.508614] (-) TimerEvent: {}
+[2.609166] (-) TimerEvent: {}
+[2.709557] (-) TimerEvent: {}
+[2.810009] (-) TimerEvent: {}
+[2.814522] (example_ros2_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.910139] (-) TimerEvent: {}
+[3.010501] (-) TimerEvent: {}
+[3.110845] (-) TimerEvent: {}
+[3.211166] (-) TimerEvent: {}
+[3.311617] (-) TimerEvent: {}
+[3.412055] (-) TimerEvent: {}
+[3.512501] (-) TimerEvent: {}
+[3.612989] (-) TimerEvent: {}
+[3.713338] (-) TimerEvent: {}
+[3.813725] (-) TimerEvent: {}
+[3.914425] (-) TimerEvent: {}
+[4.014874] (-) TimerEvent: {}
+[4.115190] (-) TimerEvent: {}
+[4.140049] (example_ros2_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.150721] (example_ros2_interface) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[4.215336] (-) TimerEvent: {}
+[4.315743] (-) TimerEvent: {}
+[4.393904] (example_ros2_interface) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[4.415931] (-) TimerEvent: {}
+[4.516449] (-) TimerEvent: {}
+[4.616857] (-) TimerEvent: {}
+[4.717174] (-) TimerEvent: {}
+[4.817501] (-) TimerEvent: {}
+[4.917925] (-) TimerEvent: {}
+[5.018226] (-) TimerEvent: {}
+[5.118518] (-) TimerEvent: {}
+[5.158498] (example_ros2_interface) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[5.218680] (-) TimerEvent: {}
+[5.319233] (-) TimerEvent: {}
+[5.323428] (example_ros2_interface) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[5.393288] (example_ros2_interface) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[5.394669] (example_ros2_interface) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_generator_c>;$<BUILD_INTERFACE:/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_typesupport_fastrtps_c>;$<BUILD_INTERFACE:/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_typesupport_introspection_c>;$<BUILD_INTERFACE:/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_generator_cpp>;$<BUILD_INTERFACE:/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_typesupport_fastrtps_cpp>;$<BUILD_INTERFACE:/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_typesupport_introspection_cpp>;/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_generator_c;/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_generator_py\n'}
+[5.394882] (example_ros2_interface) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[5.397487] (example_ros2_interface) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[5.397686] (example_ros2_interface) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[5.401651] (example_ros2_interface) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[5.404954] (example_ros2_interface) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[5.419342] (-) TimerEvent: {}
+[5.420510] (example_ros2_interface) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[5.421214] (example_ros2_interface) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[5.425612] (example_ros2_interface) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[5.430971] (example_ros2_interface) StdoutLine: {'line': b'-- Configuring done (5.4s)\n'}
+[5.501567] (example_ros2_interface) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[5.519473] (-) TimerEvent: {}
+[5.519864] (example_ros2_interface) StdoutLine: {'line': b'-- Build files have been written to: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface\n'}
+[5.536203] (example_ros2_interface) CommandEnded: {'returncode': 0}
+[5.537069] (example_ros2_interface) JobProgress: {'identifier': 'example_ros2_interface', 'progress': 'build'}
+[5.538157] (example_ros2_interface) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface', '--', '-j4', '-l4'], 'cwd': '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:en', 'USER': 'gao', 'LC_TIME': 'zh_CN.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/gao', 'OLDPWD': '/home/gao', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'SYSTEMD_EXEC_PID': '3702', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'gao', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'gao', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/home/gao/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/gao/.local/bin:/home/gao/.local/bin', 'SESSION_MANAGER': 'local/gao-ThinkPad-L430:@/tmp/.ICE-unix/3497,unix/gao-ThinkPad-L430:/tmp/.ICE-unix/3497', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/4728f0da_2948_4ab9_ae5a_00e1b030823d', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.R5O362', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.111', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '101', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[5.614961] (example_ros2_interface) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[5.619600] (-) TimerEvent: {}
+[5.629995] (example_ros2_interface) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_copy_example_ros2_interface\n'}
+[5.719705] (-) TimerEvent: {}
+[5.820053] (-) TimerEvent: {}
+[5.920388] (-) TimerEvent: {}
+[5.998490] (example_ros2_interface) StdoutLine: {'line': b'running egg_info\n'}
+[6.000139] (example_ros2_interface) StdoutLine: {'line': b'creating example_ros2_interface.egg-info\n'}
+[6.020514] (-) TimerEvent: {}
+[6.043697] (example_ros2_interface) StdoutLine: {'line': b'[  1%] Built target example_ros2_interface__rosidl_generator_type_description\n'}
+[6.044105] (example_ros2_interface) StdoutLine: {'line': b'writing example_ros2_interface.egg-info/PKG-INFO\n'}
+[6.044381] (example_ros2_interface) StdoutLine: {'line': b'writing dependency_links to example_ros2_interface.egg-info/dependency_links.txt\n'}
+[6.044659] (example_ros2_interface) StdoutLine: {'line': b'writing top-level names to example_ros2_interface.egg-info/top_level.txt\n'}
+[6.044969] (example_ros2_interface) StdoutLine: {'line': b"writing manifest file 'example_ros2_interface.egg-info/SOURCES.txt'\n"}
+[6.065921] (example_ros2_interface) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[6.077179] (example_ros2_interface) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[6.120896] (-) TimerEvent: {}
+[6.220150] (example_ros2_interface) StdoutLine: {'line': b"reading manifest file 'example_ros2_interface.egg-info/SOURCES.txt'\n"}
+[6.220703] (example_ros2_interface) StdoutLine: {'line': b"writing manifest file 'example_ros2_interface.egg-info/SOURCES.txt'\n"}
+[6.221005] (-) TimerEvent: {}
+[6.292962] (example_ros2_interface) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_build_example_ros2_interface_egg\n'}
+[6.321123] (-) TimerEvent: {}
+[6.421455] (-) TimerEvent: {}
+[6.521788] (-) TimerEvent: {}
+[6.622146] (-) TimerEvent: {}
+[6.722551] (-) TimerEvent: {}
+[6.823955] (-) TimerEvent: {}
+[6.887972] (example_ros2_interface) StdoutLine: {'line': b'[  5%] Built target example_ros2_interface__cpp\n'}
+[6.924082] (-) TimerEvent: {}
+[6.943013] (example_ros2_interface) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/msg/detail/robot_pose__functions.c.o\x1b[0m\n'}
+[6.943432] (example_ros2_interface) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/msg/detail/robot_pose__type_support.c.o\x1b[0m\n'}
+[6.943658] (example_ros2_interface) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/msg/detail/robot_pose__description.c.o\x1b[0m\n'}
+[6.946087] (example_ros2_interface) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/msg/detail/robot_status__description.c.o\x1b[0m\n'}
+[7.024208] (example_ros2_interface) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/msg/detail/robot_status__functions.c.o\x1b[0m\n'}
+[7.024584] (-) TimerEvent: {}
+[7.044690] (example_ros2_interface) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/msg/detail/robot_status__type_support.c.o\x1b[0m\n'}
+[7.070895] (example_ros2_interface) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/srv/detail/move_robot__description.c.o\x1b[0m\n'}
+[7.092880] (example_ros2_interface) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/srv/detail/move_robot__functions.c.o\x1b[0m\n'}
+[7.117885] (example_ros2_interface) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/srv/detail/move_robot__type_support.c.o\x1b[0m\n'}
+[7.124723] (-) TimerEvent: {}
+[7.225152] (-) TimerEvent: {}
+[7.238659] (example_ros2_interface) StdoutLine: {'line': b'[ 24%] \x1b[32m\x1b[1mLinking C shared library libexample_ros2_interface__rosidl_generator_c.so\x1b[0m\n'}
+[7.306177] (example_ros2_interface) StdoutLine: {'line': b'[ 24%] Built target example_ros2_interface__rosidl_generator_c\n'}
+[7.325278] (-) TimerEvent: {}
+[7.333060] (example_ros2_interface) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[7.334342] (example_ros2_interface) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[7.334609] (example_ros2_interface) StdoutLine: {'line': b'[ 29%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[7.335050] (example_ros2_interface) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[7.425390] (-) TimerEvent: {}
+[7.527023] (-) TimerEvent: {}
+[7.627360] (-) TimerEvent: {}
+[7.727715] (-) TimerEvent: {}
+[7.829147] (-) TimerEvent: {}
+[7.929558] (-) TimerEvent: {}
+[8.031997] (-) TimerEvent: {}
+[8.132383] (-) TimerEvent: {}
+[8.202729] (example_ros2_interface) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/example_ros2_interface/msg/robot_pose__type_support.cpp.o\x1b[0m\n'}
+[8.206757] (example_ros2_interface) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/example_ros2_interface/msg/robot_pose__type_support.cpp.o\x1b[0m\n'}
+[8.232879] (-) TimerEvent: {}
+[8.317576] (example_ros2_interface) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/example_ros2_interface/msg/robot_status__type_support.cpp.o\x1b[0m\n'}
+[8.333001] (-) TimerEvent: {}
+[8.387511] (example_ros2_interface) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/example_ros2_interface/msg/detail/robot_pose__type_support.c.o\x1b[0m\n'}
+[8.424560] (example_ros2_interface) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/example_ros2_interface/srv/move_robot__type_support.cpp.o\x1b[0m\n'}
+[8.433160] (-) TimerEvent: {}
+[8.485831] (example_ros2_interface) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/example_ros2_interface/msg/detail/robot_status__type_support.c.o\x1b[0m\n'}
+[8.533302] (-) TimerEvent: {}
+[8.539090] (example_ros2_interface) StdoutLine: {'line': b'[ 44%] \x1b[32m\x1b[1mLinking CXX shared library libexample_ros2_interface__rosidl_typesupport_c.so\x1b[0m\n'}
+[8.587054] (example_ros2_interface) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/example_ros2_interface/srv/detail/move_robot__type_support.c.o\x1b[0m\n'}
+[8.617274] (example_ros2_interface) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/example_ros2_interface/msg/detail/robot_pose__type_support_c.cpp.o\x1b[0m\n'}
+[8.634899] (-) TimerEvent: {}
+[8.642276] (example_ros2_interface) StdoutLine: {'line': b'[ 48%] Built target example_ros2_interface__rosidl_typesupport_c\n'}
+[8.663225] (example_ros2_interface) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/example_ros2_interface/msg/detail/robot_status__type_support_c.cpp.o\x1b[0m\n'}
+[8.729984] (example_ros2_interface) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking C shared library libexample_ros2_interface__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[8.737882] (-) TimerEvent: {}
+[8.817274] (example_ros2_interface) StdoutLine: {'line': b'[ 51%] Built target example_ros2_interface__rosidl_typesupport_introspection_c\n'}
+[8.838008] (-) TimerEvent: {}
+[8.843990] (example_ros2_interface) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/example_ros2_interface/srv/detail/move_robot__type_support_c.cpp.o\x1b[0m\n'}
+[8.938134] (-) TimerEvent: {}
+[9.038565] (-) TimerEvent: {}
+[9.142120] (-) TimerEvent: {}
+[9.183515] (example_ros2_interface) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/example_ros2_interface/msg/robot_status__type_support.cpp.o\x1b[0m\n'}
+[9.242259] (-) TimerEvent: {}
+[9.345147] (-) TimerEvent: {}
+[9.453925] (-) TimerEvent: {}
+[9.557107] (-) TimerEvent: {}
+[9.657519] (-) TimerEvent: {}
+[9.757940] (-) TimerEvent: {}
+[9.861122] (-) TimerEvent: {}
+[9.969891] (-) TimerEvent: {}
+[9.998463] (example_ros2_interface) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/example_ros2_interface/srv/move_robot__type_support.cpp.o\x1b[0m\n'}
+[10.014441] (example_ros2_interface) StdoutLine: {'line': b'[ 59%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[10.071879] (-) TimerEvent: {}
+[10.084581] (example_ros2_interface) StdoutLine: {'line': b'[ 61%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[10.171994] (-) TimerEvent: {}
+[10.272378] (-) TimerEvent: {}
+[10.372767] (-) TimerEvent: {}
+[10.394018] (example_ros2_interface) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX shared library libexample_ros2_interface__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[10.473928] (-) TimerEvent: {}
+[10.574436] (-) TimerEvent: {}
+[10.641113] (example_ros2_interface) StdoutLine: {'line': b'[ 62%] Built target example_ros2_interface__rosidl_typesupport_fastrtps_c\n'}
+[10.676866] (-) TimerEvent: {}
+[10.777240] (-) TimerEvent: {}
+[10.879073] (-) TimerEvent: {}
+[10.980875] (-) TimerEvent: {}
+[11.081240] (-) TimerEvent: {}
+[11.184392] (example_ros2_interface) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library libexample_ros2_interface__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[11.184755] (-) TimerEvent: {}
+[11.233576] (example_ros2_interface) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/example_ros2_interface/msg/detail/robot_pose__type_support.cpp.o\x1b[0m\n'}
+[11.246927] (example_ros2_interface) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/example_ros2_interface/msg/detail/robot_status__type_support.cpp.o\x1b[0m\n'}
+[11.284906] (-) TimerEvent: {}
+[11.385331] (-) TimerEvent: {}
+[11.398952] (example_ros2_interface) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/example_ros2_interface/msg/detail/dds_fastrtps/robot_pose__type_support.cpp.o\x1b[0m\n'}
+[11.440425] (example_ros2_interface) StdoutLine: {'line': b'[ 70%] Built target example_ros2_interface__rosidl_typesupport_cpp\n'}
+[11.479017] (example_ros2_interface) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/example_ros2_interface/msg/detail/dds_fastrtps/robot_status__type_support.cpp.o\x1b[0m\n'}
+[11.487898] (-) TimerEvent: {}
+[11.589895] (-) TimerEvent: {}
+[11.693105] (-) TimerEvent: {}
+[11.796137] (-) TimerEvent: {}
+[11.896570] (-) TimerEvent: {}
+[12.001042] (-) TimerEvent: {}
+[12.103897] (-) TimerEvent: {}
+[12.148965] (example_ros2_interface) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/example_ros2_interface/srv/detail/dds_fastrtps/move_robot__type_support.cpp.o\x1b[0m\n'}
+[12.204030] (-) TimerEvent: {}
+[12.244384] (example_ros2_interface) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/example_ros2_interface/srv/detail/move_robot__type_support.cpp.o\x1b[0m\n'}
+[12.304167] (-) TimerEvent: {}
+[12.404598] (-) TimerEvent: {}
+[12.510895] (-) TimerEvent: {}
+[12.611336] (-) TimerEvent: {}
+[12.714674] (-) TimerEvent: {}
+[12.815112] (-) TimerEvent: {}
+[12.915507] (-) TimerEvent: {}
+[13.018629] (-) TimerEvent: {}
+[13.122138] (-) TimerEvent: {}
+[13.222561] (-) TimerEvent: {}
+[13.300967] (example_ros2_interface) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library libexample_ros2_interface__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[13.322683] (-) TimerEvent: {}
+[13.423104] (-) TimerEvent: {}
+[13.445200] (example_ros2_interface) StdoutLine: {'line': b'[ 77%] Built target example_ros2_interface__rosidl_typesupport_introspection_cpp\n'}
+[13.523250] (-) TimerEvent: {}
+[13.623697] (-) TimerEvent: {}
+[13.695495] (example_ros2_interface) StdoutLine: {'line': b'[ 79%] \x1b[32m\x1b[1mLinking CXX shared library libexample_ros2_interface__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[13.723877] (-) TimerEvent: {}
+[13.824267] (-) TimerEvent: {}
+[13.835540] (example_ros2_interface) StdoutLine: {'line': b'[ 79%] Built target example_ros2_interface__rosidl_typesupport_fastrtps_cpp\n'}
+[13.863473] (example_ros2_interface) StdoutLine: {'line': b'[ 79%] Built target example_ros2_interface\n'}
+[13.893472] (example_ros2_interface) StdoutLine: {'line': b'[ 81%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[13.924370] (-) TimerEvent: {}
+[14.024703] (-) TimerEvent: {}
+[14.125061] (-) TimerEvent: {}
+[14.225447] (-) TimerEvent: {}
+[14.325807] (-) TimerEvent: {}
+[14.426134] (-) TimerEvent: {}
+[14.526490] (-) TimerEvent: {}
+[14.626825] (-) TimerEvent: {}
+[14.727172] (-) TimerEvent: {}
+[14.828581] (-) TimerEvent: {}
+[14.875349] (example_ros2_interface) StdoutLine: {'line': b'[ 81%] Built target example_ros2_interface__py\n'}
+[14.910222] (example_ros2_interface) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_py.dir/rosidl_generator_py/example_ros2_interface/msg/_robot_status_s.c.o\x1b[0m\n'}
+[14.910610] (example_ros2_interface) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_py.dir/rosidl_generator_py/example_ros2_interface/srv/_move_robot_s.c.o\x1b[0m\n'}
+[14.910898] (example_ros2_interface) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_py.dir/rosidl_generator_py/example_ros2_interface/msg/_robot_pose_s.c.o\x1b[0m\n'}
+[14.930961] (-) TimerEvent: {}
+[15.031353] (-) TimerEvent: {}
+[15.136685] (-) TimerEvent: {}
+[15.237116] (-) TimerEvent: {}
+[15.265303] (example_ros2_interface) StdoutLine: {'line': b'[ 88%] \x1b[32m\x1b[1mLinking C shared library libexample_ros2_interface__rosidl_generator_py.so\x1b[0m\n'}
+[15.337250] (-) TimerEvent: {}
+[15.347888] (example_ros2_interface) StdoutLine: {'line': b'[ 88%] Built target example_ros2_interface__rosidl_generator_py\n'}
+[15.380825] (example_ros2_interface) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/example_ros2_interface/_example_ros2_interface_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[15.381289] (example_ros2_interface) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface_s__rosidl_typesupport_c.dir/rosidl_generator_py/example_ros2_interface/_example_ros2_interface_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[15.385435] (example_ros2_interface) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/example_ros2_interface_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/example_ros2_interface/_example_ros2_interface_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[15.437375] (-) TimerEvent: {}
+[15.541972] (-) TimerEvent: {}
+[15.583341] (example_ros2_interface) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[15.629596] (example_ros2_interface) StdoutLine: {'line': b'[ 96%] Built target example_ros2_interface_s__rosidl_typesupport_c\n'}
+[15.642098] (-) TimerEvent: {}
+[15.683081] (example_ros2_interface) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[15.689886] (example_ros2_interface) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[15.730514] (example_ros2_interface) StdoutLine: {'line': b'[100%] Built target example_ros2_interface_s__rosidl_typesupport_introspection_c\n'}
+[15.737284] (example_ros2_interface) StdoutLine: {'line': b'[100%] Built target example_ros2_interface_s__rosidl_typesupport_fastrtps_c\n'}
+[15.742236] (-) TimerEvent: {}
+[15.757167] (example_ros2_interface) CommandEnded: {'returncode': 0}
+[15.758808] (example_ros2_interface) JobProgress: {'identifier': 'example_ros2_interface', 'progress': 'install'}
+[15.771134] (example_ros2_interface) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface'], 'cwd': '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:en', 'USER': 'gao', 'LC_TIME': 'zh_CN.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/gao', 'OLDPWD': '/home/gao', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'SYSTEMD_EXEC_PID': '3702', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'gao', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'gao', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/home/gao/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/gao/.local/bin:/home/gao/.local/bin', 'SESSION_MANAGER': 'local/gao-ThinkPad-L430:@/tmp/.ICE-unix/3497,unix/gao-ThinkPad-L430:/tmp/.ICE-unix/3497', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/4728f0da_2948_4ab9_ae5a_00e1b030823d', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.R5O362', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.111', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '101', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[15.783306] (example_ros2_interface) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.783633] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/ament_index/resource_index/rosidl_interfaces/example_ros2_interface\n'}
+[15.783881] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/msg/RobotPose.json\n'}
+[15.784134] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/msg/RobotStatus.json\n'}
+[15.784352] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/srv/MoveRobot.json\n'}
+[15.784596] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface\n'}
+[15.784775] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv\n'}
+[15.785005] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail\n'}
+[15.785189] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__type_support.c\n'}
+[15.785373] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__description.c\n'}
+[15.785615] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__functions.c\n'}
+[15.785958] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__struct.h\n'}
+[15.786227] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__functions.h\n'}
+[15.786413] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__type_support.h\n'}
+[15.786615] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/move_robot.h\n'}
+[15.786817] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg\n'}
+[15.787015] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/rosidl_generator_c__visibility_control.h\n'}
+[15.787195] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail\n'}
+[15.787369] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__functions.c\n'}
+[15.787546] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__type_support.c\n'}
+[15.787724] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__functions.c\n'}
+[15.787916] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__struct.h\n'}
+[15.788097] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__type_support.h\n'}
+[15.788272] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__struct.h\n'}
+[15.788453] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__type_support.c\n'}
+[15.788630] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__description.c\n'}
+[15.788809] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__description.c\n'}
+[15.789011] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__functions.h\n'}
+[15.789191] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__functions.h\n'}
+[15.789371] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__type_support.h\n'}
+[15.789559] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/robot_pose.h\n'}
+[15.789735] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/robot_status.h\n'}
+[15.789986] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/library_path.sh\n'}
+[15.790198] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/library_path.dsv\n'}
+[15.790490] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_generator_c.so\n'}
+[15.791162] (example_ros2_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_generator_c.so" to ""\n'}
+[15.791547] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface\n'}
+[15.791711] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv\n'}
+[15.791934] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail\n'}
+[15.792083] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__rosidl_typesupport_fastrtps_c.h\n'}
+[15.792212] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg\n'}
+[15.792350] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail\n'}
+[15.792477] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__rosidl_typesupport_fastrtps_c.h\n'}
+[15.792680] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__rosidl_typesupport_fastrtps_c.h\n'}
+[15.792809] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[15.792972] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_fastrtps_c.so\n'}
+[15.793189] (example_ros2_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[15.793374] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface\n'}
+[15.793509] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv\n'}
+[15.793642] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail\n'}
+[15.793781] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__type_support.c\n'}
+[15.793988] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__rosidl_typesupport_introspection_c.h\n'}
+[15.794185] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg\n'}
+[15.794312] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail\n'}
+[15.794445] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__rosidl_typesupport_introspection_c.h\n'}
+[15.794578] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__type_support.c\n'}
+[15.794748] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__type_support.c\n'}
+[15.794970] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__rosidl_typesupport_introspection_c.h\n'}
+[15.795092] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[15.795210] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_introspection_c.so\n'}
+[15.795387] (example_ros2_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_introspection_c.so" to ""\n'}
+[15.795599] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_c.so\n'}
+[15.795892] (example_ros2_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_c.so" to ""\n'}
+[15.796104] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface\n'}
+[15.796331] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv\n'}
+[15.796490] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail\n'}
+[15.796648] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__builder.hpp\n'}
+[15.796877] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__type_support.hpp\n'}
+[15.797053] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__struct.hpp\n'}
+[15.797212] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__traits.hpp\n'}
+[15.797370] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/move_robot.hpp\n'}
+[15.797573] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg\n'}
+[15.797849] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail\n'}
+[15.798019] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__struct.hpp\n'}
+[15.798163] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__traits.hpp\n'}
+[15.798322] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__traits.hpp\n'}
+[15.798480] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__type_support.hpp\n'}
+[15.798637] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__builder.hpp\n'}
+[15.798883] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__builder.hpp\n'}
+[15.799048] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__type_support.hpp\n'}
+[15.799207] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__struct.hpp\n'}
+[15.799365] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/robot_pose.hpp\n'}
+[15.799523] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/robot_status.hpp\n'}
+[15.799680] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[15.799902] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface\n'}
+[15.800136] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv\n'}
+[15.800256] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail\n'}
+[15.800372] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/dds_fastrtps\n'}
+[15.800494] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.800645] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg\n'}
+[15.800911] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail\n'}
+[15.801086] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/dds_fastrtps\n'}
+[15.801245] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.801397] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.801570] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[15.801703] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_fastrtps_cpp.so\n'}
+[15.801956] (example_ros2_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[15.802130] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface\n'}
+[15.802325] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv\n'}
+[15.802568] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail\n'}
+[15.802822] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__type_support.cpp\n'}
+[15.803055] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.803218] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg\n'}
+[15.803377] (example_ros2_interface) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail\n'}
+[15.803536] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.803694] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__type_support.cpp\n'}
+[15.803867] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__type_support.cpp\n'}
+[15.804095] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.804295] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_introspection_cpp.so\n'}
+[15.804457] (example_ros2_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[15.804658] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_cpp.so\n'}
+[15.804826] (example_ros2_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_cpp.so" to ""\n'}
+[15.804999] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/pythonpath.sh\n'}
+[15.805157] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/pythonpath.dsv\n'}
+[15.805315] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface-0.0.0-py3.12.egg-info\n'}
+[15.805473] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[15.805678] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[15.805945] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[15.806125] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[15.806287] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface\n'}
+[15.806441] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/srv\n'}
+[15.806599] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/srv/_move_robot_s.c\n'}
+[15.806755] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/srv/__init__.py\n'}
+[15.806935] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/srv/_move_robot.py\n'}
+[15.807095] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/_example_ros2_interface_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[15.807254] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/_example_ros2_interface_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[15.807483] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_fastrtps_c.so\n'}
+[15.807642] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg\n'}
+[15.807870] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/_robot_pose_s.c\n'}
+[15.807999] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/_robot_status.py\n'}
+[15.808116] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/_robot_pose.py\n'}
+[15.808233] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/__init__.py\n'}
+[15.808349] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/_robot_status_s.c\n'}
+[15.808513] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_introspection_c.so\n'}
+[15.808748] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_c.so\n'}
+[15.809030] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/__init__.py\n'}
+[15.809269] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/_example_ros2_interface_s.ep.rosidl_typesupport_c.c\n'}
+[15.842354] (-) TimerEvent: {}
+[15.879124] (example_ros2_interface) StdoutLine: {'line': b"Listing '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface'...\n"}
+[15.879491] (example_ros2_interface) StdoutLine: {'line': b"Compiling '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/__init__.py'...\n"}
+[15.879723] (example_ros2_interface) StdoutLine: {'line': b"Listing '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg'...\n"}
+[15.879983] (example_ros2_interface) StdoutLine: {'line': b"Compiling '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/__init__.py'...\n"}
+[15.880189] (example_ros2_interface) StdoutLine: {'line': b"Compiling '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/_robot_pose.py'...\n"}
+[15.880383] (example_ros2_interface) StdoutLine: {'line': b"Compiling '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/_robot_status.py'...\n"}
+[15.880596] (example_ros2_interface) StdoutLine: {'line': b"Listing '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/srv'...\n"}
+[15.880786] (example_ros2_interface) StdoutLine: {'line': b"Compiling '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/srv/__init__.py'...\n"}
+[15.881034] (example_ros2_interface) StdoutLine: {'line': b"Compiling '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/srv/_move_robot.py'...\n"}
+[15.890684] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_fastrtps_c.so\n'}
+[15.891274] (example_ros2_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[15.891599] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_introspection_c.so\n'}
+[15.892207] (example_ros2_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[15.892549] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_c.so\n'}
+[15.893125] (example_ros2_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_c.so" to ""\n'}
+[15.893406] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_generator_py.so\n'}
+[15.894038] (example_ros2_interface) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_generator_py.so" to ""\n'}
+[15.894399] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/msg/RobotPose.idl\n'}
+[15.894675] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/msg/RobotStatus.idl\n'}
+[15.894835] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/srv/MoveRobot.idl\n'}
+[15.895021] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/msg/RobotPose.msg\n'}
+[15.895227] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/msg/RobotStatus.msg\n'}
+[15.895573] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/srv/MoveRobot.srv\n'}
+[15.895848] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/ament_index/resource_index/package_run_dependencies/example_ros2_interface\n'}
+[15.896058] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/ament_index/resource_index/parent_prefix_path/example_ros2_interface\n'}
+[15.896283] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/ament_prefix_path.sh\n'}
+[15.896502] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/ament_prefix_path.dsv\n'}
+[15.896717] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/path.sh\n'}
+[15.896970] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/path.dsv\n'}
+[15.897192] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/local_setup.bash\n'}
+[15.897416] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/local_setup.sh\n'}
+[15.897637] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/local_setup.zsh\n'}
+[15.897858] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/local_setup.dsv\n'}
+[15.898075] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/package.dsv\n'}
+[15.898385] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/ament_index/resource_index/packages/example_ros2_interface\n'}
+[15.898703] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_generator_cExport.cmake\n'}
+[15.898971] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_generator_cExport-noconfig.cmake\n'}
+[15.899254] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[15.899637] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[15.899954] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_introspection_cExport.cmake\n'}
+[15.900194] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[15.900507] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_cExport.cmake\n'}
+[15.900782] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[15.901089] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_generator_cppExport.cmake\n'}
+[15.901399] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[15.901627] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[15.901844] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[15.902079] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[15.902516] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_cppExport.cmake\n'}
+[15.902984] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[15.903314] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_generator_pyExport.cmake\n'}
+[15.903572] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_generator_pyExport-noconfig.cmake\n'}
+[15.903961] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/rosidl_cmake-extras.cmake\n'}
+[15.904235] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[15.904496] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[15.904755] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[15.905031] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[15.905250] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[15.905469] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[15.905703] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interfaceConfig.cmake\n'}
+[15.905933] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interfaceConfig-version.cmake\n'}
+[15.906149] (example_ros2_interface) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/package.xml\n'}
+[15.910067] (example_ros2_interface) CommandEnded: {'returncode': 0}
+[15.942686] (-) TimerEvent: {}
+[15.975334] (example_ros2_interface) JobEnded: {'identifier': 'example_ros2_interface', 'rc': 0}
+[15.977485] (-) EventReactorShutdown: {}

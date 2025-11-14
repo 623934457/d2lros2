@@ -1,0 +1,75 @@
+<!-- force_sensors.world -->
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <world name="force_sensors">
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+    
+    <!-- 必须显式加载传感器系统 -->
+    <plugin
+      filename="gz-sim-sensors-system"
+      name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    
+    <plugin
+      filename="gz-sim-physics-system"
+      name="gz::sim::systems::Physics">
+    </plugin>
+    
+    <plugin
+      filename="gz-sim-scene-broadcaster-system"
+      name="gz::sim::systems::SceneBroadcaster">
+    </plugin>
+    
+    <plugin
+      filename="gz-sim-user-commands-system"
+      name="gz::sim::systems::UserCommands">
+    </plugin>
+
+    <!-- 测试传感器 -->
+    <model name="test_laser">
+      <pose>0 0 1 0 0 0</pose>
+      <link name="link">
+        <visual name="vis">
+          <geometry><box><size>0.1 0.1 0.1</size></box></geometry>
+        </visual>
+        <sensor name="laser" type="gpu_ray">
+          <always_on>true</always_on>
+          <visualize>true</visualize>
+          <update_rate>10</update_rate>
+          <topic>laser_scan</topic>
+          <ray>
+            <scan>
+              <horizontal>
+                <samples>360</samples>
+                <min_angle>-3.14</min_angle>
+                <max_angle>3.14</max_angle>
+              </horizontal>
+            </scan>
+            <range>
+              <min>0.1</min>
+              <max>10.0</max>
+            </range>
+          </ray>
+        </sensor>
+      </link>
+    </model>
+
+    <!-- 添加一些障碍物 -->
+    <model name="wall1">
+      <pose>2 0 0.5 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <visual name="vis">
+          <geometry><box><size>0.1 2 1</size></box></geometry>
+        </visual>
+        <collision name="coll">
+          <geometry><box><size>0.1 2 1</size></box></geometry>
+        </collision>
+      </link>
+    </model>
+  </world>
+</sdf>

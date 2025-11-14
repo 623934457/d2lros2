@@ -1,0 +1,37 @@
+[1.520s] Invoking command in '/home/gao/d2lros2/chapt2/chapt2_ws/example_py': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt2/chapt2_ws/build/example_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/example_py build --build-base /home/gao/d2lros2/chapt2/chapt2_ws/build/example_py/build install --record /home/gao/d2lros2/chapt2/chapt2_ws/build/example_py/install.log --single-version-externally-managed install_data
+[1.938s] running egg_info
+[1.938s] creating ../build/example_py/example_py.egg-info
+[1.974s] writing ../build/example_py/example_py.egg-info/PKG-INFO
+[1.975s] writing dependency_links to ../build/example_py/example_py.egg-info/dependency_links.txt
+[1.975s] writing entry points to ../build/example_py/example_py.egg-info/entry_points.txt
+[1.976s] writing requirements to ../build/example_py/example_py.egg-info/requires.txt
+[1.976s] writing top-level names to ../build/example_py/example_py.egg-info/top_level.txt
+[1.976s] writing manifest file '../build/example_py/example_py.egg-info/SOURCES.txt'
+[2.042s] reading manifest file '../build/example_py/example_py.egg-info/SOURCES.txt'
+[2.043s] writing manifest file '../build/example_py/example_py.egg-info/SOURCES.txt'
+[2.043s] running build
+[2.044s] running build_py
+[2.044s] creating /home/gao/d2lros2/chapt2/chapt2_ws/build/example_py/build
+[2.044s] creating /home/gao/d2lros2/chapt2/chapt2_ws/build/example_py/build/lib
+[2.045s] creating /home/gao/d2lros2/chapt2/chapt2_ws/build/example_py/build/lib/example_py
+[2.045s] copying example_py/example.py -> /home/gao/d2lros2/chapt2/chapt2_ws/build/example_py/build/lib/example_py
+[2.045s] copying example_py/__init__.py -> /home/gao/d2lros2/chapt2/chapt2_ws/build/example_py/build/lib/example_py
+[2.045s] running install
+[2.055s] running install_lib
+[2.087s] creating /home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/lib/python3.12/site-packages/example_py
+[2.087s] copying /home/gao/d2lros2/chapt2/chapt2_ws/build/example_py/build/lib/example_py/example.py -> /home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/lib/python3.12/site-packages/example_py
+[2.087s] copying /home/gao/d2lros2/chapt2/chapt2_ws/build/example_py/build/lib/example_py/__init__.py -> /home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/lib/python3.12/site-packages/example_py
+[2.088s] byte-compiling /home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/lib/python3.12/site-packages/example_py/example.py to example.cpython-312.pyc
+[2.088s] byte-compiling /home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/lib/python3.12/site-packages/example_py/__init__.py to __init__.cpython-312.pyc
+[2.089s] running install_data
+[2.089s] creating /home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/share/ament_index
+[2.089s] creating /home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/share/ament_index/resource_index
+[2.089s] creating /home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/share/ament_index/resource_index/packages
+[2.090s] copying resource/example_py -> /home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/share/ament_index/resource_index/packages
+[2.090s] copying package.xml -> /home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/share/example_py
+[2.090s] running install_egg_info
+[2.126s] Copying ../build/example_py/example_py.egg-info to /home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/lib/python3.12/site-packages/example_py-0.0.0-py3.12.egg-info
+[2.127s] running install_scripts
+[2.344s] Installing node_02 script to /home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/lib/example_py
+[2.344s] writing list of installed files to '/home/gao/d2lros2/chapt2/chapt2_ws/build/example_py/install.log'
+[2.391s] Invoked command in '/home/gao/d2lros2/chapt2/chapt2_ws/example_py' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt2/chapt2_ws/build/example_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/example_py build --build-base /home/gao/d2lros2/chapt2/chapt2_ws/build/example_py/build install --record /home/gao/d2lros2/chapt2/chapt2_ws/build/example_py/install.log --single-version-externally-managed install_data

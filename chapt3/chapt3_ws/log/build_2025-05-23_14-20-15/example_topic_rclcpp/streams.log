@@ -1,0 +1,63 @@
+[0.019s] Invoking command in '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp -- -j4 -l4
+[0.101s] [ 50%] Built target topic_publisher_01
+[0.110s] [ 75%] [32mBuilding CXX object CMakeFiles/topic_subscribe_01.dir/src/topic_subscribe_01.cpp.o[0m
+[3.500s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:15:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ was not declared in this scope
+[3.500s]    15 |     rclcpp::Subscription<[01;31m[Kstd_msgs[m[K::msg::String>::SharedPtr command_subscribe_;
+[3.500s]       |                          [01;31m[K^~~~~~~~[m[K
+[3.500s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:15:47:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.501s]    15 |     rclcpp::Subscription<std_msgs::msg::String[01;31m[K>[m[K::SharedPtr command_subscribe_;
+[3.501s]       |                                               [01;31m[K^[m[K
+[3.501s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:15:47:[m[K [01;31m[Kerror: [m[Ktemplate argument 3 is invalid
+[3.501s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:15:47:[m[K [01;31m[Kerror: [m[Ktemplate argument 4 is invalid
+[3.501s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:15:47:[m[K [01;31m[Kerror: [m[Ktemplate argument 5 is invalid
+[3.501s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:15:50:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[3.501s]    15 |     rclcpp::Subscription<std_msgs::msg::String>::[01;31m[KSharedPtr[m[K command_subscribe_;
+[3.501s]       |                                                  [01;31m[K^~~~~~~~~[m[K
+[3.502s]       |                                                           [32m[K;[m[K
+[3.505s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:15:60:[m[K [01;31m[Kerror: [m[K‘[01m[Kcommand_subscribe_[m[K’ does not name a type
+[3.505s]    15 |     rclcpp::Subscription<std_msgs::msg::String>::SharedPtr [01;31m[Kcommand_subscribe_[m[K;
+[3.505s]       |                                                            [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[3.508s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:17:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ does not name a type
+[3.508s]    17 |     void command_callback(const [01;31m[Kstd_msgs[m[K::msg::String::SharedPtr msg)
+[3.508s]       |                                 [01;31m[K^~~~~~~~[m[K
+[3.508s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:17:46:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K::[m[K’ token
+[3.508s]    17 |     void command_callback(const std_msgs::msg[01;31m[K::[m[KString::SharedPtr msg)
+[3.508s]       |                                              [01;31m[K^~[m[K
+[3.508s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:17:46:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K::[m[K’ token
+[3.508s]    17 |     void command_callback[34m[K([m[Kconst std_msgs::msg[01;31m[K:[m[K[32m[K:[m[KString::SharedPtr msg)
+[3.509s]       |                          [34m[K~[m[K                   [01;31m[K^[m[K[32m[K~[m[K
+[3.509s]       |                                              [32m[K)[m[K
+[3.509s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:17:43:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[3.509s]    17 |     void command_callback(const std_msgs::[01;31m[Kmsg[m[K::String::SharedPtr msg)
+[3.509s]       |                                           [01;31m[K^~~[m[K
+[3.509s]       |                                              [32m[K;[m[K
+[3.511s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:17:48:[m[K [01;31m[Kerror: [m[K‘[01m[KString[m[K’ in namespace ‘[01m[K::[m[K’ does not name a type
+[3.512s]    17 |     void command_callback(const std_msgs::msg::[01;31m[KString[m[K::SharedPtr msg)
+[3.512s]       |                                                [01;31m[K^~~~~~[m[K
+[3.528s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:[m[K In constructor ‘[01m[KTopicSubscribe01::[01;32m[KTopicSubscribe01[m[K(std::string)[m[K’:
+[3.528s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:10:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcommand_suscribe_[m[K’ was not declared in this scope
+[3.528s]    10 |         [01;31m[Kcommand_suscribe_[m[K = this->create_susscrition<std_msgs::msg::String>("command",10,std::bind(&TopicSubscribe01::command_callback,this,std::placeholders::_1);
+[3.529s]       |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[3.529s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:10:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass TopicSubscribe01[m[K’ has no member named ‘[01m[Kcreate_susscrition[m[K’; did you mean ‘[01m[Kcreate_subscription[m[K’?
+[3.529s]    10 |         command_suscribe_ = this->[01;31m[Kcreate_susscrition[m[K<std_msgs::msg::String>("command",10,std::bind(&TopicSubscribe01::command_callback,this,std::placeholders::_1);
+[3.529s]       |                                   [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[3.530s]       |                                   [32m[Kcreate_subscription[m[K
+[3.530s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:10:54:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ has not been declared
+[3.530s]    10 |         command_suscribe_ = this->create_susscrition<[01;31m[Kstd_msgs[m[K::msg::String>("command",10,std::bind(&TopicSubscribe01::command_callback,this,std::placeholders::_1);
+[3.530s]       |                                                      [01;31m[K^~~~~~~~[m[K
+[3.530s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:10:77:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[3.531s]    10 |         command_suscribe_ = this->create_susscrition<std_msgs::msg::String>([01;35m[K"command"[m[K,10,std::bind(&TopicSubscribe01::command_callback,this,std::placeholders::_1);
+[3.531s]       |                                                                             [01;35m[K^~~~~~~~~[m[K
+[3.537s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:10:162:[m[K [01;35m[Kwarning: [m[Kright operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[3.537s]    10 |         command_suscribe_ = this->create_susscrition<std_msgs::msg::String>("command",10,std::bind(&TopicSubscribe01::command_callback,this,std::placeholders::_1[01;35m[K)[m[K;
+[3.537s]       |                                                                                                                                                                  [01;35m[K^[m[K
+[3.537s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:10:163:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+[3.538s]    10 |         command_suscribe_ = this->create_susscrition<std_msgs::msg::String>("command",10,std::bind(&TopicSubscribe01::command_callback,this,std::placeholders::_1)[01;31m[K;[m[K
+[3.538s]       |                                                                                                                                                                   [01;31m[K^[m[K
+[3.538s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:10:76:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[3.538s]    10 |         command_suscribe_ = this->create_susscrition<std_msgs::msg::String>[01;36m[K([m[K"command",10,std::bind(&TopicSubscribe01::command_callback,this,std::placeholders::_1);
+[3.539s]       |                                                                            [01;36m[K^[m[K
+[4.525s] gmake[2]: *** [CMakeFiles/topic_subscribe_01.dir/build.make:76：CMakeFiles/topic_subscribe_01.dir/src/topic_subscribe_01.cpp.o] 错误 1
+[4.526s] gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/topic_subscribe_01.dir/all] 错误 2
+[4.526s] gmake: *** [Makefile:146：all] 错误 2
+[4.530s] Invoked command in '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp -- -j4 -l4

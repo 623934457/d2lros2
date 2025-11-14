@@ -1,0 +1,37 @@
+[3.220s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclpy/topics/pointcloud_publisher': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_pointcloud_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/examples_rclpy_pointcloud_publisher build --build-base /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_pointcloud_publisher/build install --record /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_pointcloud_publisher/install.log --single-version-externally-managed install_data
+[4.139s] running egg_info
+[4.139s] creating ../../../../../build/examples_rclpy_pointcloud_publisher/examples_rclpy_pointcloud_publisher.egg-info
+[4.209s] writing ../../../../../build/examples_rclpy_pointcloud_publisher/examples_rclpy_pointcloud_publisher.egg-info/PKG-INFO
+[4.210s] writing dependency_links to ../../../../../build/examples_rclpy_pointcloud_publisher/examples_rclpy_pointcloud_publisher.egg-info/dependency_links.txt
+[4.210s] writing entry points to ../../../../../build/examples_rclpy_pointcloud_publisher/examples_rclpy_pointcloud_publisher.egg-info/entry_points.txt
+[4.210s] writing requirements to ../../../../../build/examples_rclpy_pointcloud_publisher/examples_rclpy_pointcloud_publisher.egg-info/requires.txt
+[4.212s] writing top-level names to ../../../../../build/examples_rclpy_pointcloud_publisher/examples_rclpy_pointcloud_publisher.egg-info/top_level.txt
+[4.212s] writing manifest file '../../../../../build/examples_rclpy_pointcloud_publisher/examples_rclpy_pointcloud_publisher.egg-info/SOURCES.txt'
+[4.333s] reading manifest file '../../../../../build/examples_rclpy_pointcloud_publisher/examples_rclpy_pointcloud_publisher.egg-info/SOURCES.txt'
+[4.335s] writing manifest file '../../../../../build/examples_rclpy_pointcloud_publisher/examples_rclpy_pointcloud_publisher.egg-info/SOURCES.txt'
+[4.339s] running build
+[4.339s] running build_py
+[4.340s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_pointcloud_publisher/build
+[4.340s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_pointcloud_publisher/build/lib
+[4.340s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_pointcloud_publisher/build/lib/examples_rclpy_pointcloud_publisher
+[4.340s] copying examples_rclpy_pointcloud_publisher/pointcloud_publisher.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_pointcloud_publisher/build/lib/examples_rclpy_pointcloud_publisher
+[4.341s] copying examples_rclpy_pointcloud_publisher/__init__.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_pointcloud_publisher/build/lib/examples_rclpy_pointcloud_publisher
+[4.341s] running install
+[4.356s] running install_lib
+[4.415s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/lib/python3.12/site-packages/examples_rclpy_pointcloud_publisher
+[4.415s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_pointcloud_publisher/build/lib/examples_rclpy_pointcloud_publisher/pointcloud_publisher.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/lib/python3.12/site-packages/examples_rclpy_pointcloud_publisher
+[4.416s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_pointcloud_publisher/build/lib/examples_rclpy_pointcloud_publisher/__init__.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/lib/python3.12/site-packages/examples_rclpy_pointcloud_publisher
+[4.416s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/lib/python3.12/site-packages/examples_rclpy_pointcloud_publisher/pointcloud_publisher.py to pointcloud_publisher.cpython-312.pyc
+[4.418s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/lib/python3.12/site-packages/examples_rclpy_pointcloud_publisher/__init__.py to __init__.cpython-312.pyc
+[4.419s] running install_data
+[4.420s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/share/ament_index
+[4.421s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/share/ament_index/resource_index
+[4.421s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/share/ament_index/resource_index/packages
+[4.421s] copying resource/examples_rclpy_pointcloud_publisher -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/share/ament_index/resource_index/packages
+[4.421s] copying package.xml -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/share/examples_rclpy_pointcloud_publisher
+[4.422s] running install_egg_info
+[4.484s] Copying ../../../../../build/examples_rclpy_pointcloud_publisher/examples_rclpy_pointcloud_publisher.egg-info to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/lib/python3.12/site-packages/examples_rclpy_pointcloud_publisher-0.15.3-py3.12.egg-info
+[4.484s] running install_scripts
+[4.848s] Installing pointcloud_publisher script to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/lib/examples_rclpy_pointcloud_publisher
+[4.849s] writing list of installed files to '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_pointcloud_publisher/install.log'
+[4.942s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclpy/topics/pointcloud_publisher' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_pointcloud_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/examples_rclpy_pointcloud_publisher build --build-base /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_pointcloud_publisher/build install --record /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_pointcloud_publisher/install.log --single-version-externally-managed install_data

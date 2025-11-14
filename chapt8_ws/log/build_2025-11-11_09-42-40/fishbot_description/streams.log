@@ -1,0 +1,25 @@
+[1.792s] Invoking command in '/home/gao/d2lros2/chapt8_ws/src/fishbot_description': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt8_ws/build/fishbot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fishbot_description build --build-base /home/gao/d2lros2/chapt8_ws/build/fishbot_description/build install --record /home/gao/d2lros2/chapt8_ws/build/fishbot_description/install.log --single-version-externally-managed install_data
+[2.238s] running egg_info
+[2.271s] writing ../../build/fishbot_description/fishbot_description.egg-info/PKG-INFO
+[2.272s] writing dependency_links to ../../build/fishbot_description/fishbot_description.egg-info/dependency_links.txt
+[2.272s] writing entry points to ../../build/fishbot_description/fishbot_description.egg-info/entry_points.txt
+[2.273s] writing requirements to ../../build/fishbot_description/fishbot_description.egg-info/requires.txt
+[2.273s] writing top-level names to ../../build/fishbot_description/fishbot_description.egg-info/top_level.txt
+[2.357s] reading manifest file '../../build/fishbot_description/fishbot_description.egg-info/SOURCES.txt'
+[2.359s] writing manifest file '../../build/fishbot_description/fishbot_description.egg-info/SOURCES.txt'
+[2.359s] running build
+[2.359s] running build_py
+[2.361s] running install
+[2.371s] running install_lib
+[2.407s] running install_data
+[2.408s] copying launch/gazebo.launch.py -> /home/gao/d2lros2/chapt8_ws/install/fishbot_description/share/fishbot_description/launch
+[2.411s] running install_egg_info
+[2.447s] removing '/home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/python3.12/site-packages/fishbot_description-0.0.0-py3.12.egg-info' (and everything under it)
+[2.448s] Copying ../../build/fishbot_description/fishbot_description.egg-info to /home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/python3.12/site-packages/fishbot_description-0.0.0-py3.12.egg-info
+[2.450s] running install_scripts
+[2.681s] Installing gz_pose_to_tf script to /home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/fishbot_description
+[2.682s] Installing laser_frame_fixer script to /home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/fishbot_description
+[2.682s] Installing static_tf_broadcaster script to /home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/fishbot_description
+[2.682s] Installing ultrasonic_frame_fixer script to /home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/fishbot_description
+[2.683s] writing list of installed files to '/home/gao/d2lros2/chapt8_ws/build/fishbot_description/install.log'
+[2.734s] Invoked command in '/home/gao/d2lros2/chapt8_ws/src/fishbot_description' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt8_ws/build/fishbot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fishbot_description build --build-base /home/gao/d2lros2/chapt8_ws/build/fishbot_description/build install --record /home/gao/d2lros2/chapt8_ws/build/fishbot_description/install.log --single-version-externally-managed install_data

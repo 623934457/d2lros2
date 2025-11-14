@@ -1,0 +1,8 @@
+[31mCMake Error at /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:95 (message):
+  rosidl_generate_interfaces() the passed file 'srv/MoveRobot.srv' doesn't
+  exist relative to the CMAKE_CURRENT_SOURCE_DIR
+  '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface'
+Call Stack (most recent call first):
+  CMakeLists.txt:13 (rosidl_generate_interfaces)
+
+[0m

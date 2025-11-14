@@ -1,0 +1,76 @@
+[0.000000] (-) TimerEvent: {}
+[0.000791] (example_topic_rclcpp) JobQueued: {'identifier': 'example_topic_rclcpp', 'dependencies': OrderedDict()}
+[0.000863] (example_topic_rclcpp) JobStarted: {'identifier': 'example_topic_rclcpp'}
+[0.017264] (example_topic_rclcpp) JobProgress: {'identifier': 'example_topic_rclcpp', 'progress': 'cmake'}
+[0.018308] (example_topic_rclcpp) JobProgress: {'identifier': 'example_topic_rclcpp', 'progress': 'build'}
+[0.019388] (example_topic_rclcpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp', '--', '-j4', '-l4'], 'cwd': '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:en', 'USER': 'gao', 'LC_TIME': 'zh_CN.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/gao', 'OLDPWD': '/home/gao/d2lros2', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'SYSTEMD_EXEC_PID': '3710', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/gao/d2lros2/chapt3/chapt3_ws/install:/home/gao/d2lros2/chapt2/chapt2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'gao', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'gao', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/home/gao/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/gao/.local/bin:/home/gao/.local/bin', 'SESSION_MANAGER': 'local/gao-ThinkPad-L430:@/tmp/.ICE-unix/3485,unix/gao-ThinkPad-L430:/tmp/.ICE-unix/3485', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/f3529295_accc_4763_a549_92809601d73a', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.ALVL62', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.112', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '101', 'AMENT_PREFIX_PATH': '/home/gao/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_cpp:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/gao/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_cpp:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py:/opt/ros/jazzy'}), 'shell': False}
+[0.099404] (-) TimerEvent: {}
+[0.117713] (example_topic_rclcpp) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/topic_publisher_01.dir/src/topic_publisher_01.cpp.o\x1b[0m\n'}
+[0.199555] (-) TimerEvent: {}
+[0.299885] (-) TimerEvent: {}
+[0.400217] (-) TimerEvent: {}
+[0.500571] (-) TimerEvent: {}
+[0.600908] (-) TimerEvent: {}
+[0.701263] (-) TimerEvent: {}
+[0.801604] (-) TimerEvent: {}
+[0.901939] (-) TimerEvent: {}
+[1.002293] (-) TimerEvent: {}
+[1.102626] (-) TimerEvent: {}
+[1.202970] (-) TimerEvent: {}
+[1.303331] (-) TimerEvent: {}
+[1.403675] (-) TimerEvent: {}
+[1.504024] (-) TimerEvent: {}
+[1.604379] (-) TimerEvent: {}
+[1.704726] (-) TimerEvent: {}
+[1.805068] (-) TimerEvent: {}
+[1.905426] (-) TimerEvent: {}
+[2.005780] (-) TimerEvent: {}
+[2.106141] (-) TimerEvent: {}
+[2.206481] (-) TimerEvent: {}
+[2.306805] (-) TimerEvent: {}
+[2.407175] (-) TimerEvent: {}
+[2.507581] (-) TimerEvent: {}
+[2.607961] (-) TimerEvent: {}
+[2.708372] (-) TimerEvent: {}
+[2.808752] (-) TimerEvent: {}
+[2.909119] (-) TimerEvent: {}
+[3.009477] (-) TimerEvent: {}
+[3.109867] (-) TimerEvent: {}
+[3.210273] (-) TimerEvent: {}
+[3.310664] (-) TimerEvent: {}
+[3.411055] (-) TimerEvent: {}
+[3.467958] (example_topic_rclcpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:30:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Krclcpp\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.468262] (example_topic_rclcpp) StderrLine: {'line': b'   30 |     \x1b[01;31m\x1b[Krclcpp\x1b[m\x1b[K:Publisher<std_msgs::msg::String>::SharedPtr command_publisher_;\n'}
+[3.468399] (example_topic_rclcpp) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[3.481299] (example_topic_rclcpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KTopicPublisher01::\x1b[01;32m\x1b[KTopicPublisher01\x1b[m\x1b[K(std::string)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.481555] (example_topic_rclcpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:12:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcommand_publisher_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kcount_publishers\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.481687] (example_topic_rclcpp) StderrLine: {'line': b'   12 |         \x1b[01;31m\x1b[Kcommand_publisher_\x1b[m\x1b[K = this->create_publisher<std_msgs::msg::String>("command",10);\n'}
+[3.481809] (example_topic_rclcpp) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.481926] (example_topic_rclcpp) StderrLine: {'line': b'      |         \x1b[32m\x1b[Kcount_publishers\x1b[m\x1b[K\n'}
+[3.508947] (example_topic_rclcpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid TopicPublisher01::\x1b[01;32m\x1b[Ktimer_callback\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[3.509229] (example_topic_rclcpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:25:10:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcommand_publisher_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kcount_publishers\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[3.509364] (example_topic_rclcpp) StderrLine: {'line': b'   25 |          \x1b[01;31m\x1b[Kcommand_publisher_\x1b[m\x1b[K->publish(message);\n'}
+[3.509484] (example_topic_rclcpp) StderrLine: {'line': b'      |          \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[3.509601] (example_topic_rclcpp) StderrLine: {'line': b'      |          \x1b[32m\x1b[Kcount_publishers\x1b[m\x1b[K\n'}
+[3.511125] (-) TimerEvent: {}
+[3.611431] (-) TimerEvent: {}
+[3.711765] (-) TimerEvent: {}
+[3.812127] (-) TimerEvent: {}
+[3.912470] (-) TimerEvent: {}
+[4.012807] (-) TimerEvent: {}
+[4.113180] (-) TimerEvent: {}
+[4.213600] (-) TimerEvent: {}
+[4.313946] (-) TimerEvent: {}
+[4.414303] (-) TimerEvent: {}
+[4.514686] (-) TimerEvent: {}
+[4.615131] (-) TimerEvent: {}
+[4.715509] (-) TimerEvent: {}
+[4.815926] (-) TimerEvent: {}
+[4.916309] (-) TimerEvent: {}
+[4.982007] (example_topic_rclcpp) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/topic_publisher_01.dir/build.make:76\xef\xbc\x9aCMakeFiles/topic_publisher_01.dir/src/topic_publisher_01.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[4.982540] (example_topic_rclcpp) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137\xef\xbc\x9aCMakeFiles/topic_publisher_01.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[4.982897] (example_topic_rclcpp) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[4.987863] (example_topic_rclcpp) CommandEnded: {'returncode': 2}
+[5.006510] (example_topic_rclcpp) JobEnded: {'identifier': 'example_topic_rclcpp', 'rc': 2}
+[5.016512] (-) TimerEvent: {}
+[5.018728] (-) EventReactorShutdown: {}

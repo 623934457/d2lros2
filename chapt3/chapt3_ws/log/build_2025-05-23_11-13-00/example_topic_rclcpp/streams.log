@@ -1,0 +1,44 @@
+[0.020s] Invoking command in '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp -- -j4 -l4
+[0.058s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.412s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.488s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.511s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.532s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.556s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.659s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.661s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.767s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.877s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.904s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.049s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.049s] -- Configured cppcheck include dirs: 
+[1.050s] -- Configured cppcheck exclude dirs and/or files: 
+[1.050s] -- Added test 'lint_cmake' to check CMake code style
+[1.052s] -- Added test 'uncrustify' to check C / C++ code style
+[1.052s] -- Configured uncrustify additional arguments: 
+[1.053s] -- Added test 'xmllint' to check XML markup files
+[1.056s] -- Configuring done (1.0s)
+[1.071s] -- Generating done (0.0s)
+[1.076s] -- Build files have been written to: /home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp
+[1.139s] [ 50%] [32mBuilding CXX object CMakeFiles/topic_publisher_01.dir/src/topic_publisher_01.cpp.o[0m
+[4.552s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:30:5:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ does not name a type
+[4.552s]    30 |     [01;31m[Krclcpp[m[K:Publisher<std_msgs::msg::String>::SharedPtr command_publisher_;
+[4.553s]       |     [01;31m[K^~~~~~[m[K
+[4.564s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:[m[K In constructor ‘[01m[KTopicPublisher01::[01;32m[KTopicPublisher01[m[K(std::string)[m[K’:
+[4.564s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:12:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcommand_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcount_publishers[m[K’?
+[4.565s]    12 |         [01;31m[Kcommand_publisher_[m[K = this->create_publisher<std_msgs::msg::String>("command",10);
+[4.565s]       |         [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[4.565s]       |         [32m[Kcount_publishers[m[K
+[4.580s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:[m[K In member function ‘[01m[Kvoid TopicPublisher01::[01;32m[Ktimer_callback[m[K()[m[K’:
+[4.581s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:22:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std_msgs::msg::String = struct std_msgs::msg::String_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct std_msgs::msg::String_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kdaya[m[K’; did you mean ‘[01m[Kdata[m[K’?
+[4.581s]    22 |          message.[01;31m[Kdaya[m[K = "forward";
+[4.581s]       |                  [01;31m[K^~~~[m[K
+[4.582s]       |                  [32m[Kdata[m[K
+[4.592s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:25:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kcommand_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcount_publishers[m[K’?
+[4.593s]    25 |          [01;31m[Kcommand_publisher_[m[K->publish(message);
+[4.593s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[4.593s]       |          [32m[Kcount_publishers[m[K
+[6.042s] gmake[2]: *** [CMakeFiles/topic_publisher_01.dir/build.make:76：CMakeFiles/topic_publisher_01.dir/src/topic_publisher_01.cpp.o] 错误 1
+[6.043s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/topic_publisher_01.dir/all] 错误 2
+[6.043s] gmake: *** [Makefile:146：all] 错误 2
+[6.046s] Invoked command in '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp -- -j4 -l4

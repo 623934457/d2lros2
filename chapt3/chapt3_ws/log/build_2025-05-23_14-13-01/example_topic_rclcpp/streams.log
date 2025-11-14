@@ -1,0 +1,65 @@
+[0.019s] Invoking command in '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp -- -j4 -l4
+[0.100s] [ 25%] [32mBuilding CXX object CMakeFiles/topic_subscribe_01.dir/src/topic_subscribe_01.cpp.o[0m
+[0.104s] [ 75%] Built target topic_publisher_01
+[3.530s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:15:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ was not declared in this scope
+[3.530s]    15 |     rclcpp::Subscription<[01;31m[Kstd_msgs[m[K::msg::String>::SharedPtr command_subscribe_;
+[3.530s]       |                          [01;31m[K^~~~~~~~[m[K
+[3.531s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:15:47:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.531s]    15 |     rclcpp::Subscription<std_msgs::msg::String[01;31m[K>[m[K::SharedPtr command_subscribe_;
+[3.531s]       |                                               [01;31m[K^[m[K
+[3.531s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:15:47:[m[K [01;31m[Kerror: [m[Ktemplate argument 3 is invalid
+[3.531s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:15:47:[m[K [01;31m[Kerror: [m[Ktemplate argument 4 is invalid
+[3.531s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:15:47:[m[K [01;31m[Kerror: [m[Ktemplate argument 5 is invalid
+[3.531s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:15:50:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[3.532s]    15 |     rclcpp::Subscription<std_msgs::msg::String>::[01;31m[KSharedPtr[m[K command_subscribe_;
+[3.532s]       |                                                  [01;31m[K^~~~~~~~~[m[K
+[3.532s]       |                                                           [32m[K;[m[K
+[3.536s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:15:60:[m[K [01;31m[Kerror: [m[K‘[01m[Kcommand_subscribe_[m[K’ does not name a type
+[3.536s]    15 |     rclcpp::Subscription<std_msgs::msg::String>::SharedPtr [01;31m[Kcommand_subscribe_[m[K;
+[3.536s]       |                                                            [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[3.539s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:17:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ does not name a type
+[3.539s]    17 |     void command_callback(const [01;31m[Kstd_msgs[m[K::msg::String::SharedPtr msg)
+[3.539s]       |                                 [01;31m[K^~~~~~~~[m[K
+[3.539s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:17:46:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K::[m[K’ token
+[3.539s]    17 |     void command_callback(const std_msgs::msg[01;31m[K::[m[KString::SharedPtr msg)
+[3.539s]       |                                              [01;31m[K^~[m[K
+[3.540s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:17:46:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K::[m[K’ token
+[3.540s]    17 |     void command_callback[34m[K([m[Kconst std_msgs::msg[01;31m[K:[m[K[32m[K:[m[KString::SharedPtr msg)
+[3.540s]       |                          [34m[K~[m[K                   [01;31m[K^[m[K[32m[K~[m[K
+[3.540s]       |                                              [32m[K)[m[K
+[3.540s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:17:43:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[3.540s]    17 |     void command_callback(const std_msgs::[01;31m[Kmsg[m[K::String::SharedPtr msg)
+[3.540s]       |                                           [01;31m[K^~~[m[K
+[3.540s]       |                                              [32m[K;[m[K
+[3.542s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:17:48:[m[K [01;31m[Kerror: [m[K‘[01m[KString[m[K’ in namespace ‘[01m[K::[m[K’ does not name a type
+[3.542s]    17 |     void command_callback(const std_msgs::msg::[01;31m[KString[m[K::SharedPtr msg)
+[3.542s]       |                                                [01;31m[K^~~~~~[m[K
+[3.556s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:[m[K In constructor ‘[01m[KTopicSubscribe01::[01;32m[KTopicSubscribe01[m[K(std::string)[m[K’:
+[3.556s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:10:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcommand_subscribe_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcount_subscribers[m[K’?
+[3.556s]    10 |         [01;31m[Kcommand_subscribe_[m[K = this->create_subscription<std_msgs::msg::String>("command", 10, std::bind(&TopicSubscribe01::command_callback, this, std::placeholders::_1));
+[3.556s]       |         [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[3.556s]       |         [32m[Kcount_subscribers[m[K
+[3.564s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:10:56:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ was not declared in this scope
+[3.564s]    10 |         command_subscribe_ = this->create_subscription<[01;31m[Kstd_msgs[m[K::msg::String>("command", 10, std::bind(&TopicSubscribe01::command_callback, this, std::placeholders::_1));
+[3.564s]       |                                                        [01;31m[K^~~~~~~~[m[K
+[3.564s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:10:36:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+[3.564s]    10 |         command_subscribe_ = this->[01;31m[Kcreate_subscription<std_msgs::msg::String>[m[K("command", 10, std::bind(&TopicSubscribe01::command_callback, this, std::placeholders::_1));
+[3.564s]       |                                    [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.571s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:10:78:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KTopicSubscribe01::create_subscription<<expression error> >(const char [8], int, std::_Bind_helper<false, void (TopicSubscribe01::*)(...), TopicSubscribe01*, const std::_Placeholder<1>&>::type)[m[K’
+[3.572s]    10 |         command_subscribe_ = [01;31m[Kthis->create_subscription<std_msgs::msg::String>("command", 10, std::bind(&TopicSubscribe01::command_callback, this, std::placeholders::_1))[m[K;
+[3.572s]       |                              [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.572s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[3.573s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[3.573s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K,
+[3.573s]                  from [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:1[m[K:
+[3.573s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:221:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::[01;32m[Kcreate_subscription[m[K(const std::string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+[3.573s]   221 |   [01;36m[Kcreate_subscription[m[K(
+[3.573s]       |   [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[3.573s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/node.hpp:221:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.573s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:10:78:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.574s]    10 |         command_subscribe_ = [01;31m[Kthis->create_subscription<std_msgs::msg::String>("command", 10, std::bind(&TopicSubscribe01::command_callback, this, std::placeholders::_1))[m[K;
+[3.574s]       |                              [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.568s] gmake[2]: *** [CMakeFiles/topic_subscribe_01.dir/build.make:76：CMakeFiles/topic_subscribe_01.dir/src/topic_subscribe_01.cpp.o] 错误 1
+[4.569s] gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/topic_subscribe_01.dir/all] 错误 2
+[4.569s] gmake: *** [Makefile:146：all] 错误 2
+[4.572s] Invoked command in '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp -- -j4 -l4

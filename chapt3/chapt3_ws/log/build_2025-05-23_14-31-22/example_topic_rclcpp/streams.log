@@ -1,0 +1,12 @@
+[0.021s] Invoking command in '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp -- -j4 -l4
+[0.098s] [ 50%] Built target topic_publisher_01
+[0.106s] [ 75%] [32mBuilding CXX object CMakeFiles/topic_subscribe_01.dir/src/topic_subscribe_01.cpp.o[0m
+[3.677s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:[m[K In constructor ‘[01m[KTopicSubscribe01::[01;32m[KTopicSubscribe01[m[K(std::string)[m[K’:
+[3.678s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:11:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcommand_suscribe_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcommand_subscribe_[m[K’?
+[3.678s]    11 |         [01;31m[Kcommand_suscribe_[m[K = this->create_subscription<std_msgs::msg::String>("command",10,std::bind(&TopicSubscribe01::command_callback,this,std::placeholders::_1));
+[3.678s]       |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[3.678s]       |         [32m[Kcommand_subscribe_[m[K
+[6.785s] gmake[2]: *** [CMakeFiles/topic_subscribe_01.dir/build.make:76：CMakeFiles/topic_subscribe_01.dir/src/topic_subscribe_01.cpp.o] 错误 1
+[6.785s] gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/topic_subscribe_01.dir/all] 错误 2
+[6.785s] gmake: *** [Makefile:146：all] 错误 2
+[6.788s] Invoked command in '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp -- -j4 -l4

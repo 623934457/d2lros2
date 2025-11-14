@@ -1,0 +1,8 @@
+[01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:[m[K In constructor ‘[01m[KTopicSubscribe01::[01;32m[KTopicSubscribe01[m[K(std::string)[m[K’:
+[01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_subscribe_01.cpp:11:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcommand_suscribe_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcommand_subscribe_[m[K’?
+   11 |         [01;31m[Kcommand_suscribe_[m[K = this->create_subscription<std_msgs::msg::String>("command",10,std::bind(&TopicSubscribe01::command_callback,this,std::placeholders::_1));
+      |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+      |         [32m[Kcommand_subscribe_[m[K
+gmake[2]: *** [CMakeFiles/topic_subscribe_01.dir/build.make:76：CMakeFiles/topic_subscribe_01.dir/src/topic_subscribe_01.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/topic_subscribe_01.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

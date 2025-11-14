@@ -1,0 +1,7 @@
+[0.000000] (-) TimerEvent: {}
+[0.000658] (-) JobUnselected: {'identifier': 'example_interfaces_rclpy'}
+[0.000769] (-) JobUnselected: {'identifier': 'example_ros2_interface'}
+[0.000810] (-) JobUnselected: {'identifier': 'example_ros2_interface'}
+[0.000849] (-) JobUnselected: {'identifier': 'example_service_rclpy'}
+[0.000890] (-) JobUnselected: {'identifier': 'example_topic_rclcpp'}
+[0.001351] (-) EventReactorShutdown: {}

@@ -1,0 +1,8 @@
+{
+  "package_name": "example_ros2_interface",
+  "non_idl_tuples": [
+    "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface:msg/RobotPose.msg",
+    "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface:msg/RobotStatus.msg",
+    "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface:srv/MoveRobot.srv"
+  ]
+}

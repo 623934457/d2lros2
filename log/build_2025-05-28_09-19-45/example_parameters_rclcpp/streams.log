@@ -1,0 +1,25 @@
+[0.022s] Invoking command in '/home/gao/d2lros2/build/example_parameters_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/build/example_parameters_rclcpp -- -j4 -l4
+[0.110s] [ 50%] [32mBuilding CXX object CMakeFiles/parameters_basic.dir/src/parameters_basic.cpp.o[0m
+[4.756s] [100%] [32m[1mLinking CXX executable parameters_basic[0m
+[4.960s] [100%] Built target parameters_basic
+[4.975s] Invoked command in '/home/gao/d2lros2/build/example_parameters_rclcpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/build/example_parameters_rclcpp -- -j4 -l4
+[4.990s] Invoking command in '/home/gao/d2lros2/build/example_parameters_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gao/d2lros2/build/example_parameters_rclcpp
+[5.003s] -- Install configuration: ""
+[5.004s] -- Installing: /home/gao/d2lros2/install/example_parameters_rclcpp/lib/example_parameters_rclcpp/parameters_basic
+[5.004s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/install/example_parameters_rclcpp/lib/example_parameters_rclcpp/parameters_basic" to ""
+[5.005s] -- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/ament_index/resource_index/package_run_dependencies/example_parameters_rclcpp
+[5.005s] -- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/ament_index/resource_index/parent_prefix_path/example_parameters_rclcpp
+[5.005s] -- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/environment/ament_prefix_path.sh
+[5.005s] -- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/environment/ament_prefix_path.dsv
+[5.006s] -- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/environment/path.sh
+[5.006s] -- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/environment/path.dsv
+[5.006s] -- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/local_setup.bash
+[5.006s] -- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/local_setup.sh
+[5.006s] -- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/local_setup.zsh
+[5.006s] -- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/local_setup.dsv
+[5.007s] -- Installing: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/package.dsv
+[5.007s] -- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/ament_index/resource_index/packages/example_parameters_rclcpp
+[5.007s] -- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/cmake/example_parameters_rclcppConfig.cmake
+[5.007s] -- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/cmake/example_parameters_rclcppConfig-version.cmake
+[5.007s] -- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/package.xml
+[5.009s] Invoked command in '/home/gao/d2lros2/build/example_parameters_rclcpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gao/d2lros2/build/example_parameters_rclcpp

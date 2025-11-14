@@ -1,0 +1,91 @@
+[0.025s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/topics/minimal_publisher -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher
+[0.260s] -- The C compiler identification is GNU 13.3.0
+[0.461s] -- The CXX compiler identification is GNU 13.3.0
+[0.528s] -- Detecting C compiler ABI info
+[0.752s] -- Detecting C compiler ABI info - done
+[0.816s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.819s] -- Detecting C compile features
+[0.832s] -- Detecting C compile features - done
+[0.872s] -- Detecting CXX compiler ABI info
+[1.250s] -- Detecting CXX compiler ABI info - done
+[1.283s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.284s] -- Detecting CXX compile features
+[1.286s] -- Detecting CXX compile features - done
+[1.309s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.767s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.040s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.155s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.201s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.245s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.298s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.521s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.528s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.762s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.842s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.925s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.251s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[3.378s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.052s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.058s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.059s] -- Configured cppcheck include dirs: 
+[4.060s] -- Configured cppcheck exclude dirs and/or files: 
+[4.066s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[4.067s] -- Configured cpplint exclude dirs and/or files: 
+[4.074s] -- Added test 'lint_cmake' to check CMake code style
+[4.079s] -- Added test 'uncrustify' to check C / C++ code style
+[4.079s] -- Configured uncrustify additional arguments: 
+[4.086s] -- Added test 'xmllint' to check XML markup files
+[4.092s] -- Configuring done (4.0s)
+[4.263s] -- Generating done (0.1s)
+[4.324s] -- Build files have been written to: /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_publisher
+[4.391s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_publisher' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/topics/minimal_publisher -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher
+[4.392s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_publisher -- -j4 -l4
+[4.545s] [  8%] [32mBuilding CXX object CMakeFiles/publisher_lambda.dir/lambda.cpp.o[0m
+[21.349s] [ 16%] [32m[1mLinking CXX executable publisher_lambda[0m
+[21.849s] [ 16%] Built target publisher_lambda
+[21.896s] [ 25%] [32mBuilding CXX object CMakeFiles/publisher_member_function_with_unique_network_flow_endpoints.dir/member_function_with_unique_network_flow_endpoints.cpp.o[0m
+[34.938s] [ 33%] [32m[1mLinking CXX executable publisher_member_function_with_unique_network_flow_endpoints[0m
+[35.478s] [ 33%] Built target publisher_member_function_with_unique_network_flow_endpoints
+[35.525s] [ 41%] [32mBuilding CXX object CMakeFiles/publisher_wait_for_all_acked.dir/member_function_with_wait_for_all_acked.cpp.o[0m
+[49.261s] [ 50%] [32m[1mLinking CXX executable publisher_wait_for_all_acked[0m
+[49.830s] [ 50%] Built target publisher_wait_for_all_acked
+[49.875s] [ 58%] [32mBuilding CXX object CMakeFiles/publisher_not_composable.dir/not_composable.cpp.o[0m
+[61.723s] [ 66%] [32m[1mLinking CXX executable publisher_not_composable[0m
+[62.193s] [ 66%] Built target publisher_not_composable
+[62.238s] [ 75%] [32mBuilding CXX object CMakeFiles/publisher_member_function_with_type_adapter.dir/member_function_with_type_adapter.cpp.o[0m
+[75.080s] [ 83%] [32m[1mLinking CXX executable publisher_member_function_with_type_adapter[0m
+[75.659s] [ 83%] Built target publisher_member_function_with_type_adapter
+[75.712s] [ 91%] [32mBuilding CXX object CMakeFiles/publisher_member_function.dir/member_function.cpp.o[0m
+[88.511s] [100%] [32m[1mLinking CXX executable publisher_member_function[0m
+[89.011s] [100%] Built target publisher_member_function
+[89.037s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_publisher' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_publisher -- -j4 -l4
+[89.041s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_publisher
+[89.067s] -- Install configuration: ""
+[89.069s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/lib/examples_rclcpp_minimal_publisher/publisher_lambda
+[89.075s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/lib/examples_rclcpp_minimal_publisher/publisher_lambda" to ""
+[89.076s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/lib/examples_rclcpp_minimal_publisher/publisher_member_function
+[89.082s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/lib/examples_rclcpp_minimal_publisher/publisher_member_function" to ""
+[89.082s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/lib/examples_rclcpp_minimal_publisher/publisher_member_function_with_type_adapter
+[89.086s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/lib/examples_rclcpp_minimal_publisher/publisher_member_function_with_type_adapter" to ""
+[89.087s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/lib/examples_rclcpp_minimal_publisher/publisher_member_function_with_unique_network_flow_endpoints
+[89.090s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/lib/examples_rclcpp_minimal_publisher/publisher_member_function_with_unique_network_flow_endpoints" to ""
+[89.091s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/lib/examples_rclcpp_minimal_publisher/publisher_wait_for_all_acked
+[89.095s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/lib/examples_rclcpp_minimal_publisher/publisher_wait_for_all_acked" to ""
+[89.096s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/lib/examples_rclcpp_minimal_publisher/publisher_not_composable
+[89.100s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/lib/examples_rclcpp_minimal_publisher/publisher_not_composable" to ""
+[89.101s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/ament_index/resource_index/package_run_dependencies/examples_rclcpp_minimal_publisher
+[89.103s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/ament_index/resource_index/parent_prefix_path/examples_rclcpp_minimal_publisher
+[89.104s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/examples_rclcpp_minimal_publisher/environment/ament_prefix_path.sh
+[89.106s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/examples_rclcpp_minimal_publisher/environment/ament_prefix_path.dsv
+[89.107s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/examples_rclcpp_minimal_publisher/environment/path.sh
+[89.108s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/examples_rclcpp_minimal_publisher/environment/path.dsv
+[89.109s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/examples_rclcpp_minimal_publisher/local_setup.bash
+[89.110s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/examples_rclcpp_minimal_publisher/local_setup.sh
+[89.111s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/examples_rclcpp_minimal_publisher/local_setup.zsh
+[89.112s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/examples_rclcpp_minimal_publisher/local_setup.dsv
+[89.113s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/examples_rclcpp_minimal_publisher/package.dsv
+[89.114s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/ament_index/resource_index/packages/examples_rclcpp_minimal_publisher
+[89.115s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/examples_rclcpp_minimal_publisher/cmake/examples_rclcpp_minimal_publisherConfig.cmake
+[89.116s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/examples_rclcpp_minimal_publisher/cmake/examples_rclcpp_minimal_publisherConfig-version.cmake
+[89.117s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher/share/examples_rclcpp_minimal_publisher/package.xml
+[89.124s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_publisher' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_publisher

@@ -1,0 +1,8 @@
+[01m[K/home/gao/d2lros2/src/example_parameters_rclcpp/src/parameters_basic.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[01m[K/home/gao/d2lros2/src/example_parameters_rclcpp/src/parameters_basic.cpp:19:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kshundown[m[K’ is not a member of ‘[01m[Krclcpp[m[K’; did you mean ‘[01m[Kshutdown[m[K’?
+   19 |    rclcpp::[01;31m[Kshundown[m[K();
+      |            [01;31m[K^~~~~~~~[m[K
+      |            [32m[Kshutdown[m[K
+gmake[2]: *** [CMakeFiles/parameters_basic.dir/build.make:76：CMakeFiles/parameters_basic.dir/src/parameters_basic.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/parameters_basic.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

@@ -1,0 +1,5 @@
+[console_scripts]
+gz_pose_to_tf = fishbot_description.gz_pose_to_tf:main
+laser_frame_fixer = fishbot_description.laser_frame_fixer:main
+static_tf_broadcaster = fishbot_description.imu_tf_broadcaster:main
+ultrasonic_frame_fixer = fishbot_description.ultrasonic_frame_fixer:main

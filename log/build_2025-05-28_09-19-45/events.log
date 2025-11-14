@@ -1,0 +1,114 @@
+[0.000000] (-) TimerEvent: {}
+[0.000662] (-) JobUnselected: {'identifier': 'example_cpp'}
+[0.000776] (-) JobUnselected: {'identifier': 'example_interfaces_rclcpp'}
+[0.001025] (-) JobUnselected: {'identifier': 'example_interfaces_rclpy'}
+[0.001362] (-) JobUnselected: {'identifier': 'example_py'}
+[0.001447] (-) JobUnselected: {'identifier': 'example_ros2_interface'}
+[0.001541] (-) JobUnselected: {'identifier': 'example_ros2_interfaces'}
+[0.001731] (-) JobUnselected: {'identifier': 'example_service_rclpy'}
+[0.001810] (-) JobUnselected: {'identifier': 'example_topic_rclcpp'}
+[0.001881] (-) JobUnselected: {'identifier': 'examples_rclcpp_async_client'}
+[0.002251] (-) JobUnselected: {'identifier': 'examples_rclcpp_cbg_executor'}
+[0.002324] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_action_client'}
+[0.002384] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_action_server'}
+[0.002439] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_client'}
+[0.002497] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_composition'}
+[0.002561] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_publisher'}
+[0.002625] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_service'}
+[0.002684] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_subscriber'}
+[0.002748] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_timer'}
+[0.002809] (-) JobUnselected: {'identifier': 'examples_rclcpp_multithreaded_executor'}
+[0.002893] (-) JobUnselected: {'identifier': 'examples_rclcpp_wait_set'}
+[0.003034] (-) JobUnselected: {'identifier': 'examples_rclpy_executors'}
+[0.003104] (-) JobUnselected: {'identifier': 'examples_rclpy_guard_conditions'}
+[0.003275] (-) JobUnselected: {'identifier': 'examples_rclpy_minimal_action_client'}
+[0.003334] (-) JobUnselected: {'identifier': 'examples_rclpy_minimal_action_server'}
+[0.003391] (-) JobUnselected: {'identifier': 'examples_rclpy_minimal_client'}
+[0.003449] (-) JobUnselected: {'identifier': 'examples_rclpy_minimal_publisher'}
+[0.003506] (-) JobUnselected: {'identifier': 'examples_rclpy_minimal_service'}
+[0.003587] (-) JobUnselected: {'identifier': 'examples_rclpy_minimal_subscriber'}
+[0.003793] (-) JobUnselected: {'identifier': 'examples_rclpy_pointcloud_publisher'}
+[0.003852] (-) JobUnselected: {'identifier': 'first_node'}
+[0.003913] (-) JobUnselected: {'identifier': 'launch_testing_examples'}
+[0.003983] (example_parameters_rclcpp) JobQueued: {'identifier': 'example_parameters_rclcpp', 'dependencies': OrderedDict()}
+[0.004150] (example_parameters_rclcpp) JobStarted: {'identifier': 'example_parameters_rclcpp'}
+[0.021545] (example_parameters_rclcpp) JobProgress: {'identifier': 'example_parameters_rclcpp', 'progress': 'cmake'}
+[0.022442] (example_parameters_rclcpp) JobProgress: {'identifier': 'example_parameters_rclcpp', 'progress': 'build'}
+[0.023512] (example_parameters_rclcpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/gao/d2lros2/build/example_parameters_rclcpp', '--', '-j4', '-l4'], 'cwd': '/home/gao/d2lros2/build/example_parameters_rclcpp', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:en', 'USER': 'gao', 'LC_TIME': 'zh_CN.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/gao', 'OLDPWD': '/home/gao', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'SYSTEMD_EXEC_PID': '3726', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/gao/d2lros2/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'gao', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'gao', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/home/gao/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/gao/.local/bin:/home/gao/.local/bin', 'SESSION_MANAGER': 'local/gao-ThinkPad-L430:@/tmp/.ICE-unix/3526,unix/gao-ThinkPad-L430:/tmp/.ICE-unix/3526', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/3a80eb0f_44b4_4a46_a58e_0ae85986a771', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.QZNZ62', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.110', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '101', 'AMENT_PREFIX_PATH': '/home/gao/d2lros2/install/example_parameters_rclcpp:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/gao/d2lros2/build/example_parameters_rclcpp', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/gao/d2lros2/install/example_parameters_rclcpp:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.098962] (-) TimerEvent: {}
+[0.113661] (example_parameters_rclcpp) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/parameters_basic.dir/src/parameters_basic.cpp.o\x1b[0m\n'}
+[0.199100] (-) TimerEvent: {}
+[0.299451] (-) TimerEvent: {}
+[0.399784] (-) TimerEvent: {}
+[0.500139] (-) TimerEvent: {}
+[0.600489] (-) TimerEvent: {}
+[0.700815] (-) TimerEvent: {}
+[0.801167] (-) TimerEvent: {}
+[0.901557] (-) TimerEvent: {}
+[1.001906] (-) TimerEvent: {}
+[1.102274] (-) TimerEvent: {}
+[1.202626] (-) TimerEvent: {}
+[1.302973] (-) TimerEvent: {}
+[1.403354] (-) TimerEvent: {}
+[1.503695] (-) TimerEvent: {}
+[1.604045] (-) TimerEvent: {}
+[1.704427] (-) TimerEvent: {}
+[1.804763] (-) TimerEvent: {}
+[1.905124] (-) TimerEvent: {}
+[2.005484] (-) TimerEvent: {}
+[2.105833] (-) TimerEvent: {}
+[2.206190] (-) TimerEvent: {}
+[2.306547] (-) TimerEvent: {}
+[2.406906] (-) TimerEvent: {}
+[2.507275] (-) TimerEvent: {}
+[2.607632] (-) TimerEvent: {}
+[2.708061] (-) TimerEvent: {}
+[2.808474] (-) TimerEvent: {}
+[2.908804] (-) TimerEvent: {}
+[3.009157] (-) TimerEvent: {}
+[3.109643] (-) TimerEvent: {}
+[3.210016] (-) TimerEvent: {}
+[3.310528] (-) TimerEvent: {}
+[3.410879] (-) TimerEvent: {}
+[3.511247] (-) TimerEvent: {}
+[3.611647] (-) TimerEvent: {}
+[3.712040] (-) TimerEvent: {}
+[3.812402] (-) TimerEvent: {}
+[3.912749] (-) TimerEvent: {}
+[4.013120] (-) TimerEvent: {}
+[4.113467] (-) TimerEvent: {}
+[4.213804] (-) TimerEvent: {}
+[4.314151] (-) TimerEvent: {}
+[4.414489] (-) TimerEvent: {}
+[4.514881] (-) TimerEvent: {}
+[4.615244] (-) TimerEvent: {}
+[4.715600] (-) TimerEvent: {}
+[4.760026] (example_parameters_rclcpp) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable parameters_basic\x1b[0m\n'}
+[4.815737] (-) TimerEvent: {}
+[4.916254] (-) TimerEvent: {}
+[4.963843] (example_parameters_rclcpp) StdoutLine: {'line': b'[100%] Built target parameters_basic\n'}
+[4.979233] (example_parameters_rclcpp) CommandEnded: {'returncode': 0}
+[4.980223] (example_parameters_rclcpp) JobProgress: {'identifier': 'example_parameters_rclcpp', 'progress': 'install'}
+[4.993687] (example_parameters_rclcpp) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/gao/d2lros2/build/example_parameters_rclcpp'], 'cwd': '/home/gao/d2lros2/build/example_parameters_rclcpp', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:en', 'USER': 'gao', 'LC_TIME': 'zh_CN.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/gao', 'OLDPWD': '/home/gao', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'SYSTEMD_EXEC_PID': '3726', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/gao/d2lros2/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'gao', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'gao', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/home/gao/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/gao/.local/bin:/home/gao/.local/bin', 'SESSION_MANAGER': 'local/gao-ThinkPad-L430:@/tmp/.ICE-unix/3526,unix/gao-ThinkPad-L430:/tmp/.ICE-unix/3526', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/3a80eb0f_44b4_4a46_a58e_0ae85986a771', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.QZNZ62', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.110', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '101', 'AMENT_PREFIX_PATH': '/home/gao/d2lros2/install/example_parameters_rclcpp:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/gao/d2lros2/build/example_parameters_rclcpp', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/gao/d2lros2/install/example_parameters_rclcpp:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[5.007118] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.007799] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/install/example_parameters_rclcpp/lib/example_parameters_rclcpp/parameters_basic\n'}
+[5.008404] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/install/example_parameters_rclcpp/lib/example_parameters_rclcpp/parameters_basic" to ""\n'}
+[5.008785] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/ament_index/resource_index/package_run_dependencies/example_parameters_rclcpp\n'}
+[5.008949] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/ament_index/resource_index/parent_prefix_path/example_parameters_rclcpp\n'}
+[5.009117] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/environment/ament_prefix_path.sh\n'}
+[5.009363] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/environment/ament_prefix_path.dsv\n'}
+[5.009672] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/environment/path.sh\n'}
+[5.009843] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/environment/path.dsv\n'}
+[5.010016] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/local_setup.bash\n'}
+[5.010195] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/local_setup.sh\n'}
+[5.010328] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/local_setup.zsh\n'}
+[5.010455] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/local_setup.dsv\n'}
+[5.010580] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/package.dsv\n'}
+[5.010704] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/ament_index/resource_index/packages/example_parameters_rclcpp\n'}
+[5.010886] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/cmake/example_parameters_rclcppConfig.cmake\n'}
+[5.011065] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/cmake/example_parameters_rclcppConfig-version.cmake\n'}
+[5.011218] (example_parameters_rclcpp) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/install/example_parameters_rclcpp/share/example_parameters_rclcpp/package.xml\n'}
+[5.012390] (example_parameters_rclcpp) CommandEnded: {'returncode': 0}
+[5.016420] (-) TimerEvent: {}
+[5.036705] (example_parameters_rclcpp) JobEnded: {'identifier': 'example_parameters_rclcpp', 'rc': 0}
+[5.038529] (-) EventReactorShutdown: {}

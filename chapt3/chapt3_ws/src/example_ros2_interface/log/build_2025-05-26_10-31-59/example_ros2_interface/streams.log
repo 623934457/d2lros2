@@ -1,0 +1,310 @@
+[0.018s] Invoking command in '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface
+[0.039s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.390s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.399s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.481s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.533s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.535s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[1.825s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[2.813s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.139s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.149s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[4.393s] -- Found PythonExtra: /usr/bin/python3  
+[5.157s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[5.322s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[5.392s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.393s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_generator_c>;$<BUILD_INTERFACE:/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_typesupport_fastrtps_c>;$<BUILD_INTERFACE:/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_typesupport_introspection_c>;$<BUILD_INTERFACE:/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_generator_cpp>;$<BUILD_INTERFACE:/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_typesupport_fastrtps_cpp>;$<BUILD_INTERFACE:/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_typesupport_introspection_cpp>;/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_generator_c;/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface/rosidl_generator_py
+[5.393s] -- Configured cppcheck exclude dirs and/or files: 
+[5.396s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.396s] -- Configured 'flake8' exclude dirs and/or files: 
+[5.400s] -- Added test 'lint_cmake' to check CMake code style
+[5.403s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.419s] -- Added test 'uncrustify' to check C / C++ code style
+[5.420s] -- Configured uncrustify additional arguments: 
+[5.424s] -- Added test 'xmllint' to check XML markup files
+[5.429s] -- Configuring done (5.4s)
+[5.500s] -- Generating done (0.1s)
+[5.518s] -- Build files have been written to: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface
+[5.535s] Invoked command in '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface
+[5.537s] Invoking command in '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface -- -j4 -l4
+[5.614s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[5.629s] [  1%] Built target ament_cmake_python_copy_example_ros2_interface
+[5.997s] running egg_info
+[5.999s] creating example_ros2_interface.egg-info
+[6.042s] [  1%] Built target example_ros2_interface__rosidl_generator_type_description
+[6.043s] writing example_ros2_interface.egg-info/PKG-INFO
+[6.043s] writing dependency_links to example_ros2_interface.egg-info/dependency_links.txt
+[6.043s] writing top-level names to example_ros2_interface.egg-info/top_level.txt
+[6.043s] writing manifest file 'example_ros2_interface.egg-info/SOURCES.txt'
+[6.064s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[6.076s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[6.219s] reading manifest file 'example_ros2_interface.egg-info/SOURCES.txt'
+[6.219s] writing manifest file 'example_ros2_interface.egg-info/SOURCES.txt'
+[6.292s] [  5%] Built target ament_cmake_python_build_example_ros2_interface_egg
+[6.887s] [  5%] Built target example_ros2_interface__cpp
+[6.942s] [  9%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/msg/detail/robot_pose__functions.c.o[0m
+[6.942s] [  9%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/msg/detail/robot_pose__type_support.c.o[0m
+[6.943s] [ 11%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/msg/detail/robot_pose__description.c.o[0m
+[6.945s] [ 12%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/msg/detail/robot_status__description.c.o[0m
+[7.023s] [ 14%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/msg/detail/robot_status__functions.c.o[0m
+[7.043s] [ 16%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/msg/detail/robot_status__type_support.c.o[0m
+[7.069s] [ 18%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/srv/detail/move_robot__description.c.o[0m
+[7.091s] [ 20%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/srv/detail/move_robot__functions.c.o[0m
+[7.116s] [ 22%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_c.dir/rosidl_generator_c/example_ros2_interface/srv/detail/move_robot__type_support.c.o[0m
+[7.237s] [ 24%] [32m[1mLinking C shared library libexample_ros2_interface__rosidl_generator_c.so[0m
+[7.305s] [ 24%] Built target example_ros2_interface__rosidl_generator_c
+[7.332s] [ 27%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[7.333s] [ 27%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[7.333s] [ 29%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[7.334s] [ 31%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[8.201s] [ 33%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/example_ros2_interface/msg/robot_pose__type_support.cpp.o[0m
+[8.205s] [ 35%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/example_ros2_interface/msg/robot_pose__type_support.cpp.o[0m
+[8.316s] [ 37%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/example_ros2_interface/msg/robot_status__type_support.cpp.o[0m
+[8.386s] [ 38%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/example_ros2_interface/msg/detail/robot_pose__type_support.c.o[0m
+[8.423s] [ 40%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/example_ros2_interface/srv/move_robot__type_support.cpp.o[0m
+[8.484s] [ 42%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/example_ros2_interface/msg/detail/robot_status__type_support.c.o[0m
+[8.538s] [ 44%] [32m[1mLinking CXX shared library libexample_ros2_interface__rosidl_typesupport_c.so[0m
+[8.586s] [ 46%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/example_ros2_interface/srv/detail/move_robot__type_support.c.o[0m
+[8.616s] [ 48%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/example_ros2_interface/msg/detail/robot_pose__type_support_c.cpp.o[0m
+[8.641s] [ 48%] Built target example_ros2_interface__rosidl_typesupport_c
+[8.662s] [ 50%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/example_ros2_interface/msg/detail/robot_status__type_support_c.cpp.o[0m
+[8.729s] [ 51%] [32m[1mLinking C shared library libexample_ros2_interface__rosidl_typesupport_introspection_c.so[0m
+[8.816s] [ 51%] Built target example_ros2_interface__rosidl_typesupport_introspection_c
+[8.843s] [ 53%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/example_ros2_interface/srv/detail/move_robot__type_support_c.cpp.o[0m
+[9.182s] [ 55%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/example_ros2_interface/msg/robot_status__type_support.cpp.o[0m
+[9.997s] [ 57%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/example_ros2_interface/srv/move_robot__type_support.cpp.o[0m
+[10.013s] [ 59%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[10.083s] [ 61%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[10.393s] [ 62%] [32m[1mLinking CXX shared library libexample_ros2_interface__rosidl_typesupport_fastrtps_c.so[0m
+[10.640s] [ 62%] Built target example_ros2_interface__rosidl_typesupport_fastrtps_c
+[11.183s] [ 64%] [32m[1mLinking CXX shared library libexample_ros2_interface__rosidl_typesupport_cpp.so[0m
+[11.232s] [ 66%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/example_ros2_interface/msg/detail/robot_pose__type_support.cpp.o[0m
+[11.246s] [ 68%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/example_ros2_interface/msg/detail/robot_status__type_support.cpp.o[0m
+[11.397s] [ 70%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/example_ros2_interface/msg/detail/dds_fastrtps/robot_pose__type_support.cpp.o[0m
+[11.439s] [ 70%] Built target example_ros2_interface__rosidl_typesupport_cpp
+[11.478s] [ 72%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/example_ros2_interface/msg/detail/dds_fastrtps/robot_status__type_support.cpp.o[0m
+[12.148s] [ 74%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/example_ros2_interface/srv/detail/dds_fastrtps/move_robot__type_support.cpp.o[0m
+[12.243s] [ 75%] [32mBuilding CXX object CMakeFiles/example_ros2_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/example_ros2_interface/srv/detail/move_robot__type_support.cpp.o[0m
+[13.300s] [ 77%] [32m[1mLinking CXX shared library libexample_ros2_interface__rosidl_typesupport_introspection_cpp.so[0m
+[13.444s] [ 77%] Built target example_ros2_interface__rosidl_typesupport_introspection_cpp
+[13.694s] [ 79%] [32m[1mLinking CXX shared library libexample_ros2_interface__rosidl_typesupport_fastrtps_cpp.so[0m
+[13.834s] [ 79%] Built target example_ros2_interface__rosidl_typesupport_fastrtps_cpp
+[13.862s] [ 79%] Built target example_ros2_interface
+[13.892s] [ 81%] [34m[1mGenerating Python code for ROS interfaces[0m
+[14.874s] [ 81%] Built target example_ros2_interface__py
+[14.909s] [ 85%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_py.dir/rosidl_generator_py/example_ros2_interface/msg/_robot_status_s.c.o[0m
+[14.909s] [ 85%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_py.dir/rosidl_generator_py/example_ros2_interface/srv/_move_robot_s.c.o[0m
+[14.909s] [ 87%] [32mBuilding C object CMakeFiles/example_ros2_interface__rosidl_generator_py.dir/rosidl_generator_py/example_ros2_interface/msg/_robot_pose_s.c.o[0m
+[15.264s] [ 88%] [32m[1mLinking C shared library libexample_ros2_interface__rosidl_generator_py.so[0m
+[15.346s] [ 88%] Built target example_ros2_interface__rosidl_generator_py
+[15.379s] [ 90%] [32mBuilding C object CMakeFiles/example_ros2_interface_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/example_ros2_interface/_example_ros2_interface_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[15.380s] [ 92%] [32mBuilding C object CMakeFiles/example_ros2_interface_s__rosidl_typesupport_c.dir/rosidl_generator_py/example_ros2_interface/_example_ros2_interface_s.ep.rosidl_typesupport_c.c.o[0m
+[15.384s] [ 94%] [32mBuilding C object CMakeFiles/example_ros2_interface_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/example_ros2_interface/_example_ros2_interface_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[15.582s] [ 96%] [32m[1mLinking C shared module rosidl_generator_py/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_c.so[0m
+[15.628s] [ 96%] Built target example_ros2_interface_s__rosidl_typesupport_c
+[15.682s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_introspection_c.so[0m
+[15.688s] [100%] [32m[1mLinking C shared module rosidl_generator_py/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_fastrtps_c.so[0m
+[15.729s] [100%] Built target example_ros2_interface_s__rosidl_typesupport_introspection_c
+[15.736s] [100%] Built target example_ros2_interface_s__rosidl_typesupport_fastrtps_c
+[15.756s] Invoked command in '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface -- -j4 -l4
+[15.770s] Invoking command in '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface
+[15.782s] -- Install configuration: ""
+[15.782s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/ament_index/resource_index/rosidl_interfaces/example_ros2_interface
+[15.782s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/msg/RobotPose.json
+[15.783s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/msg/RobotStatus.json
+[15.783s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/srv/MoveRobot.json
+[15.783s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface
+[15.783s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv
+[15.783s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail
+[15.784s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__type_support.c
+[15.784s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__description.c
+[15.784s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__functions.c
+[15.784s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__struct.h
+[15.785s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__functions.h
+[15.785s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__type_support.h
+[15.785s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/move_robot.h
+[15.785s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg
+[15.785s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/rosidl_generator_c__visibility_control.h
+[15.786s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail
+[15.786s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__functions.c
+[15.786s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__type_support.c
+[15.786s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__functions.c
+[15.786s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__struct.h
+[15.786s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__type_support.h
+[15.787s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__struct.h
+[15.787s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__type_support.c
+[15.787s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__description.c
+[15.787s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__description.c
+[15.787s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__functions.h
+[15.788s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__functions.h
+[15.788s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__type_support.h
+[15.788s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/robot_pose.h
+[15.788s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/robot_status.h
+[15.788s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/library_path.sh
+[15.789s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/library_path.dsv
+[15.789s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_generator_c.so
+[15.790s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_generator_c.so" to ""
+[15.790s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface
+[15.790s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv
+[15.790s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail
+[15.790s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__rosidl_typesupport_fastrtps_c.h
+[15.791s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg
+[15.791s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail
+[15.791s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__rosidl_typesupport_fastrtps_c.h
+[15.791s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__rosidl_typesupport_fastrtps_c.h
+[15.791s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[15.791s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_fastrtps_c.so
+[15.792s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_fastrtps_c.so" to ""
+[15.792s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface
+[15.792s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv
+[15.792s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail
+[15.792s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__type_support.c
+[15.792s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__rosidl_typesupport_introspection_c.h
+[15.793s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg
+[15.793s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail
+[15.793s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__rosidl_typesupport_introspection_c.h
+[15.793s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__type_support.c
+[15.793s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__type_support.c
+[15.793s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__rosidl_typesupport_introspection_c.h
+[15.793s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[15.794s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_introspection_c.so
+[15.794s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_introspection_c.so" to ""
+[15.794s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_c.so
+[15.794s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_c.so" to ""
+[15.795s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface
+[15.795s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv
+[15.795s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail
+[15.795s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__builder.hpp
+[15.795s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__type_support.hpp
+[15.795s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__struct.hpp
+[15.796s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__traits.hpp
+[15.796s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/move_robot.hpp
+[15.796s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg
+[15.796s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail
+[15.796s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__struct.hpp
+[15.797s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__traits.hpp
+[15.797s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__traits.hpp
+[15.797s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__type_support.hpp
+[15.797s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__builder.hpp
+[15.797s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__builder.hpp
+[15.797s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__type_support.hpp
+[15.798s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__struct.hpp
+[15.798s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/robot_pose.hpp
+[15.798s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/robot_status.hpp
+[15.798s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/rosidl_generator_cpp__visibility_control.hpp
+[15.798s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface
+[15.799s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv
+[15.799s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail
+[15.799s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/dds_fastrtps
+[15.799s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__rosidl_typesupport_fastrtps_cpp.hpp
+[15.799s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg
+[15.799s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail
+[15.799s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/dds_fastrtps
+[15.800s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[15.800s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__rosidl_typesupport_fastrtps_cpp.hpp
+[15.800s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[15.800s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_fastrtps_cpp.so
+[15.800s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_fastrtps_cpp.so" to ""
+[15.801s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface
+[15.801s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv
+[15.801s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail
+[15.801s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__type_support.cpp
+[15.801s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/srv/detail/move_robot__rosidl_typesupport_introspection_cpp.hpp
+[15.802s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg
+[15.802s] -- Up-to-date: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail
+[15.802s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__rosidl_typesupport_introspection_cpp.hpp
+[15.802s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__type_support.cpp
+[15.802s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_status__type_support.cpp
+[15.802s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/include/example_ros2_interface/example_ros2_interface/msg/detail/robot_pose__rosidl_typesupport_introspection_cpp.hpp
+[15.803s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_introspection_cpp.so
+[15.803s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_introspection_cpp.so" to ""
+[15.803s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_cpp.so
+[15.803s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_typesupport_cpp.so" to ""
+[15.803s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/pythonpath.sh
+[15.804s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/pythonpath.dsv
+[15.804s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface-0.0.0-py3.12.egg-info
+[15.804s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface-0.0.0-py3.12.egg-info/top_level.txt
+[15.804s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface-0.0.0-py3.12.egg-info/dependency_links.txt
+[15.804s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface-0.0.0-py3.12.egg-info/PKG-INFO
+[15.805s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface-0.0.0-py3.12.egg-info/SOURCES.txt
+[15.805s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface
+[15.805s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/srv
+[15.805s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/srv/_move_robot_s.c
+[15.805s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/srv/__init__.py
+[15.805s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/srv/_move_robot.py
+[15.805s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/_example_ros2_interface_s.ep.rosidl_typesupport_introspection_c.c
+[15.806s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/_example_ros2_interface_s.ep.rosidl_typesupport_fastrtps_c.c
+[15.806s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_fastrtps_c.so
+[15.806s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg
+[15.806s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/_robot_pose_s.c
+[15.806s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/_robot_status.py
+[15.806s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/_robot_pose.py
+[15.807s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/__init__.py
+[15.807s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/_robot_status_s.c
+[15.807s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_introspection_c.so
+[15.807s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_c.so
+[15.807s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/__init__.py
+[15.808s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/_example_ros2_interface_s.ep.rosidl_typesupport_c.c
+[15.878s] Listing '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface'...
+[15.878s] Compiling '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/__init__.py'...
+[15.878s] Listing '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg'...
+[15.878s] Compiling '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/__init__.py'...
+[15.879s] Compiling '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/_robot_pose.py'...
+[15.879s] Compiling '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/msg/_robot_status.py'...
+[15.879s] Listing '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/srv'...
+[15.879s] Compiling '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/srv/__init__.py'...
+[15.879s] Compiling '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/srv/_move_robot.py'...
+[15.889s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_fastrtps_c.so
+[15.890s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_fastrtps_c.so" to ""
+[15.890s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_introspection_c.so
+[15.891s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_introspection_c.so" to ""
+[15.891s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_c.so
+[15.892s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/python3.12/site-packages/example_ros2_interface/example_ros2_interface_s__rosidl_typesupport_c.so" to ""
+[15.892s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_generator_py.so
+[15.893s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/lib/libexample_ros2_interface__rosidl_generator_py.so" to ""
+[15.893s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/msg/RobotPose.idl
+[15.893s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/msg/RobotStatus.idl
+[15.893s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/srv/MoveRobot.idl
+[15.893s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/msg/RobotPose.msg
+[15.894s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/msg/RobotStatus.msg
+[15.894s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/srv/MoveRobot.srv
+[15.894s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/ament_index/resource_index/package_run_dependencies/example_ros2_interface
+[15.894s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/ament_index/resource_index/parent_prefix_path/example_ros2_interface
+[15.895s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/ament_prefix_path.sh
+[15.895s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/ament_prefix_path.dsv
+[15.895s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/path.sh
+[15.895s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/environment/path.dsv
+[15.896s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/local_setup.bash
+[15.896s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/local_setup.sh
+[15.896s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/local_setup.zsh
+[15.896s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/local_setup.dsv
+[15.896s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/package.dsv
+[15.897s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/ament_index/resource_index/packages/example_ros2_interface
+[15.897s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_generator_cExport.cmake
+[15.897s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_generator_cExport-noconfig.cmake
+[15.898s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_typesupport_fastrtps_cExport.cmake
+[15.898s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[15.898s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_introspection_cExport.cmake
+[15.899s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[15.899s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_cExport.cmake
+[15.899s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_cExport-noconfig.cmake
+[15.900s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_generator_cppExport.cmake
+[15.900s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_typesupport_fastrtps_cppExport.cmake
+[15.900s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[15.900s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_introspection_cppExport.cmake
+[15.901s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[15.901s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_cppExport.cmake
+[15.901s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interface__rosidl_typesupport_cppExport-noconfig.cmake
+[15.902s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_generator_pyExport.cmake
+[15.902s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/export_example_ros2_interface__rosidl_generator_pyExport-noconfig.cmake
+[15.902s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/rosidl_cmake-extras.cmake
+[15.903s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/ament_cmake_export_dependencies-extras.cmake
+[15.903s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/ament_cmake_export_include_directories-extras.cmake
+[15.903s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/ament_cmake_export_libraries-extras.cmake
+[15.903s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/ament_cmake_export_targets-extras.cmake
+[15.904s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[15.904s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[15.904s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interfaceConfig.cmake
+[15.904s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/cmake/example_ros2_interfaceConfig-version.cmake
+[15.905s] -- Installing: /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/install/example_ros2_interface/share/example_ros2_interface/package.xml
+[15.909s] Invoked command in '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gao/d2lros2/chapt3/chapt3_ws/src/example_ros2_interface/build/example_ros2_interface

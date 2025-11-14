@@ -1,0 +1,17 @@
+[ 16%] Built target listener
+[ 16%] Built target wait_set_talker
+[ 25%] Built target talker
+[ 33%] Built target wait_set_listener
+[ 45%] Built target wait_set
+[ 50%] Built target static_wait_set
+[ 58%] Built target thread_safe_wait_set
+[ 62%] [32mBuilding CXX object CMakeFiles/wait_set_topics_and_timer.dir/src/wait_set_topics_and_timer.cpp.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/executor_random_order.dir/src/executor_random_order.cpp.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/wait_set_random_order.dir/src/wait_set_random_order.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/wait_set_topics_with_different_rates.dir/src/wait_set_topics_with_different_rates.cpp.o[0m
+[ 79%] [32m[1mLinking CXX executable executor_random_order[0m
+[ 79%] Built target executor_random_order
+[ 83%] [32m[1mLinking CXX executable wait_set_topics_with_different_rates[0m
+[ 83%] Built target wait_set_topics_with_different_rates
+[ 87%] [32m[1mLinking CXX executable wait_set_random_order[0m
+[ 87%] Built target wait_set_random_order

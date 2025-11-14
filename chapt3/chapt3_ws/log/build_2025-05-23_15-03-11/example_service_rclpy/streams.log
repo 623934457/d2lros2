@@ -1,0 +1,22 @@
+[1.307s] Invoking command in '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_service_rclpy': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/example_service_rclpy build --build-base /home/gao/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/build install --record /home/gao/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/install.log --single-version-externally-managed install_data
+[1.734s] running egg_info
+[1.766s] writing ../../build/example_service_rclpy/example_service_rclpy.egg-info/PKG-INFO
+[1.766s] writing dependency_links to ../../build/example_service_rclpy/example_service_rclpy.egg-info/dependency_links.txt
+[1.767s] writing entry points to ../../build/example_service_rclpy/example_service_rclpy.egg-info/entry_points.txt
+[1.767s] writing requirements to ../../build/example_service_rclpy/example_service_rclpy.egg-info/requires.txt
+[1.767s] writing top-level names to ../../build/example_service_rclpy/example_service_rclpy.egg-info/top_level.txt
+[1.833s] reading manifest file '../../build/example_service_rclpy/example_service_rclpy.egg-info/SOURCES.txt'
+[1.835s] writing manifest file '../../build/example_service_rclpy/example_service_rclpy.egg-info/SOURCES.txt'
+[1.835s] running build
+[1.835s] running build_py
+[1.835s] running install
+[1.845s] running install_lib
+[1.878s] running install_data
+[1.878s] running install_egg_info
+[1.913s] removing '/home/gao/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.12/site-packages/example_service_rclpy-0.0.0-py3.12.egg-info' (and everything under it)
+[1.913s] Copying ../../build/example_service_rclpy/example_service_rclpy.egg-info to /home/gao/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.12/site-packages/example_service_rclpy-0.0.0-py3.12.egg-info
+[1.915s] running install_scripts
+[2.131s] Installing service_client_02 script to /home/gao/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/example_service_rclpy
+[2.132s] Installing service_server_02 script to /home/gao/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/example_service_rclpy
+[2.132s] writing list of installed files to '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/install.log'
+[2.181s] Invoked command in '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_service_rclpy' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/example_service_rclpy build --build-base /home/gao/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/build install --record /home/gao/d2lros2/chapt3/chapt3_ws/build/example_service_rclpy/install.log --single-version-externally-managed install_data

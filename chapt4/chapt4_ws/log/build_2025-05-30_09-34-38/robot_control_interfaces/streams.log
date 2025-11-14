@@ -1,0 +1,8 @@
+[0.021s] Invoking command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces -- -j4 -l4
+[0.122s] [31mCMake Error at CMakeLists.txt:16:
+[0.122s]   Parse error.  Function missing ending ")".  End of file reached.
+[0.122s] 
+[0.122s] [0m
+[0.123s] -- Configuring incomplete, errors occurred!
+[0.130s] gmake: *** [Makefile:226：cmake_check_build_system] 错误 1
+[0.133s] Invoked command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces -- -j4 -l4

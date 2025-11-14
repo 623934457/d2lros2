@@ -1,0 +1,70 @@
+[0.017s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_timer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/timers/minimal_timer -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer
+[0.162s] -- The C compiler identification is GNU 13.3.0
+[0.314s] -- The CXX compiler identification is GNU 13.3.0
+[0.354s] -- Detecting C compiler ABI info
+[0.571s] -- Detecting C compiler ABI info - done
+[0.606s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.606s] -- Detecting C compile features
+[0.611s] -- Detecting C compile features - done
+[0.636s] -- Detecting CXX compiler ABI info
+[0.912s] -- Detecting CXX compiler ABI info - done
+[0.946s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.948s] -- Detecting CXX compile features
+[0.949s] -- Detecting CXX compile features - done
+[0.956s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.393s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.725s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.854s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.906s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.959s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.027s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.306s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.316s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.548s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.609s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.673s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.904s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.360s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.363s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.365s] -- Configured cppcheck include dirs: 
+[3.368s] -- Configured cppcheck exclude dirs and/or files: 
+[3.369s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.369s] -- Configured cpplint exclude dirs and/or files: 
+[3.372s] -- Added test 'lint_cmake' to check CMake code style
+[3.376s] -- Added test 'uncrustify' to check C / C++ code style
+[3.376s] -- Configured uncrustify additional arguments: 
+[3.379s] -- Added test 'xmllint' to check XML markup files
+[3.387s] -- Configuring done (3.3s)
+[3.429s] -- Generating done (0.0s)
+[3.445s] -- Build files have been written to: /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_timer
+[3.473s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_timer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/timers/minimal_timer -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer
+[3.479s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_timer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_timer -- -j4 -l4
+[3.595s] [ 25%] [32mBuilding CXX object CMakeFiles/timer_lambda.dir/lambda.cpp.o[0m
+[13.259s] [ 50%] [32m[1mLinking CXX executable timer_lambda[0m
+[13.596s] [ 50%] Built target timer_lambda
+[13.645s] [ 75%] [32mBuilding CXX object CMakeFiles/timer_member_function.dir/member_function.cpp.o[0m
+[22.911s] [100%] [32m[1mLinking CXX executable timer_member_function[0m
+[23.267s] [100%] Built target timer_member_function
+[23.292s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_timer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_timer -- -j4 -l4
+[23.294s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_timer': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_timer
+[23.313s] -- Install configuration: ""
+[23.314s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/lib/examples_rclcpp_minimal_timer/timer_lambda
+[23.315s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/lib/examples_rclcpp_minimal_timer/timer_lambda" to ""
+[23.316s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/lib/examples_rclcpp_minimal_timer/timer_member_function
+[23.318s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/lib/examples_rclcpp_minimal_timer/timer_member_function" to ""
+[23.319s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/ament_index/resource_index/package_run_dependencies/examples_rclcpp_minimal_timer
+[23.320s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/ament_index/resource_index/parent_prefix_path/examples_rclcpp_minimal_timer
+[23.322s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/examples_rclcpp_minimal_timer/environment/ament_prefix_path.sh
+[23.323s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/examples_rclcpp_minimal_timer/environment/ament_prefix_path.dsv
+[23.324s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/examples_rclcpp_minimal_timer/environment/path.sh
+[23.325s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/examples_rclcpp_minimal_timer/environment/path.dsv
+[23.325s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/examples_rclcpp_minimal_timer/local_setup.bash
+[23.327s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/examples_rclcpp_minimal_timer/local_setup.sh
+[23.327s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/examples_rclcpp_minimal_timer/local_setup.zsh
+[23.328s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/examples_rclcpp_minimal_timer/local_setup.dsv
+[23.329s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/examples_rclcpp_minimal_timer/package.dsv
+[23.330s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/ament_index/resource_index/packages/examples_rclcpp_minimal_timer
+[23.331s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/examples_rclcpp_minimal_timer/cmake/examples_rclcpp_minimal_timerConfig.cmake
+[23.332s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/examples_rclcpp_minimal_timer/cmake/examples_rclcpp_minimal_timerConfig-version.cmake
+[23.334s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer/share/examples_rclcpp_minimal_timer/package.xml
+[23.337s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_timer' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_timer

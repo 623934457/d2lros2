@@ -1,0 +1,52 @@
+[0.018s] Invoking command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces -- -j4 -l4
+[0.061s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.420s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.431s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.534s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.612s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.045s] [31mCMake Error at /opt/ros/jazzy/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:57 (message):
+[1.046s]   execute_process(/usr/bin/python3 -m rosidl_adapter --package-name
+[1.047s]   robot_control_interfaces --arguments-file
+[1.047s]   /home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces/rosidl_adapter__arguments__robot_control_interfaces.json
+[1.048s]   --output-dir
+[1.048s]   /home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces/rosidl_adapter/robot_control_interfaces
+[1.049s]   --output-file
+[1.049s]   /home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces/rosidl_adapter/robot_control_interfaces.idls)
+[1.050s]   returned error code 1:
+[1.050s] 
+[1.051s]   Error with: robot_control_interfaces MoveRobot_Feedback
+[1.051s]   ————————————————
+[1.052s] 
+[1.052s]   Traceback (most recent call last):
+[1.053s] 
+[1.053s]     File "<frozen runpy>", line 198, in _run_module_as_main
+[1.054s]     File "<frozen runpy>", line 88, in _run_code
+[1.054s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/__main__.py", line 19, in <module>
+[1.055s]       sys.exit(main())
+[1.055s]                ^^^^^^
+[1.056s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/main.py", line 53, in main
+[1.056s]       abs_idl_file = convert_to_idl(
+[1.057s]                      ^^^^^^^^^^^^^^^
+[1.057s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/__init__.py", line 29, in convert_to_idl
+[1.058s]       return convert_action_to_idl(
+[1.058s]              ^^^^^^^^^^^^^^^^^^^^^^
+[1.059s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/action/__init__.py", line 28, in convert_action_to_idl
+[1.059s]       action = parse_action_string(package_name, input_file.stem, content)
+[1.060s]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.060s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/parser.py", line 907, in parse_action_string
+[1.061s]       feedback_message = parse_message_string(
+[1.061s]                          ^^^^^^^^^^^^^^^^^^^^^
+[1.062s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/parser.py", line 511, in parse_message_string
+[1.063s]       raise InvalidFieldDefinition(line)
+[1.063s] 
+[1.064s]   rosidl_adapter.parser.InvalidFieldDefinition:
+[1.064s]   ————————————————
+[1.065s] 
+[1.065s] Call Stack (most recent call first):
+[1.066s]   /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:132 (rosidl_adapt_interfaces)
+[1.066s]   CMakeLists.txt:16 (rosidl_generate_interfaces)
+[1.067s] 
+[1.067s] [0m
+[1.068s] -- Configuring incomplete, errors occurred!
+[1.069s] gmake: *** [Makefile:226：cmake_check_build_system] 错误 1
+[1.074s] Invoked command in '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces -- -j4 -l4

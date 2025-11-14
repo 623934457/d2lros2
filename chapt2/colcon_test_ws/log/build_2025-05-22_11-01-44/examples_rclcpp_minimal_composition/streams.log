@@ -1,0 +1,85 @@
+[0.068s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_composition': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/composition/minimal_composition -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition
+[0.565s] -- The C compiler identification is GNU 13.3.0
+[0.923s] -- The CXX compiler identification is GNU 13.3.0
+[1.028s] -- Detecting C compiler ABI info
+[1.513s] -- Detecting C compiler ABI info - done
+[1.611s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.612s] -- Detecting C compile features
+[1.619s] -- Detecting C compile features - done
+[1.666s] -- Detecting CXX compiler ABI info
+[2.115s] -- Detecting CXX compiler ABI info - done
+[2.158s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.159s] -- Detecting CXX compile features
+[2.161s] -- Detecting CXX compile features - done
+[2.185s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[3.030s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[4.043s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[4.343s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[4.463s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[4.629s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.779s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.260s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[5.272s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[5.693s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[5.808s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[5.937s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.475s] -- Found rclcpp_components: 28.1.9 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[6.696s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[6.821s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[7.210s] -- Added test 'copyright' to check source files copyright and LICENSE
+[7.224s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[7.227s] -- Configured cppcheck include dirs: /home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/composition/minimal_composition/include
+[7.228s] -- Configured cppcheck exclude dirs and/or files: 
+[7.234s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[7.234s] -- Configured cpplint exclude dirs and/or files: 
+[7.239s] -- Added test 'lint_cmake' to check CMake code style
+[7.247s] -- Added test 'uncrustify' to check C / C++ code style
+[7.247s] -- Configured uncrustify additional arguments: 
+[7.254s] -- Added test 'xmllint' to check XML markup files
+[7.258s] -- Configuring done (7.1s)
+[7.361s] -- Generating done (0.1s)
+[7.392s] -- Build files have been written to: /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_composition
+[7.426s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_composition' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/composition/minimal_composition -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition
+[7.427s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_composition': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_composition -- -j4 -l4
+[7.670s] [ 11%] [32mBuilding CXX object CMakeFiles/composition_nodes.dir/src/publisher_node.cpp.o[0m
+[27.976s] [ 22%] [32mBuilding CXX object CMakeFiles/composition_nodes.dir/src/subscriber_node.cpp.o[0m
+[50.813s] [ 33%] [32m[1mLinking CXX shared library libcomposition_nodes.so[0m
+[51.825s] [ 33%] Built target composition_nodes
+[51.877s] [ 44%] [32mBuilding CXX object CMakeFiles/composition_publisher.dir/src/standalone_publisher.cpp.o[0m
+[61.199s] [ 55%] [32m[1mLinking CXX executable composition_publisher[0m
+[61.866s] [ 55%] Built target composition_publisher
+[61.912s] [ 66%] [32mBuilding CXX object CMakeFiles/composition_composed.dir/src/composed.cpp.o[0m
+[70.888s] [ 77%] [32m[1mLinking CXX executable composition_composed[0m
+[71.593s] [ 77%] Built target composition_composed
+[71.645s] [ 88%] [32mBuilding CXX object CMakeFiles/composition_subscriber.dir/src/standalone_subscriber.cpp.o[0m
+[80.903s] [100%] [32m[1mLinking CXX executable composition_subscriber[0m
+[81.641s] [100%] Built target composition_subscriber
+[81.671s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_composition' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_composition -- -j4 -l4
+[81.673s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_composition': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_composition
+[81.695s] -- Install configuration: ""
+[81.695s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/examples_rclcpp_minimal_composition/environment/library_path.sh
+[81.696s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/examples_rclcpp_minimal_composition/environment/library_path.dsv
+[81.697s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/lib/libcomposition_nodes.so
+[81.708s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/lib/libcomposition_nodes.so" to ""
+[81.709s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/lib/examples_rclcpp_minimal_composition/composition_publisher
+[81.710s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/lib/examples_rclcpp_minimal_composition/composition_publisher" to ""
+[81.711s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/lib/examples_rclcpp_minimal_composition/composition_subscriber
+[81.713s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/lib/examples_rclcpp_minimal_composition/composition_subscriber" to ""
+[81.715s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/lib/examples_rclcpp_minimal_composition/composition_composed
+[81.716s] -- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/lib/examples_rclcpp_minimal_composition/composition_composed" to ""
+[81.717s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/ament_index/resource_index/package_run_dependencies/examples_rclcpp_minimal_composition
+[81.719s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/ament_index/resource_index/parent_prefix_path/examples_rclcpp_minimal_composition
+[81.720s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/examples_rclcpp_minimal_composition/environment/ament_prefix_path.sh
+[81.721s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/examples_rclcpp_minimal_composition/environment/ament_prefix_path.dsv
+[81.722s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/examples_rclcpp_minimal_composition/environment/path.sh
+[81.722s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/examples_rclcpp_minimal_composition/environment/path.dsv
+[81.723s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/examples_rclcpp_minimal_composition/local_setup.bash
+[81.725s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/examples_rclcpp_minimal_composition/local_setup.sh
+[81.726s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/examples_rclcpp_minimal_composition/local_setup.zsh
+[81.728s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/examples_rclcpp_minimal_composition/local_setup.dsv
+[81.730s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/examples_rclcpp_minimal_composition/package.dsv
+[81.730s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/ament_index/resource_index/packages/examples_rclcpp_minimal_composition
+[81.732s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/examples_rclcpp_minimal_composition/cmake/examples_rclcpp_minimal_compositionConfig.cmake
+[81.733s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/examples_rclcpp_minimal_composition/cmake/examples_rclcpp_minimal_compositionConfig-version.cmake
+[81.734s] -- Installing: /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/share/examples_rclcpp_minimal_composition/package.xml
+[81.741s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_composition' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_composition

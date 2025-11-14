@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-a9595d11987f3a97b7f3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "example_action_rclcpp",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "action_control_01::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_control_01-9adc11b7367b4130d1f7.json",
+					"name" : "action_control_01",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "action_robot_01::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-action_robot_01-d80044e8c1fe992d60f7.json",
+					"name" : "action_robot_01",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "example_action_rclcpp_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-example_action_rclcpp_uninstall-426219acfb69d5e018db.json",
+					"name" : "example_action_rclcpp_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-680cd6e2e8d7fe56c75d.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/gao/d2lros2/chapt4/chapt4_ws/build/example_action_rclcpp",
+		"source" : "/home/gao/d2lros2/chapt4/chapt4_ws/src/example_action_rclcpp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

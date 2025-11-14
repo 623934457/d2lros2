@@ -1,0 +1,91 @@
+[0.026s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_subscriber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/topics/minimal_subscriber -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber
+[0.174s] -- The C compiler identification is GNU 13.3.0
+[0.327s] -- The CXX compiler identification is GNU 13.3.0
+[0.365s] -- Detecting C compiler ABI info
+[0.599s] -- Detecting C compiler ABI info - done
+[0.636s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.637s] -- Detecting C compile features
+[0.639s] -- Detecting C compile features - done
+[0.662s] -- Detecting CXX compiler ABI info
+[0.933s] -- Detecting CXX compiler ABI info - done
+[0.971s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.971s] -- Detecting CXX compile features
+[0.973s] -- Detecting CXX compile features - done
+[0.981s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.406s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.685s] -- Found rclcpp: 28.1.9 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.808s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.865s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.940s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.003s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.294s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.304s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.643s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.704s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.774s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.037s] -- Found rclcpp_components: 28.1.9 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[3.150s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[3.238s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[3.615s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.620s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.621s] -- Configured cppcheck include dirs: 
+[3.622s] -- Configured cppcheck exclude dirs and/or files: 
+[3.626s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.627s] -- Configured cpplint exclude dirs and/or files: 
+[3.628s] -- Added test 'lint_cmake' to check CMake code style
+[3.631s] -- Added test 'uncrustify' to check C / C++ code style
+[3.634s] -- Configured uncrustify additional arguments: 
+[3.634s] -- Added test 'xmllint' to check XML markup files
+[3.635s] -- Configuring done (3.6s)
+[3.778s] -- Generating done (0.1s)
+[3.829s] -- Build files have been written to: /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_subscriber
+[3.864s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_subscriber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/topics/minimal_subscriber -DCMAKE_INSTALL_PREFIX=/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_subscriber
+[3.866s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_subscriber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_subscriber -- -j4 -l4
+[3.989s] [  4%] [32mBuilding CXX object CMakeFiles/subscriber_lambda.dir/lambda.cpp.o[0m
+[26.683s] [  8%] [32m[1mLinking CXX executable subscriber_lambda[0m
+[27.447s] [  8%] Built target subscriber_lambda
+[27.492s] [ 12%] [32mBuilding CXX object CMakeFiles/subscriber_member_function_with_type_adapter.dir/member_function_with_type_adapter.cpp.o[0m
+[52.479s] [ 16%] [32m[1mLinking CXX executable subscriber_member_function_with_type_adapter[0m
+[53.410s] [ 16%] Built target subscriber_member_function_with_type_adapter
+[53.456s] [ 20%] [32mBuilding CXX object CMakeFiles/subscriber_member_function_with_unique_network_flow_endpoints.dir/member_function_with_unique_network_flow_endpoints.cpp.o[0m
+[75.262s] [ 25%] [32m[1mLinking CXX executable subscriber_member_function_with_unique_network_flow_endpoints[0m
+[76.055s] [ 25%] Built target subscriber_member_function_with_unique_network_flow_endpoints
+[76.110s] [ 29%] [32mBuilding CXX object CMakeFiles/subscriber_not_composable.dir/not_composable.cpp.o[0m
+[94.074s] [ 33%] [32m[1mLinking CXX executable subscriber_not_composable[0m
+[94.582s] [ 33%] Built target subscriber_not_composable
+[94.621s] [ 37%] [32mBuilding CXX object CMakeFiles/subscriber_content_filtering.dir/content_filtering.cpp.o[0m
+[107.906s] [ 41%] [32m[1mLinking CXX executable subscriber_content_filtering[0m
+[108.401s] [ 41%] Built target subscriber_content_filtering
+[108.431s] [ 45%] [32mBuilding CXX object CMakeFiles/wait_set_subscriber_library.dir/wait_set_subscriber.cpp.o[0m
+[120.474s] [ 50%] [32mBuilding CXX object CMakeFiles/wait_set_subscriber.dir/rclcpp_components/node_main_wait_set_subscriber.cpp.o[0m
+[121.552s] [ 54%] [32mBuilding CXX object CMakeFiles/subscriber_member_function_with_topic_statistics.dir/member_function_with_topic_statistics.cpp.o[0m
+[122.611s] [ 58%] [32mBuilding CXX object CMakeFiles/subscriber_member_function.dir/member_function.cpp.o[0m
+[129.407s] [ 62%] [32mBuilding CXX object CMakeFiles/wait_set_subscriber_library.dir/static_wait_set_subscriber.cpp.o[0m
+[135.232s] [ 66%] [32m[1mLinking CXX executable wait_set_subscriber[0m
+[136.330s] [ 66%] Built target wait_set_subscriber
+[155.257s] [ 70%] [32m[1mLinking CXX executable subscriber_member_function[0m
+[155.281s] [ 75%] [32m[1mLinking CXX executable subscriber_member_function_with_topic_statistics[0m
+[156.098s] [ 75%] Built target subscriber_member_function
+[156.192s] [ 75%] Built target subscriber_member_function_with_topic_statistics
+[158.103s] [ 79%] [32mBuilding CXX object CMakeFiles/wait_set_subscriber_library.dir/time_triggered_wait_set_subscriber.cpp.o[0m
+[162.182s] [01m[K/home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/topics/minimal_subscriber/time_triggered_wait_set_subscriber.cpp:[m[K In member function ‘[01m[Kvoid TimeTriggeredWaitSetSubscriber::[01;32m[Kspin_wait_set[m[K()[m[K’:
+[162.182s] [01m[K/home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/topics/minimal_subscriber/time_triggered_wait_set_subscriber.cpp:74:39:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::TimerBase::execute_callback()[m[K’
+[162.182s]    74 |               [01;31m[Ktimer_->execute_callback()[m[K;
+[162.182s]       |               [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[162.182s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/callback_group.hpp:30[m[K,
+[162.183s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[162.183s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[162.183s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[162.183s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executor_options.hpp:22[m[K,
+[162.183s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executor.hpp:38[m[K,
+[162.184s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[162.184s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[162.184s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172[m[K,
+[162.184s]                  from [01m[K/home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/topics/minimal_subscriber/time_triggered_wait_set_subscriber.cpp:18[m[K:
+[162.184s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/timer.hpp:124:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kvirtual void rclcpp::TimerBase::[01;32m[Kexecute_callback[m[K(const std::shared_ptr<void>&)[m[K’
+[162.184s]   124 |   [01;36m[Kexecute_callback[m[K(const std::shared_ptr<void> & data) = 0;
+[162.184s]       |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[162.184s] [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/timer.hpp:124:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 0 provided
+[165.709s] gmake[2]: *** [CMakeFiles/wait_set_subscriber_library.dir/build.make:104：CMakeFiles/wait_set_subscriber_library.dir/time_triggered_wait_set_subscriber.cpp.o] 错误 1
+[165.710s] gmake[1]: *** [CMakeFiles/Makefile2:339：CMakeFiles/wait_set_subscriber_library.dir/all] 错误 2
+[165.713s] gmake: *** [Makefile:146：all] 错误 2

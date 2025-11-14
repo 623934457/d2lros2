@@ -1,0 +1,5 @@
+  File "/home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/lib/python3.12/site-packages/example_interfaces_rclpy/example_interfaces_robot_02.py", line 6
+    def __init__(self) -> None"
+                              ^
+SyntaxError: unterminated string literal (detected at line 6)
+

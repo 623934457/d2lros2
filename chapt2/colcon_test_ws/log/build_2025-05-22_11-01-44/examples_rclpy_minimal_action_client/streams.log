@@ -1,0 +1,49 @@
+[2.586s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclpy/actions/minimal_action_client': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/examples_rclpy_minimal_action_client build --build-base /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build install --record /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/install.log --single-version-externally-managed install_data
+[3.517s] running egg_info
+[3.518s] creating ../../../../../build/examples_rclpy_minimal_action_client/examples_rclpy_minimal_action_client.egg-info
+[3.589s] writing ../../../../../build/examples_rclpy_minimal_action_client/examples_rclpy_minimal_action_client.egg-info/PKG-INFO
+[3.590s] writing dependency_links to ../../../../../build/examples_rclpy_minimal_action_client/examples_rclpy_minimal_action_client.egg-info/dependency_links.txt
+[3.590s] writing entry points to ../../../../../build/examples_rclpy_minimal_action_client/examples_rclpy_minimal_action_client.egg-info/entry_points.txt
+[3.591s] writing requirements to ../../../../../build/examples_rclpy_minimal_action_client/examples_rclpy_minimal_action_client.egg-info/requires.txt
+[3.592s] writing top-level names to ../../../../../build/examples_rclpy_minimal_action_client/examples_rclpy_minimal_action_client.egg-info/top_level.txt
+[3.592s] writing manifest file '../../../../../build/examples_rclpy_minimal_action_client/examples_rclpy_minimal_action_client.egg-info/SOURCES.txt'
+[3.743s] reading manifest file '../../../../../build/examples_rclpy_minimal_action_client/examples_rclpy_minimal_action_client.egg-info/SOURCES.txt'
+[3.745s] writing manifest file '../../../../../build/examples_rclpy_minimal_action_client/examples_rclpy_minimal_action_client.egg-info/SOURCES.txt'
+[3.746s] running build
+[3.746s] running build_py
+[3.747s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build
+[3.748s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build/lib
+[3.748s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build/lib/examples_rclpy_minimal_action_client
+[3.749s] copying examples_rclpy_minimal_action_client/client_asyncio.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build/lib/examples_rclpy_minimal_action_client
+[3.751s] copying examples_rclpy_minimal_action_client/client_not_composable.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build/lib/examples_rclpy_minimal_action_client
+[3.751s] copying examples_rclpy_minimal_action_client/client.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build/lib/examples_rclpy_minimal_action_client
+[3.752s] copying examples_rclpy_minimal_action_client/__init__.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build/lib/examples_rclpy_minimal_action_client
+[3.752s] copying examples_rclpy_minimal_action_client/client_cancel.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build/lib/examples_rclpy_minimal_action_client
+[3.752s] running install
+[3.773s] running install_lib
+[3.848s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages/examples_rclpy_minimal_action_client
+[3.848s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build/lib/examples_rclpy_minimal_action_client/client_asyncio.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages/examples_rclpy_minimal_action_client
+[3.849s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build/lib/examples_rclpy_minimal_action_client/client_not_composable.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages/examples_rclpy_minimal_action_client
+[3.849s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build/lib/examples_rclpy_minimal_action_client/client.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages/examples_rclpy_minimal_action_client
+[3.850s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build/lib/examples_rclpy_minimal_action_client/__init__.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages/examples_rclpy_minimal_action_client
+[3.850s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build/lib/examples_rclpy_minimal_action_client/client_cancel.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages/examples_rclpy_minimal_action_client
+[3.851s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages/examples_rclpy_minimal_action_client/client_asyncio.py to client_asyncio.cpython-312.pyc
+[3.855s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages/examples_rclpy_minimal_action_client/client_not_composable.py to client_not_composable.cpython-312.pyc
+[3.857s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages/examples_rclpy_minimal_action_client/client.py to client.cpython-312.pyc
+[3.859s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages/examples_rclpy_minimal_action_client/__init__.py to __init__.cpython-312.pyc
+[3.859s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages/examples_rclpy_minimal_action_client/client_cancel.py to client_cancel.cpython-312.pyc
+[3.861s] running install_data
+[3.862s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/share/ament_index
+[3.863s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/share/ament_index/resource_index
+[3.863s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/share/ament_index/resource_index/packages
+[3.863s] copying resource/examples_rclpy_minimal_action_client -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/share/ament_index/resource_index/packages
+[3.864s] copying package.xml -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/share/examples_rclpy_minimal_action_client
+[3.864s] running install_egg_info
+[3.943s] Copying ../../../../../build/examples_rclpy_minimal_action_client/examples_rclpy_minimal_action_client.egg-info to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages/examples_rclpy_minimal_action_client-0.15.3-py3.12.egg-info
+[3.945s] running install_scripts
+[4.406s] Installing client script to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/examples_rclpy_minimal_action_client
+[4.406s] Installing client_asyncio script to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/examples_rclpy_minimal_action_client
+[4.407s] Installing client_cancel script to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/examples_rclpy_minimal_action_client
+[4.408s] Installing client_not_composable script to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/examples_rclpy_minimal_action_client
+[4.408s] writing list of installed files to '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/install.log'
+[4.500s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclpy/actions/minimal_action_client' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/examples_rclpy_minimal_action_client build --build-base /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/build install --record /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_action_client/install.log --single-version-externally-managed install_data

@@ -1,0 +1,19 @@
+[0.022s] Invoking command in '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp -- -j4 -l4
+[0.117s] [ 50%] [32mBuilding CXX object CMakeFiles/topic_publisher_01.dir/src/topic_publisher_01.cpp.o[0m
+[3.467s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:30:5:[m[K [01;31m[Kerror: [m[K‘[01m[Krclcpp[m[K’ does not name a type
+[3.467s]    30 |     [01;31m[Krclcpp[m[K:Publisher<std_msgs::msg::String>::SharedPtr command_publisher_;
+[3.468s]       |     [01;31m[K^~~~~~[m[K
+[3.481s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:[m[K In constructor ‘[01m[KTopicPublisher01::[01;32m[KTopicPublisher01[m[K(std::string)[m[K’:
+[3.481s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:12:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcommand_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcount_publishers[m[K’?
+[3.481s]    12 |         [01;31m[Kcommand_publisher_[m[K = this->create_publisher<std_msgs::msg::String>("command",10);
+[3.481s]       |         [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[3.481s]       |         [32m[Kcount_publishers[m[K
+[3.508s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:[m[K In member function ‘[01m[Kvoid TopicPublisher01::[01;32m[Ktimer_callback[m[K()[m[K’:
+[3.508s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_topic_rclcpp/src/topic_publisher_01.cpp:25:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kcommand_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcount_publishers[m[K’?
+[3.509s]    25 |          [01;31m[Kcommand_publisher_[m[K->publish(message);
+[3.509s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[3.509s]       |          [32m[Kcount_publishers[m[K
+[4.981s] gmake[2]: *** [CMakeFiles/topic_publisher_01.dir/build.make:76：CMakeFiles/topic_publisher_01.dir/src/topic_publisher_01.cpp.o] 错误 1
+[4.982s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/topic_publisher_01.dir/all] 错误 2
+[4.982s] gmake: *** [Makefile:146：all] 错误 2
+[4.987s] Invoked command in '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/gao/d2lros2/chapt2/chapt2_ws/install/example_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/gao/d2lros2/chapt3/chapt3_ws/build/example_topic_rclcpp -- -j4 -l4

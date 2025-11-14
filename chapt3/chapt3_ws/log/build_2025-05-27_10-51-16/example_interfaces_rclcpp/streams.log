@@ -1,0 +1,43 @@
+[0.024s] Invoking command in '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_interfaces_rclcpp': CMAKE_PREFIX_PATH=/home/gao/d2lros2/chapt3/chapt3_ws/install/example_ros2_interfaces:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_interfaces_rclcpp:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_ros2_interface:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_interfaces_rclpy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt3/chapt3_ws/install/example_ros2_interfaces/lib/python3.12/site-packages:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.12/site-packages:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_interfaces_rclpy/lib/python3.12/site-packages:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_ros2_interface/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/gao/d2lros2/chapt3/chapt3_ws/build/example_interfaces_rclcpp -- -j4 -l4
+[0.115s] [ 75%] [32mBuilding CXX object CMakeFiles/example_interfaces_robot_01.dir/src/example_interfaces_robot_01.cpp.o[0m
+[0.115s] [ 75%] Built target example_interfaces_control_01
+[3.667s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclcpp/src/example_interfaces_robot_01.cpp:[m[K In constructor ‘[01m[KExampleInterfacesRobot::[01;32m[KExampleInterfacesRobot[m[K(std::string)[m[K’:
+[3.667s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclcpp/src/example_interfaces_robot_01.cpp:66:56:[m[K [01;31m[Kerror: [m[K‘[01m[Khandle_move_robot[m[K’ is not a member of ‘[01m[KExampleInterfacesRobot[m[K’
+[3.667s]    66 |       "move_robot", std::bind(&ExampleInterfacesRobot::[01;31m[Khandle_move_robot[m[K, this, std::placeholders::_1, std::placeholders::_2));
+[3.667s]       |                                                        [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[3.686s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[3.686s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[3.686s]                  from [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclcpp/src/example_interfaces_robot_01.cpp:3[m[K:
+[3.686s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclcpp/src/example_interfaces_robot_01.cpp:[m[K In function ‘[01m[Kvoid[01;32m[K handle_move_robot[m[K(std::shared_ptr<example_ros2_interfaces::srv::MoveRobot_Request_<std::allocator<void> > >, std::shared_ptr<example_ros2_interfaces::srv::MoveRobot_Response_<std::allocator<void> > >)[m[K’:
+[3.687s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclcpp/src/example_interfaces_robot_01.cpp:101:17:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[3.687s]   101 |     RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "收到请求移动距离：%f，当前位置：%f", request->distance, robot.get_current_pose());
+[3.687s]       |                 [01;31m[K^~~~[m[K
+[3.687s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclcpp/src/example_interfaces_robot_01.cpp:101:17:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[3.687s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclcpp/src/example_interfaces_robot_01.cpp:101:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.687s]   101 |     [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "收到请求移动距离：%f，当前位置：%f", request->distance, robot.get_current_pose());
+[3.687s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[3.687s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclcpp/src/example_interfaces_robot_01.cpp:101:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.688s]   101 |     [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "收到请求移动距离：%f，当前位置：%f", request->distance, robot.get_current_pose());
+[3.688s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[3.688s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclcpp/src/example_interfaces_robot_01.cpp:101:5:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.688s]   101 |     [01;31m[KRCLCPP_INFO[m[K(this->get_logger(), "收到请求移动距离：%f，当前位置：%f", request->distance, robot.get_current_pose());
+[3.688s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[3.688s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K:
+[3.688s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclcpp/src/example_interfaces_robot_01.cpp:101:17:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[3.688s]   101 |     RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "收到请求移动距离：%f，当前位置：%f", request->distance, robot.get_current_pose());
+[3.689s]       |                 [01;31m[K^~~~[m[K
+[3.689s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclcpp/src/example_interfaces_robot_01.cpp:101:17:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[3.689s]   101 |     RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(), "收到请求移动距离：%f，当前位置：%f", request->distance, robot.get_current_pose());
+[3.689s]       |                 [01;31m[K^~~~[m[K
+[3.691s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclcpp/src/example_interfaces_robot_01.cpp:101:94:[m[K [01;31m[Kerror: [m[K‘[01m[Krobot[m[K’ was not declared in this scope; did you mean ‘[01m[KRobot[m[K’?
+[3.691s]   101 | ), "收到请求移动距离：%f，当前位置：%f", request->distance, [01;31m[Krobot[m[K.get_current_pose());
+[3.692s]       |                                                             [01;31m[K^~~~~[m[K
+[3.692s] 
+[3.696s] [01m[K/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclcpp/src/example_interfaces_robot_01.cpp:102:5:[m[K [01;31m[Kerror: [m[K‘[01m[Krobot[m[K’ was not declared in this scope; did you mean ‘[01m[KRobot[m[K’?
+[3.696s]   102 |     [01;31m[Krobot[m[K.move_distance(request->distance);
+[3.696s]       |     [01;31m[K^~~~~[m[K
+[3.696s]       |     [32m[KRobot[m[K
+[5.291s] gmake[2]: *** [CMakeFiles/example_interfaces_robot_01.dir/build.make:76：CMakeFiles/example_interfaces_robot_01.dir/src/example_interfaces_robot_01.cpp.o] 错误 1
+[5.291s] gmake[1]: *** [CMakeFiles/Makefile2:139：CMakeFiles/example_interfaces_robot_01.dir/all] 错误 2
+[5.292s] gmake: *** [Makefile:146：all] 错误 2
+[5.295s] Invoked command in '/home/gao/d2lros2/chapt3/chapt3_ws/build/example_interfaces_rclcpp' returned '2': CMAKE_PREFIX_PATH=/home/gao/d2lros2/chapt3/chapt3_ws/install/example_ros2_interfaces:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_topic_rclcpp:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_interfaces_rclcpp:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_ros2_interface:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_interfaces_rclpy:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt3/chapt3_ws/install/example_ros2_interfaces/lib/python3.12/site-packages:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.12/site-packages:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_interfaces_rclpy/lib/python3.12/site-packages:/home/gao/d2lros2/chapt3/chapt3_ws/install/example_ros2_interface/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/gao/d2lros2/chapt3/chapt3_ws/build/example_interfaces_rclcpp -- -j4 -l4

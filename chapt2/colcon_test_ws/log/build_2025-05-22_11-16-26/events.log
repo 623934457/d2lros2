@@ -1,0 +1,300 @@
+[0.000000] (-) TimerEvent: {}
+[0.000306] (-) JobUnselected: {'identifier': 'examples_rclcpp_async_client'}
+[0.000585] (-) JobUnselected: {'identifier': 'examples_rclcpp_cbg_executor'}
+[0.000677] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_action_client'}
+[0.000784] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_action_server'}
+[0.000947] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_client'}
+[0.001006] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_composition'}
+[0.001154] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_publisher'}
+[0.001443] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_service'}
+[0.001547] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_subscriber'}
+[0.001663] (-) JobUnselected: {'identifier': 'examples_rclcpp_minimal_timer'}
+[0.001740] (-) JobUnselected: {'identifier': 'examples_rclcpp_multithreaded_executor'}
+[0.001779] (-) JobUnselected: {'identifier': 'examples_rclpy_executors'}
+[0.001816] (-) JobUnselected: {'identifier': 'examples_rclpy_guard_conditions'}
+[0.001852] (-) JobUnselected: {'identifier': 'examples_rclpy_minimal_action_client'}
+[0.001888] (-) JobUnselected: {'identifier': 'examples_rclpy_minimal_action_server'}
+[0.001926] (-) JobUnselected: {'identifier': 'examples_rclpy_minimal_client'}
+[0.001963] (-) JobUnselected: {'identifier': 'examples_rclpy_minimal_publisher'}
+[0.002002] (-) JobUnselected: {'identifier': 'examples_rclpy_minimal_service'}
+[0.002047] (-) JobUnselected: {'identifier': 'examples_rclpy_minimal_subscriber'}
+[0.002113] (-) JobUnselected: {'identifier': 'examples_rclpy_pointcloud_publisher'}
+[0.002149] (-) JobUnselected: {'identifier': 'launch_testing_examples'}
+[0.002208] (examples_rclcpp_wait_set) JobQueued: {'identifier': 'examples_rclcpp_wait_set', 'dependencies': OrderedDict()}
+[0.002276] (examples_rclcpp_wait_set) JobStarted: {'identifier': 'examples_rclcpp_wait_set'}
+[0.022047] (examples_rclcpp_wait_set) JobProgress: {'identifier': 'examples_rclcpp_wait_set', 'progress': 'cmake'}
+[0.023275] (examples_rclcpp_wait_set) JobProgress: {'identifier': 'examples_rclcpp_wait_set', 'progress': 'build'}
+[0.024176] (examples_rclcpp_wait_set) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_wait_set', '--', '-j4', '-l4'], 'cwd': '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_wait_set', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:en', 'USER': 'gao', 'LC_TIME': 'zh_CN.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/gao', 'OLDPWD': '/home/gao/d2lros2/chapt2', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'SYSTEMD_EXEC_PID': '3984', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/gao/d2lros2/chapt2/colcon_test_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'gao', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'gao', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/home/gao/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/gao/.local/bin:/home/gao/.local/bin', 'SESSION_MANAGER': 'local/gao-ThinkPad-L430:@/tmp/.ICE-unix/3798,unix/gao-ThinkPad-L430:/tmp/.ICE-unix/3798', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/988cdeef_b122_4160_a1a6_0ef8ac2561bc', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.W5KG62', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.110', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '101', 'AMENT_PREFIX_PATH': '/home/gao/d2lros2/chapt2/colcon_test_ws/install/launch_testing_examples:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_service:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_client:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_server:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_guard_conditions:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_executors:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_multithreaded_executor:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_service:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_client:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_server:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_cbg_executor:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclcpp_wait_set', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/gao/d2lros2/chapt2/colcon_test_ws/install/launch_testing_examples/lib/python3.12/site-packages:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher/lib/python3.12/site-packages:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber/lib/python3.12/site-packages:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_service/lib/python3.12/site-packages:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_client/lib/python3.12/site-packages:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_server/lib/python3.12/site-packages:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client/lib/python3.12/site-packages:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_guard_conditions/lib/python3.12/site-packages:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_executors/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_multithreaded_executor:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_timer:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_service:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_publisher:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_composition:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_client:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_server:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_minimal_action_client:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_cbg_executor:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclcpp_async_client:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/gao/d2lros2/chapt2/colcon_test_ws/install/launch_testing_examples:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_pointcloud_publisher:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_subscriber:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_service:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_client:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_server:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_action_client:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_guard_conditions:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_executors:/opt/ros/jazzy'}), 'shell': False}
+[0.100676] (-) TimerEvent: {}
+[0.144541] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 16%] Built target listener\n'}
+[0.145105] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 16%] Built target wait_set_talker\n'}
+[0.149415] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 25%] Built target talker\n'}
+[0.157040] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 33%] Built target wait_set_listener\n'}
+[0.200801] (-) TimerEvent: {}
+[0.209108] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 45%] Built target wait_set\n'}
+[0.211014] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 50%] Built target static_wait_set\n'}
+[0.215651] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 58%] Built target thread_safe_wait_set\n'}
+[0.219542] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/wait_set_topics_and_timer.dir/src/wait_set_topics_and_timer.cpp.o\x1b[0m\n'}
+[0.257168] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/executor_random_order.dir/src/executor_random_order.cpp.o\x1b[0m\n'}
+[0.257544] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/wait_set_random_order.dir/src/wait_set_random_order.cpp.o\x1b[0m\n'}
+[0.261453] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/wait_set_topics_with_different_rates.dir/src/wait_set_topics_with_different_rates.cpp.o\x1b[0m\n'}
+[0.302063] (-) TimerEvent: {}
+[0.404833] (-) TimerEvent: {}
+[0.505233] (-) TimerEvent: {}
+[0.608414] (-) TimerEvent: {}
+[0.708829] (-) TimerEvent: {}
+[0.809237] (-) TimerEvent: {}
+[0.909653] (-) TimerEvent: {}
+[1.012096] (-) TimerEvent: {}
+[1.112497] (-) TimerEvent: {}
+[1.212956] (-) TimerEvent: {}
+[1.313365] (-) TimerEvent: {}
+[1.413806] (-) TimerEvent: {}
+[1.516913] (-) TimerEvent: {}
+[1.617353] (-) TimerEvent: {}
+[1.717799] (-) TimerEvent: {}
+[1.818231] (-) TimerEvent: {}
+[1.918666] (-) TimerEvent: {}
+[2.019082] (-) TimerEvent: {}
+[2.119490] (-) TimerEvent: {}
+[2.221031] (-) TimerEvent: {}
+[2.321466] (-) TimerEvent: {}
+[2.423910] (-) TimerEvent: {}
+[2.524367] (-) TimerEvent: {}
+[2.624806] (-) TimerEvent: {}
+[2.725214] (-) TimerEvent: {}
+[2.825648] (-) TimerEvent: {}
+[2.928700] (-) TimerEvent: {}
+[3.029099] (-) TimerEvent: {}
+[3.129503] (-) TimerEvent: {}
+[3.229913] (-) TimerEvent: {}
+[3.330320] (-) TimerEvent: {}
+[3.430707] (-) TimerEvent: {}
+[3.531200] (-) TimerEvent: {}
+[3.634922] (-) TimerEvent: {}
+[3.735351] (-) TimerEvent: {}
+[3.835795] (-) TimerEvent: {}
+[3.936224] (-) TimerEvent: {}
+[4.036645] (-) TimerEvent: {}
+[4.137080] (-) TimerEvent: {}
+[4.237505] (-) TimerEvent: {}
+[4.337932] (-) TimerEvent: {}
+[4.439700] (-) TimerEvent: {}
+[4.540116] (-) TimerEvent: {}
+[4.640530] (-) TimerEvent: {}
+[4.740951] (-) TimerEvent: {}
+[4.844700] (-) TimerEvent: {}
+[4.945119] (-) TimerEvent: {}
+[5.045538] (-) TimerEvent: {}
+[5.145953] (-) TimerEvent: {}
+[5.246359] (-) TimerEvent: {}
+[5.346782] (-) TimerEvent: {}
+[5.447179] (-) TimerEvent: {}
+[5.547553] (-) TimerEvent: {}
+[5.647980] (-) TimerEvent: {}
+[5.749901] (-) TimerEvent: {}
+[5.850320] (-) TimerEvent: {}
+[5.950709] (-) TimerEvent: {}
+[6.051107] (-) TimerEvent: {}
+[6.152694] (-) TimerEvent: {}
+[6.253097] (-) TimerEvent: {}
+[6.353509] (-) TimerEvent: {}
+[6.455694] (-) TimerEvent: {}
+[6.556102] (-) TimerEvent: {}
+[6.656522] (-) TimerEvent: {}
+[6.756956] (-) TimerEvent: {}
+[6.857360] (-) TimerEvent: {}
+[6.874380] (examples_rclcpp_wait_set) StderrLine: {'line': b'\x1b[01m\x1b[K/home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/wait_set/src/wait_set_topics_and_timer.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint32_t\x1b[01;32m\x1b[K main\x1b[m\x1b[K(int32_t, char**)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[6.874817] (examples_rclcpp_wait_set) StderrLine: {'line': b'\x1b[01m\x1b[K/home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/wait_set/src/wait_set_topics_and_timer.cpp:75:40:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Krclcpp::TimerBase::execute_callback()\x1b[m\x1b[K\xe2\x80\x99\n'}
+[6.875090] (examples_rclcpp_wait_set) StderrLine: {'line': b'   75 |         \x1b[01;31m\x1b[Kone_off_timer->execute_callback()\x1b[m\x1b[K;\n'}
+[6.878055] (examples_rclcpp_wait_set) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~\x1b[m\x1b[K\n'}
+[6.878313] (examples_rclcpp_wait_set) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/callback_group.hpp:30\x1b[m\x1b[K,\n'}
+[6.878543] (examples_rclcpp_wait_set) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[6.878797] (examples_rclcpp_wait_set) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[6.879184] (examples_rclcpp_wait_set) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[6.879419] (examples_rclcpp_wait_set) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executor_options.hpp:22\x1b[m\x1b[K,\n'}
+[6.882786] (examples_rclcpp_wait_set) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executor.hpp:38\x1b[m\x1b[K,\n'}
+[6.883131] (examples_rclcpp_wait_set) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[6.883372] (examples_rclcpp_wait_set) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[6.883631] (examples_rclcpp_wait_set) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:172\x1b[m\x1b[K,\n'}
+[6.883892] (examples_rclcpp_wait_set) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclcpp/wait_set/src/wait_set_topics_and_timer.cpp:17\x1b[m\x1b[K:\n'}
+[6.884127] (examples_rclcpp_wait_set) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/timer.hpp:124:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kvirtual void rclcpp::TimerBase::\x1b[01;32m\x1b[Kexecute_callback\x1b[m\x1b[K(const std::shared_ptr<void>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[6.884362] (examples_rclcpp_wait_set) StderrLine: {'line': b'  124 |   \x1b[01;36m\x1b[Kexecute_callback\x1b[m\x1b[K(const std::shared_ptr<void> & data) = 0;\n'}
+[6.884619] (examples_rclcpp_wait_set) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[6.884875] (examples_rclcpp_wait_set) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/rclcpp/rclcpp/timer.hpp:124:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 1 argument, 0 provided\n'}
+[6.957491] (-) TimerEvent: {}
+[7.062889] (-) TimerEvent: {}
+[7.165703] (-) TimerEvent: {}
+[7.266127] (-) TimerEvent: {}
+[7.366568] (-) TimerEvent: {}
+[7.467010] (-) TimerEvent: {}
+[7.567429] (-) TimerEvent: {}
+[7.667858] (-) TimerEvent: {}
+[7.770340] (-) TimerEvent: {}
+[7.870775] (-) TimerEvent: {}
+[7.971208] (-) TimerEvent: {}
+[8.077101] (-) TimerEvent: {}
+[8.177531] (-) TimerEvent: {}
+[8.279810] (-) TimerEvent: {}
+[8.380211] (-) TimerEvent: {}
+[8.480637] (-) TimerEvent: {}
+[8.581697] (-) TimerEvent: {}
+[8.682107] (-) TimerEvent: {}
+[8.783698] (-) TimerEvent: {}
+[8.884089] (-) TimerEvent: {}
+[8.984690] (-) TimerEvent: {}
+[9.085511] (-) TimerEvent: {}
+[9.187701] (-) TimerEvent: {}
+[9.288104] (-) TimerEvent: {}
+[9.388511] (-) TimerEvent: {}
+[9.488929] (-) TimerEvent: {}
+[9.589319] (-) TimerEvent: {}
+[9.690707] (-) TimerEvent: {}
+[9.791114] (-) TimerEvent: {}
+[9.894698] (-) TimerEvent: {}
+[9.995111] (-) TimerEvent: {}
+[10.095525] (-) TimerEvent: {}
+[10.195940] (-) TimerEvent: {}
+[10.296340] (-) TimerEvent: {}
+[10.396702] (-) TimerEvent: {}
+[10.497105] (-) TimerEvent: {}
+[10.597510] (-) TimerEvent: {}
+[10.699744] (-) TimerEvent: {}
+[10.800190] (-) TimerEvent: {}
+[10.900627] (-) TimerEvent: {}
+[11.001049] (-) TimerEvent: {}
+[11.103896] (-) TimerEvent: {}
+[11.204350] (-) TimerEvent: {}
+[11.304757] (-) TimerEvent: {}
+[11.405155] (-) TimerEvent: {}
+[11.508698] (-) TimerEvent: {}
+[11.613950] (-) TimerEvent: {}
+[11.714488] (-) TimerEvent: {}
+[11.814920] (-) TimerEvent: {}
+[11.915468] (-) TimerEvent: {}
+[12.015901] (-) TimerEvent: {}
+[12.116325] (-) TimerEvent: {}
+[12.216713] (-) TimerEvent: {}
+[12.317125] (-) TimerEvent: {}
+[12.418044] (-) TimerEvent: {}
+[12.521117] (-) TimerEvent: {}
+[12.621514] (-) TimerEvent: {}
+[12.721936] (-) TimerEvent: {}
+[12.822366] (-) TimerEvent: {}
+[12.922814] (-) TimerEvent: {}
+[13.025700] (-) TimerEvent: {}
+[13.126115] (-) TimerEvent: {}
+[13.226546] (-) TimerEvent: {}
+[13.242366] (examples_rclcpp_wait_set) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/wait_set_topics_and_timer.dir/build.make:76\xef\xbc\x9aCMakeFiles/wait_set_topics_and_timer.dir/src/wait_set_topics_and_timer.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[13.243670] (examples_rclcpp_wait_set) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:341\xef\xbc\x9aCMakeFiles/wait_set_topics_and_timer.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[13.244103] (examples_rclcpp_wait_set) StderrLine: {'line': b'gmake[1]: *** \xe6\xad\xa3\xe5\x9c\xa8\xe7\xad\x89\xe5\xbe\x85\xe6\x9c\xaa\xe5\xae\x8c\xe6\x88\x90\xe7\x9a\x84\xe4\xbb\xbb\xe5\x8a\xa1....\n'}
+[13.326697] (-) TimerEvent: {}
+[13.427106] (-) TimerEvent: {}
+[13.527533] (-) TimerEvent: {}
+[13.628105] (-) TimerEvent: {}
+[13.728632] (-) TimerEvent: {}
+[13.829074] (-) TimerEvent: {}
+[13.929715] (-) TimerEvent: {}
+[14.030165] (-) TimerEvent: {}
+[14.130591] (-) TimerEvent: {}
+[14.230996] (-) TimerEvent: {}
+[14.331378] (-) TimerEvent: {}
+[14.431802] (-) TimerEvent: {}
+[14.532213] (-) TimerEvent: {}
+[14.632646] (-) TimerEvent: {}
+[14.733072] (-) TimerEvent: {}
+[14.834876] (-) TimerEvent: {}
+[14.935350] (-) TimerEvent: {}
+[15.038924] (-) TimerEvent: {}
+[15.139296] (-) TimerEvent: {}
+[15.239721] (-) TimerEvent: {}
+[15.340147] (-) TimerEvent: {}
+[15.440562] (-) TimerEvent: {}
+[15.541002] (-) TimerEvent: {}
+[15.641416] (-) TimerEvent: {}
+[15.741901] (-) TimerEvent: {}
+[15.842328] (-) TimerEvent: {}
+[15.942718] (-) TimerEvent: {}
+[16.043192] (-) TimerEvent: {}
+[16.143670] (-) TimerEvent: {}
+[16.245416] (-) TimerEvent: {}
+[16.345857] (-) TimerEvent: {}
+[16.446476] (-) TimerEvent: {}
+[16.546963] (-) TimerEvent: {}
+[16.647372] (-) TimerEvent: {}
+[16.747872] (-) TimerEvent: {}
+[16.848290] (-) TimerEvent: {}
+[16.949729] (-) TimerEvent: {}
+[17.050185] (-) TimerEvent: {}
+[17.150588] (-) TimerEvent: {}
+[17.251002] (-) TimerEvent: {}
+[17.353317] (-) TimerEvent: {}
+[17.454699] (-) TimerEvent: {}
+[17.555108] (-) TimerEvent: {}
+[17.655529] (-) TimerEvent: {}
+[17.755950] (-) TimerEvent: {}
+[17.856365] (-) TimerEvent: {}
+[17.956854] (-) TimerEvent: {}
+[18.059914] (-) TimerEvent: {}
+[18.160323] (-) TimerEvent: {}
+[18.260799] (-) TimerEvent: {}
+[18.361273] (-) TimerEvent: {}
+[18.461790] (-) TimerEvent: {}
+[18.562208] (-) TimerEvent: {}
+[18.662641] (-) TimerEvent: {}
+[18.765893] (-) TimerEvent: {}
+[18.869085] (-) TimerEvent: {}
+[18.969506] (-) TimerEvent: {}
+[19.069961] (-) TimerEvent: {}
+[19.170535] (-) TimerEvent: {}
+[19.270944] (-) TimerEvent: {}
+[19.345578] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 79%] \x1b[32m\x1b[1mLinking CXX executable executor_random_order\x1b[0m\n'}
+[19.371073] (-) TimerEvent: {}
+[19.471573] (-) TimerEvent: {}
+[19.572108] (-) TimerEvent: {}
+[19.672624] (-) TimerEvent: {}
+[19.773050] (-) TimerEvent: {}
+[19.873473] (-) TimerEvent: {}
+[19.929628] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 79%] Built target executor_random_order\n'}
+[19.973614] (-) TimerEvent: {}
+[20.073990] (-) TimerEvent: {}
+[20.174412] (-) TimerEvent: {}
+[20.274830] (-) TimerEvent: {}
+[20.375242] (-) TimerEvent: {}
+[20.475667] (-) TimerEvent: {}
+[20.576079] (-) TimerEvent: {}
+[20.676465] (-) TimerEvent: {}
+[20.776918] (-) TimerEvent: {}
+[20.877342] (-) TimerEvent: {}
+[20.977773] (-) TimerEvent: {}
+[21.078203] (-) TimerEvent: {}
+[21.178637] (-) TimerEvent: {}
+[21.279156] (-) TimerEvent: {}
+[21.379820] (-) TimerEvent: {}
+[21.480208] (-) TimerEvent: {}
+[21.580684] (-) TimerEvent: {}
+[21.585487] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable wait_set_topics_with_different_rates\x1b[0m\n'}
+[21.680817] (-) TimerEvent: {}
+[21.781304] (-) TimerEvent: {}
+[21.881812] (-) TimerEvent: {}
+[21.982262] (-) TimerEvent: {}
+[22.085015] (-) TimerEvent: {}
+[22.185537] (-) TimerEvent: {}
+[22.240836] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 83%] Built target wait_set_topics_with_different_rates\n'}
+[22.285691] (-) TimerEvent: {}
+[22.386155] (-) TimerEvent: {}
+[22.486634] (-) TimerEvent: {}
+[22.587057] (-) TimerEvent: {}
+[22.687435] (-) TimerEvent: {}
+[22.772352] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking CXX executable wait_set_random_order\x1b[0m\n'}
+[22.787563] (-) TimerEvent: {}
+[22.888001] (-) TimerEvent: {}
+[22.988468] (-) TimerEvent: {}
+[23.088932] (-) TimerEvent: {}
+[23.189317] (-) TimerEvent: {}
+[23.287232] (examples_rclcpp_wait_set) StdoutLine: {'line': b'[ 87%] Built target wait_set_random_order\n'}
+[23.289445] (examples_rclcpp_wait_set) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[23.289819] (-) TimerEvent: {}
+[23.293926] (examples_rclcpp_wait_set) CommandEnded: {'returncode': 2}
+[23.321162] (examples_rclcpp_wait_set) JobEnded: {'identifier': 'examples_rclcpp_wait_set', 'rc': 2}
+[23.333369] (-) EventReactorShutdown: {}

@@ -1,0 +1,49 @@
+[3.511s] Invoking command in '/home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclpy/topics/minimal_publisher': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/examples_rclpy_minimal_publisher build --build-base /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build install --record /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/install.log --single-version-externally-managed install_data
+[4.357s] running egg_info
+[4.357s] creating ../../../../../build/examples_rclpy_minimal_publisher/examples_rclpy_minimal_publisher.egg-info
+[4.425s] writing ../../../../../build/examples_rclpy_minimal_publisher/examples_rclpy_minimal_publisher.egg-info/PKG-INFO
+[4.425s] writing dependency_links to ../../../../../build/examples_rclpy_minimal_publisher/examples_rclpy_minimal_publisher.egg-info/dependency_links.txt
+[4.426s] writing entry points to ../../../../../build/examples_rclpy_minimal_publisher/examples_rclpy_minimal_publisher.egg-info/entry_points.txt
+[4.426s] writing requirements to ../../../../../build/examples_rclpy_minimal_publisher/examples_rclpy_minimal_publisher.egg-info/requires.txt
+[4.427s] writing top-level names to ../../../../../build/examples_rclpy_minimal_publisher/examples_rclpy_minimal_publisher.egg-info/top_level.txt
+[4.427s] writing manifest file '../../../../../build/examples_rclpy_minimal_publisher/examples_rclpy_minimal_publisher.egg-info/SOURCES.txt'
+[4.571s] reading manifest file '../../../../../build/examples_rclpy_minimal_publisher/examples_rclpy_minimal_publisher.egg-info/SOURCES.txt'
+[4.574s] writing manifest file '../../../../../build/examples_rclpy_minimal_publisher/examples_rclpy_minimal_publisher.egg-info/SOURCES.txt'
+[4.574s] running build
+[4.575s] running build_py
+[4.576s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build
+[4.577s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build/lib
+[4.578s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build/lib/examples_rclpy_minimal_publisher
+[4.578s] copying examples_rclpy_minimal_publisher/publisher_local_function.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build/lib/examples_rclpy_minimal_publisher
+[4.579s] copying examples_rclpy_minimal_publisher/publisher_member_function_with_wait_for_all_acked.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build/lib/examples_rclpy_minimal_publisher
+[4.581s] copying examples_rclpy_minimal_publisher/__init__.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build/lib/examples_rclpy_minimal_publisher
+[4.581s] copying examples_rclpy_minimal_publisher/publisher_member_function.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build/lib/examples_rclpy_minimal_publisher
+[4.583s] copying examples_rclpy_minimal_publisher/publisher_old_school.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build/lib/examples_rclpy_minimal_publisher
+[4.585s] running install
+[4.606s] running install_lib
+[4.674s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages/examples_rclpy_minimal_publisher
+[4.675s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build/lib/examples_rclpy_minimal_publisher/publisher_local_function.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages/examples_rclpy_minimal_publisher
+[4.676s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build/lib/examples_rclpy_minimal_publisher/publisher_member_function_with_wait_for_all_acked.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages/examples_rclpy_minimal_publisher
+[4.676s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build/lib/examples_rclpy_minimal_publisher/__init__.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages/examples_rclpy_minimal_publisher
+[4.678s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build/lib/examples_rclpy_minimal_publisher/publisher_member_function.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages/examples_rclpy_minimal_publisher
+[4.679s] copying /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build/lib/examples_rclpy_minimal_publisher/publisher_old_school.py -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages/examples_rclpy_minimal_publisher
+[4.681s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages/examples_rclpy_minimal_publisher/publisher_local_function.py to publisher_local_function.cpython-312.pyc
+[4.683s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages/examples_rclpy_minimal_publisher/publisher_member_function_with_wait_for_all_acked.py to publisher_member_function_with_wait_for_all_acked.cpython-312.pyc
+[4.685s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages/examples_rclpy_minimal_publisher/__init__.py to __init__.cpython-312.pyc
+[4.686s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages/examples_rclpy_minimal_publisher/publisher_member_function.py to publisher_member_function.cpython-312.pyc
+[4.688s] byte-compiling /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages/examples_rclpy_minimal_publisher/publisher_old_school.py to publisher_old_school.cpython-312.pyc
+[4.689s] running install_data
+[4.690s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/share/ament_index
+[4.690s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/share/ament_index/resource_index
+[4.691s] creating /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/share/ament_index/resource_index/packages
+[4.692s] copying resource/examples_rclpy_minimal_publisher -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/share/ament_index/resource_index/packages
+[4.693s] copying package.xml -> /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/share/examples_rclpy_minimal_publisher
+[4.694s] running install_egg_info
+[4.764s] Copying ../../../../../build/examples_rclpy_minimal_publisher/examples_rclpy_minimal_publisher.egg-info to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages/examples_rclpy_minimal_publisher-0.15.3-py3.12.egg-info
+[4.767s] running install_scripts
+[5.178s] Installing publisher_local_function script to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/examples_rclpy_minimal_publisher
+[5.180s] Installing publisher_member_function script to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/examples_rclpy_minimal_publisher
+[5.180s] Installing publisher_member_function_with_wait_for_all_acked script to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/examples_rclpy_minimal_publisher
+[5.181s] Installing publisher_old_school script to /home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/examples_rclpy_minimal_publisher
+[5.182s] writing list of installed files to '/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/install.log'
+[5.277s] Invoked command in '/home/gao/d2lros2/chapt2/colcon_test_ws/src/examples/rclpy/topics/minimal_publisher' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt2/colcon_test_ws/install/examples_rclpy_minimal_publisher/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/examples_rclpy_minimal_publisher build --build-base /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/build install --record /home/gao/d2lros2/chapt2/colcon_test_ws/build/examples_rclpy_minimal_publisher/install.log --single-version-externally-managed install_data

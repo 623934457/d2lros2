@@ -1,0 +1,45 @@
+[1.673s] Invoking command in '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclpy': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/example_interfaces_rclpy build --build-base /home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/build install --record /home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/install.log --single-version-externally-managed install_data
+[2.090s] running egg_info
+[2.090s] creating ../build/example_interfaces_rclpy/example_interfaces_rclpy.egg-info
+[2.124s] writing ../build/example_interfaces_rclpy/example_interfaces_rclpy.egg-info/PKG-INFO
+[2.124s] writing dependency_links to ../build/example_interfaces_rclpy/example_interfaces_rclpy.egg-info/dependency_links.txt
+[2.124s] writing entry points to ../build/example_interfaces_rclpy/example_interfaces_rclpy.egg-info/entry_points.txt
+[2.125s] writing requirements to ../build/example_interfaces_rclpy/example_interfaces_rclpy.egg-info/requires.txt
+[2.125s] writing top-level names to ../build/example_interfaces_rclpy/example_interfaces_rclpy.egg-info/top_level.txt
+[2.125s] writing manifest file '../build/example_interfaces_rclpy/example_interfaces_rclpy.egg-info/SOURCES.txt'
+[2.192s] reading manifest file '../build/example_interfaces_rclpy/example_interfaces_rclpy.egg-info/SOURCES.txt'
+[2.193s] writing manifest file '../build/example_interfaces_rclpy/example_interfaces_rclpy.egg-info/SOURCES.txt'
+[2.193s] running build
+[2.193s] running build_py
+[2.193s] creating /home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/build
+[2.193s] creating /home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/build/lib
+[2.194s] creating /home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/build/lib/example_interfaces_rclpy
+[2.194s] copying example_interfaces_rclpy/example_interfaces_robot_02.py -> /home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/build/lib/example_interfaces_rclpy
+[2.194s] copying example_interfaces_rclpy/__init__.py -> /home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/build/lib/example_interfaces_rclpy
+[2.194s] copying example_interfaces_rclpy/example_interfaces_control_02.py -> /home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/build/lib/example_interfaces_rclpy
+[2.194s] running install
+[2.205s] running install_lib
+[2.239s] creating /home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/lib/python3.12/site-packages/example_interfaces_rclpy
+[2.239s] copying /home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/build/lib/example_interfaces_rclpy/example_interfaces_robot_02.py -> /home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/lib/python3.12/site-packages/example_interfaces_rclpy
+[2.240s] copying /home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/build/lib/example_interfaces_rclpy/__init__.py -> /home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/lib/python3.12/site-packages/example_interfaces_rclpy
+[2.240s] copying /home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/build/lib/example_interfaces_rclpy/example_interfaces_control_02.py -> /home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/lib/python3.12/site-packages/example_interfaces_rclpy
+[2.241s] byte-compiling /home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/lib/python3.12/site-packages/example_interfaces_rclpy/example_interfaces_robot_02.py to example_interfaces_robot_02.cpython-312.pyc
+[2.241s]   File "/home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/lib/python3.12/site-packages/example_interfaces_rclpy/example_interfaces_robot_02.py", line 6
+[2.241s]     def __init__(self) -> None"
+[2.242s]                               ^
+[2.242s] SyntaxError: unterminated string literal (detected at line 6)
+[2.242s] 
+[2.242s] byte-compiling /home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/lib/python3.12/site-packages/example_interfaces_rclpy/__init__.py to __init__.cpython-312.pyc
+[2.243s] byte-compiling /home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/lib/python3.12/site-packages/example_interfaces_rclpy/example_interfaces_control_02.py to example_interfaces_control_02.cpython-312.pyc
+[2.243s] running install_data
+[2.243s] creating /home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/share/ament_index
+[2.244s] creating /home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/share/ament_index/resource_index
+[2.244s] creating /home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/share/ament_index/resource_index/packages
+[2.244s] copying resource/example_interfaces_rclpy -> /home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/share/ament_index/resource_index/packages
+[2.244s] copying package.xml -> /home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/share/example_interfaces_rclpy
+[2.244s] running install_egg_info
+[2.278s] Copying ../build/example_interfaces_rclpy/example_interfaces_rclpy.egg-info to /home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/lib/python3.12/site-packages/example_interfaces_rclpy-0.0.0-py3.12.egg-info
+[2.280s] running install_scripts
+[2.494s] Installing example_interfaces_robot_02 script to /home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/lib/example_interfaces_rclpy
+[2.495s] writing list of installed files to '/home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/install.log'
+[2.547s] Invoked command in '/home/gao/d2lros2/chapt3/chapt3_ws/src/example_interfaces_rclpy' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt3/chapt3_ws/src/install/example_interfaces_rclpy/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/example_interfaces_rclpy build --build-base /home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/build install --record /home/gao/d2lros2/chapt3/chapt3_ws/src/build/example_interfaces_rclpy/install.log --single-version-externally-managed install_data

@@ -1,0 +1,27 @@
+[1.641s] Invoking command in '/home/gao/d2lros2/chapt8_ws/src/fishbot_description': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt8_ws/build/fishbot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fishbot_description build --build-base /home/gao/d2lros2/chapt8_ws/build/fishbot_description/build install --record /home/gao/d2lros2/chapt8_ws/build/fishbot_description/install.log --single-version-externally-managed install_data
+[2.066s] running egg_info
+[2.098s] writing ../../build/fishbot_description/fishbot_description.egg-info/PKG-INFO
+[2.099s] writing dependency_links to ../../build/fishbot_description/fishbot_description.egg-info/dependency_links.txt
+[2.099s] writing entry points to ../../build/fishbot_description/fishbot_description.egg-info/entry_points.txt
+[2.100s] writing requirements to ../../build/fishbot_description/fishbot_description.egg-info/requires.txt
+[2.100s] writing top-level names to ../../build/fishbot_description/fishbot_description.egg-info/top_level.txt
+[2.171s] reading manifest file '../../build/fishbot_description/fishbot_description.egg-info/SOURCES.txt'
+[2.173s] writing manifest file '../../build/fishbot_description/fishbot_description.egg-info/SOURCES.txt'
+[2.173s] running build
+[2.173s] running build_py
+[2.174s] copying src/fishbot_description/gz_pose_to_tf.py -> /home/gao/d2lros2/chapt8_ws/build/fishbot_description/build/lib/fishbot_description
+[2.175s] running install
+[2.184s] running install_lib
+[2.220s] copying /home/gao/d2lros2/chapt8_ws/build/fishbot_description/build/lib/fishbot_description/gz_pose_to_tf.py -> /home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/python3.12/site-packages/fishbot_description
+[2.221s] byte-compiling /home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/python3.12/site-packages/fishbot_description/gz_pose_to_tf.py to gz_pose_to_tf.cpython-312.pyc
+[2.223s] running install_data
+[2.225s] running install_egg_info
+[2.259s] removing '/home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/python3.12/site-packages/fishbot_description-0.0.0-py3.12.egg-info' (and everything under it)
+[2.260s] Copying ../../build/fishbot_description/fishbot_description.egg-info to /home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/python3.12/site-packages/fishbot_description-0.0.0-py3.12.egg-info
+[2.262s] running install_scripts
+[2.478s] Installing gz_pose_to_tf script to /home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/fishbot_description
+[2.479s] Installing laser_frame_fixer script to /home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/fishbot_description
+[2.479s] Installing static_tf_broadcaster script to /home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/fishbot_description
+[2.479s] Installing ultrasonic_frame_fixer script to /home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/fishbot_description
+[2.480s] writing list of installed files to '/home/gao/d2lros2/chapt8_ws/build/fishbot_description/install.log'
+[2.528s] Invoked command in '/home/gao/d2lros2/chapt8_ws/src/fishbot_description' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/gao/d2lros2/chapt8_ws/build/fishbot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/gao/d2lros2/chapt8_ws/install/fishbot_description/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fishbot_description build --build-base /home/gao/d2lros2/chapt8_ws/build/fishbot_description/build install --record /home/gao/d2lros2/chapt8_ws/build/fishbot_description/install.log --single-version-externally-managed install_data

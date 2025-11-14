@@ -1,0 +1,15 @@
+{
+  "package_name": "example_ros2_interface",
+  "output_dir": "/home/gao/d2lros2/chapt3/chapt3_ws/build/example_ros2_interface/rosidl_generator_type_description/example_ros2_interface",
+  "idl_tuples": [
+    "/home/gao/d2lros2/chapt3/chapt3_ws/build/example_ros2_interface/rosidl_adapter/example_ros2_interface:msg/RobotPose.idl",
+    "/home/gao/d2lros2/chapt3/chapt3_ws/build/example_ros2_interface/rosidl_adapter/example_ros2_interface:msg/RobotStatus.idl",
+    "/home/gao/d2lros2/chapt3/chapt3_ws/build/example_ros2_interface/rosidl_adapter/example_ros2_interface:srv/MoveRobot.idl"
+  ],
+  "include_paths": [
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs",
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

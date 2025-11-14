@@ -1,0 +1,5 @@
+  File "/home/gao/d2lros2/chapt3/chapt3_ws/install/example_service_rclpy/lib/python3.12/site-packages/example_service_rclpy/service_client_02.py", line 14
+    def send_request(self,a, b)
+                               ^
+SyntaxError: expected ':'
+

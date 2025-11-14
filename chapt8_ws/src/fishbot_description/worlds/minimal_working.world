@@ -1,0 +1,28 @@
+<!-- minimal_working.world -->
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <world name="minimal_working">
+    <!-- 使用 ignored 物理引擎避免依赖 -->
+    <physics type="ignored">
+      <max_step_size>0.001</max_step_size>
+    </physics>
+    
+    <!-- 必须的系统插件 -->
+    <plugin filename="libgz-sim8-sensors-system" name="gz::sim::systems::Sensors"/>
+    <plugin filename="libgz-sim8-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    
+    <!-- 简单地面 -->
+    <model name="ground">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal></plane></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal></plane></geometry>
+          <material><ambient>0.8 0.8 0.8 1</ambient></material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>

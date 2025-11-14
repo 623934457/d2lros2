@@ -1,0 +1,360 @@
+[0.000000] (-) TimerEvent: {}
+[0.000487] (-) JobUnselected: {'identifier': 'example_action_rclcpp'}
+[0.001129] (robot_control_interfaces) JobQueued: {'identifier': 'robot_control_interfaces', 'dependencies': OrderedDict()}
+[0.001209] (robot_control_interfaces) JobStarted: {'identifier': 'robot_control_interfaces'}
+[0.018912] (robot_control_interfaces) JobProgress: {'identifier': 'robot_control_interfaces', 'progress': 'cmake'}
+[0.019715] (robot_control_interfaces) JobProgress: {'identifier': 'robot_control_interfaces', 'progress': 'build'}
+[0.020646] (robot_control_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces', '--', '-j4', '-l4'], 'cwd': '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:en', 'USER': 'gao', 'LC_TIME': 'zh_CN.UTF-8', 'DDSGEN': '/home/gao/fastdds_ws/src/fastddsgen/scripts', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/gao/fastdds_ws/install/fastdds/lib:/home/gao/fastdds_ws/install/fastcdr/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/gao', 'OLDPWD': '/home/gao', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'SYSTEMD_EXEC_PID': '3742', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/gao/d2lros2/chapt4/chapt4_ws/install:/home/gao/fastdds_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'gao', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/gao/fastdds_ws/install/foonathan_memory_vendor/lib/x86_64-linux-gnu/pkgconfig:/home/gao/fastdds_ws/install/foonathan_memory_vendor/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'gao', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/home/gao/fastdds_ws/install/fastdds/bin:/opt/ros/jazzy/bin:/home/gao/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/gao/.local/bin:/home/gao/.local/bin:/home/gao/fastdds_ws/gradle-6.4/bin/', 'SESSION_MANAGER': 'local/gao-ThinkPad-L430:@/tmp/.ICE-unix/3542,unix/gao-ThinkPad-L430:/tmp/.ICE-unix/3542', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0a882e38_b919_4e06_9e8a_3eed2448ee83', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.DRWH72', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.111', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '101', 'AMENT_PREFIX_PATH': '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces:/home/gao/fastdds_ws/install/fastdds:/home/gao/fastdds_ws/install/foonathan_memory_vendor:/home/gao/fastdds_ws/install/fastcdr:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.056387] (robot_control_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099583] (-) TimerEvent: {}
+[0.199976] (-) TimerEvent: {}
+[0.300376] (-) TimerEvent: {}
+[0.400820] (-) TimerEvent: {}
+[0.427333] (robot_control_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.437660] (robot_control_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.500953] (-) TimerEvent: {}
+[0.517478] (robot_control_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.567156] (robot_control_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.601071] (-) TimerEvent: {}
+[0.701432] (-) TimerEvent: {}
+[0.801783] (-) TimerEvent: {}
+[0.902137] (-) TimerEvent: {}
+[1.002537] (-) TimerEvent: {}
+[1.103017] (-) TimerEvent: {}
+[1.203332] (-) TimerEvent: {}
+[1.303697] (-) TimerEvent: {}
+[1.404072] (-) TimerEvent: {}
+[1.504496] (-) TimerEvent: {}
+[1.605010] (-) TimerEvent: {}
+[1.705389] (-) TimerEvent: {}
+[1.751146] (robot_control_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[1.805538] (-) TimerEvent: {}
+[1.905987] (-) TimerEvent: {}
+[2.006429] (-) TimerEvent: {}
+[2.106797] (-) TimerEvent: {}
+[2.207100] (-) TimerEvent: {}
+[2.307432] (-) TimerEvent: {}
+[2.407759] (-) TimerEvent: {}
+[2.495746] (robot_control_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.507950] (-) TimerEvent: {}
+[2.608552] (-) TimerEvent: {}
+[2.708886] (-) TimerEvent: {}
+[2.809250] (-) TimerEvent: {}
+[2.909719] (-) TimerEvent: {}
+[3.010057] (-) TimerEvent: {}
+[3.110392] (-) TimerEvent: {}
+[3.210898] (-) TimerEvent: {}
+[3.311411] (-) TimerEvent: {}
+[3.411915] (-) TimerEvent: {}
+[3.512292] (-) TimerEvent: {}
+[3.541539] (robot_control_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.552136] (robot_control_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[3.612456] (-) TimerEvent: {}
+[3.712889] (-) TimerEvent: {}
+[3.794721] (robot_control_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[3.813063] (-) TimerEvent: {}
+[3.913634] (-) TimerEvent: {}
+[4.014042] (-) TimerEvent: {}
+[4.114468] (-) TimerEvent: {}
+[4.214859] (-) TimerEvent: {}
+[4.315199] (-) TimerEvent: {}
+[4.415577] (-) TimerEvent: {}
+[4.515911] (-) TimerEvent: {}
+[4.616291] (-) TimerEvent: {}
+[4.646205] (robot_control_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[4.716493] (-) TimerEvent: {}
+[4.734866] (robot_control_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[4.767608] (robot_control_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[4.769569] (robot_control_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[4.774243] (robot_control_interfaces) StdoutLine: {'line': b'-- Configuring done (4.7s)\n'}
+[4.816608] (-) TimerEvent: {}
+[4.847855] (robot_control_interfaces) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[4.866226] (robot_control_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces\n'}
+[4.916747] (-) TimerEvent: {}
+[4.917544] (robot_control_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[4.931647] (robot_control_interfaces) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_robot_control_interfaces\n'}
+[5.016864] (-) TimerEvent: {}
+[5.117279] (-) TimerEvent: {}
+[5.217636] (-) TimerEvent: {}
+[5.287233] (robot_control_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[5.288892] (robot_control_interfaces) StdoutLine: {'line': b'creating robot_control_interfaces.egg-info\n'}
+[5.304783] (robot_control_interfaces) StdoutLine: {'line': b'[  2%] Built target robot_control_interfaces__rosidl_generator_type_description\n'}
+[5.317764] (-) TimerEvent: {}
+[5.327600] (robot_control_interfaces) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[5.335973] (robot_control_interfaces) StdoutLine: {'line': b'writing robot_control_interfaces.egg-info/PKG-INFO\n'}
+[5.336505] (robot_control_interfaces) StdoutLine: {'line': b'writing dependency_links to robot_control_interfaces.egg-info/dependency_links.txt\n'}
+[5.337193] (robot_control_interfaces) StdoutLine: {'line': b'writing top-level names to robot_control_interfaces.egg-info/top_level.txt\n'}
+[5.337574] (robot_control_interfaces) StdoutLine: {'line': b"writing manifest file 'robot_control_interfaces.egg-info/SOURCES.txt'\n"}
+[5.344312] (robot_control_interfaces) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[5.417881] (-) TimerEvent: {}
+[5.512167] (robot_control_interfaces) StdoutLine: {'line': b"reading manifest file 'robot_control_interfaces.egg-info/SOURCES.txt'\n"}
+[5.513393] (robot_control_interfaces) StdoutLine: {'line': b"writing manifest file 'robot_control_interfaces.egg-info/SOURCES.txt'\n"}
+[5.518012] (-) TimerEvent: {}
+[5.585780] (robot_control_interfaces) StdoutLine: {'line': b'[  8%] Built target ament_cmake_python_build_robot_control_interfaces_egg\n'}
+[5.618129] (-) TimerEvent: {}
+[5.718486] (-) TimerEvent: {}
+[5.818847] (-) TimerEvent: {}
+[5.919194] (-) TimerEvent: {}
+[6.019534] (-) TimerEvent: {}
+[6.121425] (-) TimerEvent: {}
+[6.171514] (robot_control_interfaces) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/robot_control_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_control_interfaces/action/detail/move_robot__description.c.o\x1b[0m\n'}
+[6.184811] (robot_control_interfaces) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/robot_control_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_control_interfaces/action/detail/move_robot__type_support.c.o\x1b[0m\n'}
+[6.186485] (robot_control_interfaces) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/robot_control_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robot_control_interfaces/action/detail/move_robot__functions.c.o\x1b[0m\n'}
+[6.214732] (robot_control_interfaces) StdoutLine: {'line': b'[ 17%] Built target robot_control_interfaces__cpp\n'}
+[6.221543] (-) TimerEvent: {}
+[6.321928] (-) TimerEvent: {}
+[6.422396] (-) TimerEvent: {}
+[6.477407] (robot_control_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library librobot_control_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[6.522531] (-) TimerEvent: {}
+[6.555880] (robot_control_interfaces) StdoutLine: {'line': b'[ 20%] Built target robot_control_interfaces__rosidl_generator_c\n'}
+[6.577571] (robot_control_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.577970] (robot_control_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.578220] (robot_control_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[6.578483] (robot_control_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.623671] (-) TimerEvent: {}
+[6.724056] (-) TimerEvent: {}
+[6.828544] (-) TimerEvent: {}
+[6.931482] (-) TimerEvent: {}
+[7.031849] (-) TimerEvent: {}
+[7.132234] (-) TimerEvent: {}
+[7.237750] (-) TimerEvent: {}
+[7.338095] (-) TimerEvent: {}
+[7.425478] (robot_control_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/robot_control_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_control_interfaces/action/move_robot__type_support.cpp.o\x1b[0m\n'}
+[7.438200] (-) TimerEvent: {}
+[7.539044] (-) TimerEvent: {}
+[7.641023] (-) TimerEvent: {}
+[7.660900] (robot_control_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object CMakeFiles/robot_control_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_control_interfaces/action/detail/move_robot__type_support.c.o\x1b[0m\n'}
+[7.695478] (robot_control_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32m\x1b[1mLinking CXX shared library librobot_control_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[7.741136] (-) TimerEvent: {}
+[7.793364] (robot_control_interfaces) StdoutLine: {'line': b'[ 41%] Built target robot_control_interfaces__rosidl_typesupport_c\n'}
+[7.815413] (robot_control_interfaces) StdoutLine: {'line': b'[ 44%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[7.821162] (robot_control_interfaces) StdoutLine: {'line': b'[ 47%] \x1b[32m\x1b[1mLinking C shared library librobot_control_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[7.842427] (-) TimerEvent: {}
+[7.891658] (robot_control_interfaces) StdoutLine: {'line': b'[ 47%] Built target robot_control_interfaces__rosidl_typesupport_introspection_c\n'}
+[7.913492] (robot_control_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[7.945423] (-) TimerEvent: {}
+[8.001142] (robot_control_interfaces) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/robot_control_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_control_interfaces/action/detail/dds_fastrtps/move_robot__type_support.cpp.o\x1b[0m\n'}
+[8.045538] (-) TimerEvent: {}
+[8.107999] (robot_control_interfaces) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/robot_control_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_control_interfaces/action/detail/move_robot__type_support_c.cpp.o\x1b[0m\n'}
+[8.145652] (-) TimerEvent: {}
+[8.247263] (-) TimerEvent: {}
+[8.349412] (-) TimerEvent: {}
+[8.449781] (-) TimerEvent: {}
+[8.550158] (-) TimerEvent: {}
+[8.650550] (-) TimerEvent: {}
+[8.750939] (-) TimerEvent: {}
+[8.849877] (robot_control_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/robot_control_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_control_interfaces/action/move_robot__type_support.cpp.o\x1b[0m\n'}
+[8.851055] (-) TimerEvent: {}
+[8.952437] (-) TimerEvent: {}
+[8.962602] (robot_control_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/robot_control_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_control_interfaces/action/detail/move_robot__type_support.cpp.o\x1b[0m\n'}
+[9.052583] (-) TimerEvent: {}
+[9.153039] (-) TimerEvent: {}
+[9.255432] (-) TimerEvent: {}
+[9.355877] (-) TimerEvent: {}
+[9.456327] (-) TimerEvent: {}
+[9.556744] (-) TimerEvent: {}
+[9.659443] (-) TimerEvent: {}
+[9.762632] (-) TimerEvent: {}
+[9.863075] (-) TimerEvent: {}
+[9.945928] (robot_control_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library librobot_control_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[9.963215] (-) TimerEvent: {}
+[10.063710] (-) TimerEvent: {}
+[10.109251] (robot_control_interfaces) StdoutLine: {'line': b'[ 64%] Built target robot_control_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[10.163842] (-) TimerEvent: {}
+[10.266653] (-) TimerEvent: {}
+[10.367065] (-) TimerEvent: {}
+[10.467462] (-) TimerEvent: {}
+[10.567864] (-) TimerEvent: {}
+[10.670389] (-) TimerEvent: {}
+[10.770790] (-) TimerEvent: {}
+[10.787842] (robot_control_interfaces) StdoutLine: {'line': b'[ 67%] \x1b[32m\x1b[1mLinking CXX shared library librobot_control_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[10.817202] (robot_control_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library librobot_control_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[10.832955] (robot_control_interfaces) StdoutLine: {'line': b'[ 73%] \x1b[32m\x1b[1mLinking CXX shared library librobot_control_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[10.873448] (-) TimerEvent: {}
+[10.973907] (-) TimerEvent: {}
+[10.988661] (robot_control_interfaces) StdoutLine: {'line': b'[ 73%] Built target robot_control_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[10.997443] (robot_control_interfaces) StdoutLine: {'line': b'[ 73%] Built target robot_control_interfaces__rosidl_typesupport_cpp\n'}
+[11.019986] (robot_control_interfaces) StdoutLine: {'line': b'[ 73%] Built target robot_control_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[11.046773] (robot_control_interfaces) StdoutLine: {'line': b'[ 73%] Built target robot_control_interfaces\n'}
+[11.074049] (-) TimerEvent: {}
+[11.079988] (robot_control_interfaces) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[11.174153] (-) TimerEvent: {}
+[11.274490] (-) TimerEvent: {}
+[11.374812] (-) TimerEvent: {}
+[11.475124] (-) TimerEvent: {}
+[11.575430] (-) TimerEvent: {}
+[11.675734] (-) TimerEvent: {}
+[11.776032] (-) TimerEvent: {}
+[11.876330] (-) TimerEvent: {}
+[11.976637] (-) TimerEvent: {}
+[12.076936] (-) TimerEvent: {}
+[12.177305] (-) TimerEvent: {}
+[12.185615] (robot_control_interfaces) StdoutLine: {'line': b'[ 76%] Built target robot_control_interfaces__py\n'}
+[12.217163] (robot_control_interfaces) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object CMakeFiles/robot_control_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robot_control_interfaces/action/_move_robot_s.c.o\x1b[0m\n'}
+[12.277442] (-) TimerEvent: {}
+[12.377904] (-) TimerEvent: {}
+[12.478304] (-) TimerEvent: {}
+[12.574197] (robot_control_interfaces) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking C shared library librobot_control_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[12.578431] (-) TimerEvent: {}
+[12.647497] (robot_control_interfaces) StdoutLine: {'line': b'[ 82%] Built target robot_control_interfaces__rosidl_generator_py\n'}
+[12.678577] (-) TimerEvent: {}
+[12.684911] (robot_control_interfaces) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/robot_control_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/robot_control_interfaces/_robot_control_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[12.688438] (robot_control_interfaces) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/robot_control_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/robot_control_interfaces/_robot_control_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[12.688820] (robot_control_interfaces) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/robot_control_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/robot_control_interfaces/_robot_control_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[12.778699] (-) TimerEvent: {}
+[12.879123] (-) TimerEvent: {}
+[12.898860] (robot_control_interfaces) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/robot_control_interfaces/robot_control_interfaces_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[12.948683] (robot_control_interfaces) StdoutLine: {'line': b'[ 94%] Built target robot_control_interfaces_s__rosidl_typesupport_introspection_c\n'}
+[12.979261] (-) TimerEvent: {}
+[13.011679] (robot_control_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/robot_control_interfaces/robot_control_interfaces_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[13.021659] (robot_control_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/robot_control_interfaces/robot_control_interfaces_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[13.060271] (robot_control_interfaces) StdoutLine: {'line': b'[100%] Built target robot_control_interfaces_s__rosidl_typesupport_c\n'}
+[13.070234] (robot_control_interfaces) StdoutLine: {'line': b'[100%] Built target robot_control_interfaces_s__rosidl_typesupport_fastrtps_c\n'}
+[13.079411] (-) TimerEvent: {}
+[13.087623] (robot_control_interfaces) CommandEnded: {'returncode': 0}
+[13.088554] (robot_control_interfaces) JobProgress: {'identifier': 'robot_control_interfaces', 'progress': 'install'}
+[13.103071] (robot_control_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces'], 'cwd': '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:en', 'USER': 'gao', 'LC_TIME': 'zh_CN.UTF-8', 'DDSGEN': '/home/gao/fastdds_ws/src/fastddsgen/scripts', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/gao/fastdds_ws/install/fastdds/lib:/home/gao/fastdds_ws/install/fastcdr/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/gao', 'OLDPWD': '/home/gao', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'SYSTEMD_EXEC_PID': '3742', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/gao/d2lros2/chapt4/chapt4_ws/install:/home/gao/fastdds_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'gao', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/gao/fastdds_ws/install/foonathan_memory_vendor/lib/x86_64-linux-gnu/pkgconfig:/home/gao/fastdds_ws/install/foonathan_memory_vendor/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'gao', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/home/gao/fastdds_ws/install/fastdds/bin:/opt/ros/jazzy/bin:/home/gao/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/gao/.local/bin:/home/gao/.local/bin:/home/gao/fastdds_ws/gradle-6.4/bin/', 'SESSION_MANAGER': 'local/gao-ThinkPad-L430:@/tmp/.ICE-unix/3542,unix/gao-ThinkPad-L430:/tmp/.ICE-unix/3542', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/0a882e38_b919_4e06_9e8a_3eed2448ee83', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.DRWH72', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.111', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '101', 'AMENT_PREFIX_PATH': '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/gao/d2lros2/chapt4/chapt4_ws/build/robot_control_interfaces', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces:/home/gao/fastdds_ws/install/fastdds:/home/gao/fastdds_ws/install/foonathan_memory_vendor:/home/gao/fastdds_ws/install/fastcdr:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[13.114173] (robot_control_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[13.114538] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/ament_index/resource_index/rosidl_interfaces/robot_control_interfaces\n'}
+[13.114793] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/action/MoveRobot.json\n'}
+[13.115008] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces\n'}
+[13.115209] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/msg\n'}
+[13.115444] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[13.115718] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action\n'}
+[13.115862] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail\n'}
+[13.116045] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__type_support.c\n'}
+[13.116231] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__description.c\n'}
+[13.116417] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__functions.c\n'}
+[13.116605] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__struct.h\n'}
+[13.116786] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__functions.h\n'}
+[13.116961] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__type_support.h\n'}
+[13.117135] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/move_robot.h\n'}
+[13.117335] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/environment/library_path.sh\n'}
+[13.117701] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/environment/library_path.dsv\n'}
+[13.117995] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_generator_c.so\n'}
+[13.118709] (robot_control_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_generator_c.so" to ""\n'}
+[13.119021] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces\n'}
+[13.119177] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/msg\n'}
+[13.119309] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[13.119527] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action\n'}
+[13.119732] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail\n'}
+[13.119858] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__rosidl_typesupport_fastrtps_c.h\n'}
+[13.119980] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[13.120154] (robot_control_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[13.120353] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces\n'}
+[13.120558] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/msg\n'}
+[13.120704] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[13.120908] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action\n'}
+[13.121042] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail\n'}
+[13.121170] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__type_support.c\n'}
+[13.121384] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__rosidl_typesupport_introspection_c.h\n'}
+[13.121532] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[13.121830] (robot_control_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[13.121998] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_typesupport_c.so\n'}
+[13.122537] (robot_control_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[13.122967] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces\n'}
+[13.123116] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/msg\n'}
+[13.123259] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[13.123424] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action\n'}
+[13.123564] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail\n'}
+[13.123800] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__builder.hpp\n'}
+[13.123971] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__type_support.hpp\n'}
+[13.124131] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__struct.hpp\n'}
+[13.124289] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__traits.hpp\n'}
+[13.124510] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/move_robot.hpp\n'}
+[13.124741] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces\n'}
+[13.124874] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/msg\n'}
+[13.125008] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[13.125204] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action\n'}
+[13.125365] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail\n'}
+[13.125502] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/dds_fastrtps\n'}
+[13.125622] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[13.125815] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[13.125963] (robot_control_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[13.126152] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces\n'}
+[13.126386] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action\n'}
+[13.126524] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail\n'}
+[13.126661] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__type_support.cpp\n'}
+[13.126788] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/include/robot_control_interfaces/robot_control_interfaces/action/detail/move_robot__rosidl_typesupport_introspection_cpp.hpp\n'}
+[13.126961] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[13.127331] (robot_control_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[13.127557] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_typesupport_cpp.so\n'}
+[13.128127] (robot_control_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[13.128303] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/environment/pythonpath.sh\n'}
+[13.128516] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/environment/pythonpath.dsv\n'}
+[13.128679] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces-0.0.0-py3.12.egg-info\n'}
+[13.128857] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[13.129034] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[13.129195] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[13.129383] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[13.129573] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces\n'}
+[13.129738] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/robot_control_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[13.129918] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/robot_control_interfaces_s__rosidl_typesupport_c.so\n'}
+[13.130130] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/robot_control_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[13.130354] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/_robot_control_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[13.130583] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/__init__.py\n'}
+[13.130777] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/_robot_control_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[13.130956] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/action\n'}
+[13.131138] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/action/_move_robot_s.c\n'}
+[13.131312] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/action/__init__.py\n'}
+[13.131515] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/action/_move_robot.py\n'}
+[13.131741] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/_robot_control_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[13.179520] (-) TimerEvent: {}
+[13.208788] (robot_control_interfaces) StdoutLine: {'line': b"Listing '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces'...\n"}
+[13.209079] (robot_control_interfaces) StdoutLine: {'line': b"Compiling '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/__init__.py'...\n"}
+[13.209210] (robot_control_interfaces) StdoutLine: {'line': b"Listing '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/action'...\n"}
+[13.209334] (robot_control_interfaces) StdoutLine: {'line': b"Compiling '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/action/__init__.py'...\n"}
+[13.209510] (robot_control_interfaces) StdoutLine: {'line': b"Compiling '/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/action/_move_robot.py'...\n"}
+[13.217952] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/robot_control_interfaces_s__rosidl_typesupport_fastrtps_c.so\n'}
+[13.218620] (robot_control_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/robot_control_interfaces_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[13.219073] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/robot_control_interfaces_s__rosidl_typesupport_introspection_c.so\n'}
+[13.219762] (robot_control_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/robot_control_interfaces_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[13.220103] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/robot_control_interfaces_s__rosidl_typesupport_c.so\n'}
+[13.220828] (robot_control_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/python3.12/site-packages/robot_control_interfaces/robot_control_interfaces_s__rosidl_typesupport_c.so" to ""\n'}
+[13.221221] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_generator_py.so\n'}
+[13.221759] (robot_control_interfaces) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/lib/librobot_control_interfaces__rosidl_generator_py.so" to ""\n'}
+[13.222070] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/action/MoveRobot.idl\n'}
+[13.222351] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/action/MoveRobot.action\n'}
+[13.222586] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/ament_index/resource_index/package_run_dependencies/robot_control_interfaces\n'}
+[13.222724] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/ament_index/resource_index/parent_prefix_path/robot_control_interfaces\n'}
+[13.222990] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/environment/ament_prefix_path.sh\n'}
+[13.223210] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/environment/ament_prefix_path.dsv\n'}
+[13.223413] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/environment/path.sh\n'}
+[13.223602] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/environment/path.dsv\n'}
+[13.223854] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/local_setup.bash\n'}
+[13.224050] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/local_setup.sh\n'}
+[13.224180] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/local_setup.zsh\n'}
+[13.224314] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/local_setup.dsv\n'}
+[13.224543] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/package.dsv\n'}
+[13.224677] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/ament_index/resource_index/packages/robot_control_interfaces\n'}
+[13.224804] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/export_robot_control_interfaces__rosidl_generator_cExport.cmake\n'}
+[13.224996] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/export_robot_control_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[13.225126] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/export_robot_control_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[13.225300] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/export_robot_control_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[13.225544] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/robot_control_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[13.225758] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/robot_control_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[13.226024] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/robot_control_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[13.226286] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/robot_control_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[13.226580] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/export_robot_control_interfaces__rosidl_generator_cppExport.cmake\n'}
+[13.226802] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/export_robot_control_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[13.227061] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/export_robot_control_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[13.227279] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/robot_control_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[13.227567] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/robot_control_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[13.227824] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/robot_control_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[13.228077] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/robot_control_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[13.228320] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/export_robot_control_interfaces__rosidl_generator_pyExport.cmake\n'}
+[13.228570] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/export_robot_control_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[13.228807] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[13.229037] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[13.229287] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[13.229544] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[13.229782] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[13.230013] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[13.230248] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[13.230492] (robot_control_interfaces) StdoutLine: {'line': b'-- Installing: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/robot_control_interfacesConfig.cmake\n'}
+[13.230712] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/cmake/robot_control_interfacesConfig-version.cmake\n'}
+[13.230987] (robot_control_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/gao/d2lros2/chapt4/chapt4_ws/install/robot_control_interfaces/share/robot_control_interfaces/package.xml\n'}
+[13.234853] (robot_control_interfaces) CommandEnded: {'returncode': 0}
+[13.279696] (-) TimerEvent: {}
+[13.309610] (robot_control_interfaces) JobEnded: {'identifier': 'robot_control_interfaces', 'rc': 0}
+[13.312377] (-) EventReactorShutdown: {}
